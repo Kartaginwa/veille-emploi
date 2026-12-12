@@ -1,7 +1,28 @@
 {
  "date": "2026-12-12",
- "total": 384,
+ "total": 383,
  "ecartes": [
+  {
+   "source": "Eluta développement économique Laurentides",
+   "titre": "Internships & Student (19)",
+   "url": "https://www.eluta.ca/search?q=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC",
+   "raison": "exclusion (stage/étudiant/ancien employeur)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Eluta développement économique Laurentides",
+   "titre": "QC - Stagiaire Stratégie et économie | 2027",
+   "url": "https://www.eluta.ca/search?q=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC",
+   "raison": "exclusion (stage/étudiant/ancien employeur)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Eluta développement économique Laurentides",
+   "titre": "EMPLOI ÉTUDIANT – Analyste de données et d’intelligences d’affaires",
+   "url": "https://www.eluta.ca/search?q=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC",
+   "raison": "exclusion (stage/étudiant/ancien employeur)",
+   "vuLe": "2026-12-12"
+  },
   {
    "source": "Eluta commissaire Québec",
    "titre": "Internships & Student (1)",
@@ -27,27 +48,6 @@
    "source": "Eluta commissaire Québec",
    "titre": "EMPLOI ÉTUDIANT_ Agente ou agent de recherche et de planification socio-économique",
    "url": "https://www.eluta.ca/search?q=commissaire&l=Qu%C3%A9bec",
-   "raison": "exclusion (stage/étudiant/ancien employeur)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "Eluta développement économique Laurentides",
-   "titre": "Internships & Student (19)",
-   "url": "https://www.eluta.ca/search?q=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC",
-   "raison": "exclusion (stage/étudiant/ancien employeur)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "Eluta développement économique Laurentides",
-   "titre": "QC - Stagiaire Stratégie et économie | 2027",
-   "url": "https://www.eluta.ca/search?q=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC",
-   "raison": "exclusion (stage/étudiant/ancien employeur)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "Eluta développement économique Laurentides",
-   "titre": "EMPLOI ÉTUDIANT – Analyste de données et d’intelligences d’affaires",
-   "url": "https://www.eluta.ca/search?q=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC",
    "raison": "exclusion (stage/étudiant/ancien employeur)",
    "vuLe": "2026-12-12"
   },
@@ -360,13 +360,6 @@
    "vuLe": "2026-12-12"
   },
   {
-   "source": "Ville de Montréal - offres d'emploi (montreal.ca)",
-   "titre": "Spécialistes en ressources humaines",
-   "url": "https://montreal.ca/sujets/specialistes-en-ressources-humaines",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-12"
-  },
-  {
    "source": "Mon emploi en tourisme",
    "titre": "Serveur(euse)",
    "url": "https://cqrht.qc.ca/description_de_poste/serveur_serveuse_restauration/",
@@ -535,6 +528,13 @@
    "vuLe": "2026-12-12"
   },
   {
+   "source": "Ville de Montréal - offres d'emploi (montreal.ca)",
+   "titre": "Spécialistes en ressources humaines",
+   "url": "https://montreal.ca/sujets/specialistes-en-ressources-humaines",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-12"
+  },
+  {
    "source": "Synergie économique Laurentides",
    "titre": "Close Search",
    "url": "https://synergielaurentides.ca/emploi/",
@@ -581,6 +581,48 @@
    "titre": "Gérer {vendor_count} fournisseurs",
    "url": "https://synergielaurentides.ca/emploi/",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Collectif Récolte (offres sur Grenier)",
+   "titre": "Ressources humaines",
+   "url": "https://www.grenier.qc.ca/chroniques/ressources-humaines",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Collectif Récolte (offres sur Grenier)",
+   "titre": "RESSOURCES HUMAINES",
+   "url": "https://www.grenier.qc.ca/chroniques/ressources-humaines",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Connexion Laurentides offres d'emploi",
+   "titre": "Événements passés",
+   "url": "https://www.connexionlaurentides.com/offres-demploi/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Connexion Laurentides offres d'emploi",
+   "titre": "Offres d’emploi",
+   "url": "https://www.connexionlaurentides.com/offres-demploi/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Connexion Laurentides offres d'emploi",
+   "titre": "Consulter l’offre d’emploi",
+   "url": "https://www.connexionlaurentides.com/wp-content/uploads/2026/12/Offre-demploi_Conseiller_e-projets-et-ecosysteme_version-finale_2026.12.pdf",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "FCEI",
+   "titre": "Thinking of hiring a co-op student? Your Manitoba business could benefit!",
+   "url": "https://www.cfib-fcei.ca/en/tools-resources/hiring-co-op-student-manitoba",
+   "raison": "exclusion (stage/étudiant/ancien employeur)",
    "vuLe": "2026-12-12"
   },
   {
@@ -633,59 +675,10 @@
    "vuLe": "2026-12-12"
   },
   {
-   "source": "Connexion Laurentides offres d'emploi",
-   "titre": "Événements passés",
-   "url": "https://www.connexionlaurentides.com/offres-demploi/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "Connexion Laurentides offres d'emploi",
-   "titre": "Offres d’emploi",
-   "url": "https://www.connexionlaurentides.com/offres-demploi/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "Connexion Laurentides offres d'emploi",
-   "titre": "Consulter l’offre d’emploi",
-   "url": "https://www.connexionlaurentides.com/wp-content/uploads/2026/12/Offre-demploi_Conseiller_e-projets-et-ecosysteme_version-finale_2026.12.pdf",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "FCEI",
-   "titre": "Thinking of hiring a co-op student? Your Manitoba business could benefit!",
-   "url": "https://www.cfib-fcei.ca/en/tools-resources/hiring-co-op-student-manitoba",
-   "raison": "exclusion (stage/étudiant/ancien employeur)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "Collectif Récolte (offres sur Grenier)",
-   "titre": "Ressources humaines",
-   "url": "https://www.grenier.qc.ca/chroniques/ressources-humaines",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "Collectif Récolte (offres sur Grenier)",
-   "titre": "RESSOURCES HUMAINES",
-   "url": "https://www.grenier.qc.ca/chroniques/ressources-humaines",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-12"
-  },
-  {
    "source": "UPA (Workday)",
    "titre": "Commis à la main-d'œuvre étrangère ()",
    "url": "https://upa.wd10.myworkdayjobs.com/Externe/job/Commis--la-main-d-uvre-trangre_DDP-00099",
    "raison": "titre métier/technique",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "BDC",
-   "titre": "Student jobs",
-   "url": "https://www.bdc.ca/en/careers/students",
-   "raison": "exclusion (stage/étudiant/ancien employeur)",
    "vuLe": "2026-12-12"
   },
   {
@@ -696,16 +689,23 @@
    "vuLe": "2026-12-12"
   },
   {
-   "source": "Banque Nationale",
-   "titre": "Étudiant·e·s",
-   "url": "https://emplois.bnc.ca/fr_CA/careers/studentsandintership",
+   "source": "BDC",
+   "titre": "Student jobs",
+   "url": "https://www.bdc.ca/en/careers/students",
    "raison": "exclusion (stage/étudiant/ancien employeur)",
    "vuLe": "2026-12-12"
   },
   {
-   "source": "Banque Nationale",
-   "titre": "Students and internships",
-   "url": "https://emplois.bnc.ca/en_CA/careers/studentsandintership",
+   "source": "Sollio Groupe Coopératif",
+   "titre": "Coopérateur",
+   "url": "https://www.cooperateur.coop/",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Sollio Groupe Coopératif",
+   "titre": "Stagiaire en assurances corporatives Direction financière · Montréal, Longueuil",
+   "url": "https://carrieres.sollio.coop/jobs/732354-stagiaire-en-assurances-corporatives",
    "raison": "exclusion (stage/étudiant/ancien employeur)",
    "vuLe": "2026-12-12"
   },
@@ -724,16 +724,16 @@
    "vuLe": "2026-12-12"
   },
   {
-   "source": "Sollio Groupe Coopératif",
-   "titre": "Coopérateur",
-   "url": "https://www.cooperateur.coop/",
-   "raison": "titre métier/technique",
+   "source": "Banque Nationale",
+   "titre": "Étudiant·e·s",
+   "url": "https://emplois.bnc.ca/fr_CA/careers/studentsandintership",
+   "raison": "exclusion (stage/étudiant/ancien employeur)",
    "vuLe": "2026-12-12"
   },
   {
-   "source": "Sollio Groupe Coopératif",
-   "titre": "Stagiaire en assurances corporatives Direction financière · Montréal, Longueuil",
-   "url": "https://carrieres.sollio.coop/jobs/732354-stagiaire-en-assurances-corporatives",
+   "source": "Banque Nationale",
+   "titre": "Students and internships",
+   "url": "https://emplois.bnc.ca/en_CA/careers/studentsandintership",
    "raison": "exclusion (stage/étudiant/ancien employeur)",
    "vuLe": "2026-12-12"
   },
@@ -920,6 +920,62 @@
    "vuLe": "2026-12-12"
   },
   {
+   "source": "MRC de Thérèse-De Blainville",
+   "titre": "Aller au contenu",
+   "url": "https://mrc-tdb.org/carriere/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "MRC de Thérèse-De Blainville",
+   "titre": "Aménagement et environnement",
+   "url": "https://mrc-tdb.org/carriere/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "MRC de Thérèse-De Blainville",
+   "titre": "Aménagement du territoire",
+   "url": "https://mrc-tdb.org/carriere/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "MRC de Thérèse-De Blainville",
+   "titre": "Environnement",
+   "url": "https://mrc-tdb.org/carriere/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "MRC de Thérèse-De Blainville",
+   "titre": "Règlements zones inondables",
+   "url": "https://mrc-tdb.org/carriere/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "MRC de Thérèse-De Blainville",
+   "titre": "Culture et patrimoine",
+   "url": "https://mrc-tdb.org/carriere/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "MRC de Thérèse-De Blainville",
+   "titre": "Services aux entreprises",
+   "url": "https://mrc-tdb.org/carriere/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "MRC de Thérèse-De Blainville",
+   "titre": "Développement régional",
+   "url": "https://mrc-tdb.org/carriere/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
    "source": "Ville de Mirabel",
    "titre": "Appels d'offres et contrats",
    "url": "https://www.mirabel.ca/appels-offres-listes-contrats",
@@ -951,6 +1007,27 @@
    "source": "Ville de Mirabel",
    "titre": "Documents et liens 1",
    "url": "https://www.mirabel.ca/recherche?keyword=Emplois",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Ville de Saint-Eustache emplois",
+   "titre": "Contrats et appels d'offres",
+   "url": "https://www.saint-eustache.ca/ville/administration/contrats-et-appels-doffres",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Ville de Saint-Eustache emplois",
+   "titre": "Consultez la Politique de dotation des ressources humaines",
+   "url": "https://www.saint-eustache.ca/ville/vie-democratique/politiques-et-codes-dethique",
+   "raison": "titre métier/technique (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Ville de Saint-Eustache emplois",
+   "titre": "Le Service de police recrute! Joignez-vous à notre équipe",
+   "url": "https://www.saint-eustache.ca/carriere-police-saint-eustache",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-12"
   },
@@ -1011,83 +1088,6 @@
    "vuLe": "2026-12-12"
   },
   {
-   "source": "Ville de Saint-Eustache emplois",
-   "titre": "Contrats et appels d'offres",
-   "url": "https://www.saint-eustache.ca/ville/administration/contrats-et-appels-doffres",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "Ville de Saint-Eustache emplois",
-   "titre": "Consultez la Politique de dotation des ressources humaines",
-   "url": "https://www.saint-eustache.ca/ville/vie-democratique/politiques-et-codes-dethique",
-   "raison": "titre métier/technique (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "Ville de Saint-Eustache emplois",
-   "titre": "Le Service de police recrute! Joignez-vous à notre équipe",
-   "url": "https://www.saint-eustache.ca/carriere-police-saint-eustache",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "MRC de Thérèse-De Blainville",
-   "titre": "Aller au contenu",
-   "url": "https://mrc-tdb.org/carriere/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "MRC de Thérèse-De Blainville",
-   "titre": "Aménagement et environnement",
-   "url": "https://mrc-tdb.org/carriere/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "MRC de Thérèse-De Blainville",
-   "titre": "Aménagement du territoire",
-   "url": "https://mrc-tdb.org/carriere/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "MRC de Thérèse-De Blainville",
-   "titre": "Environnement",
-   "url": "https://mrc-tdb.org/carriere/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "MRC de Thérèse-De Blainville",
-   "titre": "Règlements zones inondables",
-   "url": "https://mrc-tdb.org/carriere/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "MRC de Thérèse-De Blainville",
-   "titre": "Culture et patrimoine",
-   "url": "https://mrc-tdb.org/carriere/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "MRC de Thérèse-De Blainville",
-   "titre": "Services aux entreprises",
-   "url": "https://mrc-tdb.org/carriere/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "MRC de Thérèse-De Blainville",
-   "titre": "Développement régional",
-   "url": "https://mrc-tdb.org/carriere/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
    "source": "Ville de Mont-Tremblant",
    "titre": "Avis publics",
    "url": "https://vdmt.ca/informations-municipales/administration-et-finances/avis-publics-et-appels-doffres",
@@ -1133,6 +1133,34 @@
    "source": "Ville de Mont-Tremblant",
    "titre": "Candidature spontanée",
    "url": "https://vdmt.ca/emplois",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Ville de Sainte-Thérèse",
+   "titre": "Appels d'offres et avis publics",
+   "url": "https://www.sainte-therese.ca/ville/administration/appels-doffres-et-avis-publics",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Ville de Sainte-Thérèse",
+   "titre": "Offres d'emploi",
+   "url": "https://www.sainte-therese.ca/emplois",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Ville de Sainte-Thérèse",
+   "titre": "Offres d'emploi",
+   "url": "https://www.sainte-therese.ca/recherche-par-mot?q=Offres%20d%27emploi",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Ville de Sainte-Thérèse",
+   "titre": "Toutes les offres d'emplois",
+   "url": "https://atlas.workland.com/careers/sainte-therese?open=jobs",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-12"
   },
@@ -1221,37 +1249,23 @@
    "vuLe": "2026-12-12"
   },
   {
-   "source": "Ville de Sainte-Thérèse",
-   "titre": "Appels d'offres et avis publics",
-   "url": "https://www.sainte-therese.ca/ville/administration/appels-doffres-et-avis-publics",
+   "source": "Ville de Sainte-Adèle",
+   "titre": "Offres d'emplois",
+   "url": "https://jobs.glowinthecloud.com/vdsa-emploi",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-12"
   },
   {
-   "source": "Ville de Sainte-Thérèse",
-   "titre": "Offres d'emploi",
-   "url": "https://www.sainte-therese.ca/emplois",
+   "source": "Ville de Sainte-Adèle",
+   "titre": "Candidature spontanée",
+   "url": "https://jobs.glowinthecloud.com/vdsa-emploi",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-12"
   },
   {
-   "source": "Ville de Sainte-Thérèse",
-   "titre": "Offres d'emploi",
-   "url": "https://www.sainte-therese.ca/recherche-par-mot?q=Offres%20d%27emploi",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "Ville de Sainte-Thérèse",
-   "titre": "Toutes les offres d'emplois",
-   "url": "https://atlas.workland.com/careers/sainte-therese?open=jobs",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "Ville de Boisbriand",
-   "titre": "Site carrière par Teamtailor",
-   "url": "https://www.teamtailor.com/?utm_campaign=poweredby&utm_content=emploi.boisbriand.ca&utm_medium=referral&utm_source=career-site",
+   "source": "Ville de Sainte-Adèle",
+   "titre": "Fermer la rubrique",
+   "url": "https://vdsa.ca/emplois",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-12"
   },
@@ -1389,41 +1403,6 @@
    "vuLe": "2026-12-12"
   },
   {
-   "source": "Ville de Sainte-Adèle",
-   "titre": "Offres d'emplois",
-   "url": "https://jobs.glowinthecloud.com/vdsa-emploi",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "Ville de Sainte-Adèle",
-   "titre": "Candidature spontanée",
-   "url": "https://jobs.glowinthecloud.com/vdsa-emploi",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "Ville de Sainte-Adèle",
-   "titre": "Fermer la rubrique",
-   "url": "https://vdsa.ca/emplois",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "Municipalité de Piedmont",
-   "titre": "Offres d'emploi",
-   "url": "https://www.piedmont.ca/fr/municipalite/vie-municipale/offres-d-emploi/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "Municipalité de Piedmont",
-   "titre": "Formulaire de demande d'emploi",
-   "url": "https://www.piedmont.ca/fichiersUpload/fichiers/20260807112737-formulaire-demande-d-emploi-2026.pdf",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
    "source": "Ville de Saint-Sauveur",
    "titre": "Journalier(ère)s opérateur(rice)s",
    "url": "https://jobs.glowinthecloud.com/ville-de-saint-sauveur/20260513001",
@@ -1445,9 +1424,16 @@
    "vuLe": "2026-12-12"
   },
   {
-   "source": "Municipalité de Morin-Heights",
-   "titre": "Contremaître bâtiments, aqueducs et parcs",
-   "url": "https://www.morinheights.com/IMG/pdf/contremaitre_-_batiments_aqueduc_et_parcs_-_offre_d_emploi.pdf",
+   "source": "Municipalité de Piedmont",
+   "titre": "Offres d'emploi",
+   "url": "https://www.piedmont.ca/fr/municipalite/vie-municipale/offres-d-emploi/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Municipalité de Piedmont",
+   "titre": "Formulaire de demande d'emploi",
+   "url": "https://www.piedmont.ca/fichiersUpload/fichiers/20260807112737-formulaire-demande-d-emploi-2026.pdf",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-12"
   },
@@ -1470,6 +1456,13 @@
    "titre": "Journalier(ère) aux travaux publics",
    "url": "https://www.sadl.qc.ca/fichiersUpload/fichiers/20261211115930-journalier-aux-travaux-publics.pdf",
    "raison": "titre métier/technique",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Municipalité de Morin-Heights",
+   "titre": "Contremaître bâtiments, aqueducs et parcs",
+   "url": "https://www.morinheights.com/IMG/pdf/contremaitre_-_batiments_aqueduc_et_parcs_-_offre_d_emploi.pdf",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-12"
   },
   {
@@ -1526,41 +1519,6 @@
    "titre": "Travaux publics et infrastructures Technicien(ne) en génie municipal - Grade 1 Fin d'affichage : 10 janvier 2027",
    "url": "https://lorraine.ca/emplois/permanents/technicienne-en-genie-municipal-grade-1",
    "raison": "titre métier/technique",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "Saint-Colomban",
-   "titre": "Appels d'offres",
-   "url": "https://st-colomban.qc.ca/ville/administration/appels-doffres",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "Saint-Colomban",
-   "titre": "surnuméraire à horaire variable Commis à la bibliothèque (LOI-2026-40)",
-   "url": "https://st-colomban.qc.ca/carrieres/commis-a-la-bibliotheque-bib-2025-07",
-   "raison": "titre métier/technique (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "Saint-Colomban",
-   "titre": "permanent, temps plein Commis au soutien des bibliothèques (LOI-2026-42)",
-   "url": "https://st-colomban.qc.ca/carrieres/commis-au-soutien-des-bibliotheques-loi-2026-42",
-   "raison": "titre métier/technique (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "Saint-Colomban",
-   "titre": "temporaire, temps plein Journalier.ère appariteur-concierge (LOI-2026-41)",
-   "url": "https://st-colomban.qc.ca/carrieres/journalier-appariteur-concierge-tp-2025-40",
-   "raison": "titre métier/technique (Laurentides)",
-   "vuLe": "2026-12-12"
-  },
-  {
-   "source": "Saint-Colomban",
-   "titre": "Permanent, temps plein Journalier.ère appariteur.trice-concierge (LOI-2026-43)",
-   "url": "https://st-colomban.qc.ca/carrieres/journalierere-appariteurtrice-concierge-loi-2026-43",
-   "raison": "titre métier/technique (Laurentides)",
    "vuLe": "2026-12-12"
   },
   {
@@ -1676,6 +1634,41 @@
    "vuLe": "2026-12-12"
   },
   {
+   "source": "Saint-Colomban",
+   "titre": "Appels d'offres",
+   "url": "https://st-colomban.qc.ca/ville/administration/appels-doffres",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Saint-Colomban",
+   "titre": "surnuméraire à horaire variable Commis à la bibliothèque (LOI-2026-40)",
+   "url": "https://st-colomban.qc.ca/carrieres/commis-a-la-bibliotheque-bib-2025-07",
+   "raison": "titre métier/technique (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Saint-Colomban",
+   "titre": "permanent, temps plein Commis au soutien des bibliothèques (LOI-2026-42)",
+   "url": "https://st-colomban.qc.ca/carrieres/commis-au-soutien-des-bibliotheques-loi-2026-42",
+   "raison": "titre métier/technique (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Saint-Colomban",
+   "titre": "temporaire, temps plein Journalier.ère appariteur-concierge (LOI-2026-41)",
+   "url": "https://st-colomban.qc.ca/carrieres/journalier-appariteur-concierge-tp-2025-40",
+   "raison": "titre métier/technique (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
+   "source": "Saint-Colomban",
+   "titre": "Permanent, temps plein Journalier.ère appariteur.trice-concierge (LOI-2026-43)",
+   "url": "https://st-colomban.qc.ca/carrieres/journalierere-appariteurtrice-concierge-loi-2026-43",
+   "raison": "titre métier/technique (Laurentides)",
+   "vuLe": "2026-12-12"
+  },
+  {
    "source": "Ville de Mont-Laurier",
    "titre": "SURVEILLANTS.ES-SAUVETEURS.EUSES ET MONITEURS.TRICES AQUATIQUES (2026-24) En savoir plus",
    "url": "https://www.villemontlaurier.qc.ca/emplois/emploi/surveillantses-sauveteurseuses-et-moniteurstrices-aquatiques-2026-24",
@@ -1768,7 +1761,7 @@
   },
   {
    "source": "Santé Québec Laurentides carrières",
-   "titre": "31 jours restants TPO - Temps partiel occasionnel St-Jérome / Prévost /Ste-Sophie",
+   "titre": "30 jours restants TPO - Temps partiel occasionnel St-Jérome / Prévost /Ste-Sophie",
    "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/assistante-chef-technicienne-en-dietetique-service-des-activites-dalimentation-4/",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-12"
@@ -1789,7 +1782,7 @@
   },
   {
    "source": "Santé Québec Laurentides carrières",
-   "titre": "28 jours restants TPO - Temps partiel occasionnel Ensemble du territoire",
+   "titre": "27 jours restants TPO - Temps partiel occasionnel Ensemble du territoire",
    "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/kinesiologue-remplacement-temps-complet-prevenir-deconditionnement-physique/",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-12"
@@ -1810,7 +1803,7 @@
   },
   {
    "source": "Santé Québec Laurentides carrières",
-   "titre": "24 jours restants TPR - Temps partiel régulier Ste-Thérèse / Blainville / Rosemère / Ste-Anne-des-Plaines",
+   "titre": "23 jours restants TPR - Temps partiel régulier Ste-Thérèse / Blainville / Rosemère / Ste-Anne-des-Plaines",
    "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/travailleur-euse-social-e-readaptation-clientele-jeunesse-deficience-motrice-2/",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-12"
@@ -1831,7 +1824,7 @@
   },
   {
    "source": "Santé Québec Laurentides carrières",
-   "titre": "31 jours restants TPR - Temps partiel régulier Ste-Agathe-des-Monts",
+   "titre": "30 jours restants TPR - Temps partiel régulier Ste-Agathe-des-Monts",
    "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/neuropsychologue-clienteles-en-deficience-motrice-adulte-et-en-unite-de-readaptation-fonctionnelle-intensive-urfi-2/",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-12"
@@ -1852,7 +1845,7 @@
   },
   {
    "source": "Santé Québec Laurentides carrières",
-   "titre": "31 jours restants TC - Temps complet St-Jérome / Prévost /Ste-Sophie",
+   "titre": "30 jours restants TC - Temps complet St-Jérome / Prévost /Ste-Sophie",
    "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/technologue-specialisee-en-echographie-pratique-autonome-remplacement-2/",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-12"
@@ -1873,7 +1866,7 @@
   },
   {
    "source": "Santé Québec Laurentides carrières",
-   "titre": "16 jours restants TC - Temps complet Ste-Agathe-des-Monts",
+   "titre": "15 jours restants TC - Temps complet Ste-Agathe-des-Monts",
    "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/electricienne-poste-services-techniques/",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-12"
@@ -1894,7 +1887,7 @@
   },
   {
    "source": "Santé Québec Laurentides carrières",
-   "titre": "10 jours restants TC - Temps complet St-Jérome / Prévost /Ste-Sophie",
+   "titre": "9 jours restants TC - Temps complet St-Jérome / Prévost /Ste-Sophie",
    "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/travailleur-euse-sociale-remplacement-soutien-a-domicile-dsapa-sad-5/",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-12"
@@ -1915,7 +1908,7 @@
   },
   {
    "source": "Santé Québec Laurentides carrières",
-   "titre": "10 jours restants TPR - Temps partiel régulier Ensemble du territoire",
+   "titre": "9 jours restants TPR - Temps partiel régulier Ensemble du territoire",
    "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/travailleur-euse-sociale-opportunites-a-temps-partiel/",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-12"
@@ -1929,7 +1922,7 @@
   },
   {
    "source": "Santé Québec Laurentides carrières",
-   "titre": "10 jours restants TC - Temps complet Ensemble du territoire",
+   "titre": "9 jours restants TC - Temps complet Ensemble du territoire",
    "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/educateur-trice-ou-technicienne-en-education-specialisee-clientele-0-18-ans/",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-12"
@@ -1943,7 +1936,7 @@
   },
   {
    "source": "Santé Québec Laurentides carrières",
-   "titre": "3 jours restants TC - Temps complet Ste-Agathe-des-Monts",
+   "titre": "2 jours restants TC - Temps complet Ste-Agathe-des-Monts",
    "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/intervenante-sociale-remplacement-evaluation-et-orientation-dpj-3/",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-12"
@@ -2558,16 +2551,16 @@
    "vuLe": "2026-12-12"
   },
   {
-   "source": "Eluta conseiller Laurentides",
-   "titre": "Internships & Student (80)",
-   "url": "https://www.eluta.ca/search?q=conseiller&l=Laurentides%2C+QC",
+   "source": "Eluta analyste Laurentides",
+   "titre": "Internships & Student (46)",
+   "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC",
    "raison": "exclusion (stage/étudiant/ancien employeur)",
    "vuLe": "2026-12-12"
   },
   {
-   "source": "Eluta analyste Laurentides",
-   "titre": "Internships & Student (45)",
-   "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC",
+   "source": "Eluta conseiller Laurentides",
+   "titre": "Internships & Student (79)",
+   "url": "https://www.eluta.ca/search?q=conseiller&l=Laurentides%2C+QC",
    "raison": "exclusion (stage/étudiant/ancien employeur)",
    "vuLe": "2026-12-12"
   },
@@ -2615,16 +2608,16 @@
   },
   {
    "source": "Guichet-Emplois prix de revient Québec",
-   "titre": "<p><span class=\"found\"><strong>{0}</strong></span>job postings found</p> Student monitors, crossing guards and related occupations",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?fn21=45100&sort=M%23results-list-content",
-   "raison": "exclusion (stage/étudiant/ancien employeur)",
+   "titre": "<p><span class=\"found\"><strong>{0}</strong></span>job postings found</p> Electrical and electronics engineers",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?fn21=21310&sort=M%23results-list-content",
+   "raison": "titre métier/technique",
    "vuLe": "2026-12-12"
   },
   {
    "source": "Guichet-Emplois prix de revient Québec",
-   "titre": "<p><span class=\"found\"><strong>{0}</strong></span>job postings found</p> Electrical and electronics engineers",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?fn21=21310&sort=M%23results-list-content",
-   "raison": "titre métier/technique",
+   "titre": "<p><span class=\"found\"><strong>{0}</strong></span>job postings found</p> Student monitors, crossing guards and related occupations",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?fn21=45100&sort=M%23results-list-content",
+   "raison": "exclusion (stage/étudiant/ancien employeur)",
    "vuLe": "2026-12-12"
   },
   {
@@ -2650,15 +2643,15 @@
   },
   {
    "source": "Guichet-Emplois prix de revient Québec",
-   "titre": "<p><span class=\"found\"><strong>{0}</strong></span>job postings found</p> Assemblers and inspectors, electrical appliance, apparatus and equipment manufacturing",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?fn21=94202&sort=M%23results-list-content",
+   "titre": "<p><span class=\"found\"><strong>{0}</strong></span>job postings found</p> Electrical power line and cable workers",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?fn21=72203&sort=M%23results-list-content",
    "raison": "titre métier/technique",
    "vuLe": "2026-12-12"
   },
   {
    "source": "Guichet-Emplois prix de revient Québec",
-   "titre": "<p><span class=\"found\"><strong>{0}</strong></span>job postings found</p> Electrical power line and cable workers",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?fn21=72203&sort=M%23results-list-content",
+   "titre": "<p><span class=\"found\"><strong>{0}</strong></span>job postings found</p> Assemblers and inspectors, electrical appliance, apparatus and equipment manufacturing",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?fn21=94202&sort=M%23results-list-content",
    "raison": "titre métier/technique",
    "vuLe": "2026-12-12"
   },
