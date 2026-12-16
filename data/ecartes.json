@@ -1,10 +1,10 @@
 {
  "date": "2026-12-16",
- "total": 391,
+ "total": 398,
  "ecartes": [
   {
    "source": "Eluta développement économique Laurentides",
-   "titre": "Internships & Student (16)",
+   "titre": "Internships & Student (17)",
    "url": "https://www.eluta.ca/search?q=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC",
    "raison": "exclusion (stage/étudiant/ancien employeur)",
    "vuLe": "2026-12-16"
@@ -39,13 +39,6 @@
   },
   {
    "source": "Eluta commissaire Québec",
-   "titre": "EMPLOI ÉTUDIANT_ Technicienne ou technicien en administration",
-   "url": "https://www.eluta.ca/search?q=commissaire&l=Qu%C3%A9bec",
-   "raison": "exclusion (stage/étudiant/ancien employeur)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Eluta commissaire Québec",
    "titre": "EMPLOI ÉTUDIANT_ Agente ou agent de recherche et de planification socio-économique",
    "url": "https://www.eluta.ca/search?q=commissaire&l=Qu%C3%A9bec",
    "raison": "exclusion (stage/étudiant/ancien employeur)",
@@ -60,15 +53,50 @@
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Opérateur des infrastructures en eaux Société du parc industriel et portuaire de Bécancour CENTRE-DU-QUÉBEC",
+   "titre": "Opérateur des infrastructures en eaux",
    "url": "https://rimq.qc.ca/offre/emplois/municipal/495619/societe-du-parc-industriel-et-portuaire-de-becancour/postes-de-soutien/centre-du-quebec/operateur-des-infrastructures-en-eaux.html",
    "raison": "titre métier/technique",
    "vuLe": "2026-12-16"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Mécanicienne ou mécanicien CVAC Ville de Sorel-Tracy MONTÉRÉGIE",
+   "titre": "Mécanicienne ou mécanicien CVAC",
    "url": "https://rimq.qc.ca/offre/emplois/municipal/495622/ville-de-sorel-tracy/postes-techniques/monteregie/mecanicienne-ou-mecanicien-cvac.html",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Ingénieure ou ingénieur de projets sénior Ville de Rouyn-Noranda",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496260/ville-de-rouyn-noranda/postes-cadres/abitibi-temiscamingue/ingenieure-ou-ingenieur-de-projets-senior.html",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Animateur(-trice)-Chef - Camps de jour Ville de Carignan",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496227/ville-de-carignan/postes-de-soutien/monteregie/animateur-trice-chef-camps-de-jour.html",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Technicien(ne) en ressources humaines Société du parc Jean-Drapeau",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496226/societe-du-parc-jean-drapeau/postes-techniques/montreal/technicien-ne-en-ressources-humaines.html",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Conseillère ou conseiller juridique – Avocate ou avocat Ville de Lévis",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496224/ville-de-levis/professionnels/chaudiere-appalaches/conseillere-ou-conseiller-juridique-avocate-ou-avocat.html",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Aide-journalier.ère temporaire Ville de Beloeil",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496213/ville-de-beloeil/postes-de-soutien/monteregie/aide-journalier-ere-temporaire.html",
    "raison": "titre métier/technique",
    "vuLe": "2026-12-16"
   },
@@ -81,50 +109,29 @@
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Technicien(ne) en environnement (CUM) - Volet échantillonnage de l'air Ville de Montréal",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496153/ville-de-montreal/postes-techniques/montreal/technicien-ne-en-environnement-cum-volet-echantillonnage-de-l-air.html",
+   "titre": "Ingénieure ou ingénieur de projets sénior",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496260/ville-de-rouyn-noranda/postes-cadres/abitibi-temiscamingue/ingenieure-ou-ingenieur-de-projets-senior.html",
    "raison": "titre métier/technique",
    "vuLe": "2026-12-16"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Ingénieur(e) en instrumentation et contrôle du bâtiment Ville de Montréal",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496152/ville-de-montreal/postes-techniques/montreal/ingenieur-e-en-instrumentation-et-controle-du-batiment.html",
+   "titre": "Animateur(-trice)-Chef - Camps de jour",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496227/ville-de-carignan/postes-de-soutien/monteregie/animateur-trice-chef-camps-de-jour.html",
    "raison": "titre métier/technique",
    "vuLe": "2026-12-16"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Pompier ou pompière préventionniste (remplacement) Ville de Dolbeau-Mistassini",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496142/ville-de-dolbeau-mistassini/postes-de-soutien/saguenay-lac-saint-jean/pompier-ou-pompiere-preventionniste-remplacement-.html",
+   "titre": "Technicien.ne en documentation",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496252/ville-de-saint-colomban/postes-techniques/laurentides/technicien-ne-en-documentation.html",
    "raison": "titre métier/technique",
    "vuLe": "2026-12-16"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Chauffeuse ou chauffeur - parc Ville de Dollard-des-Ormeaux",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496139/ville-de-dollard-des-ormeaux/postes-techniques/montreal/chauffeuse-ou-chauffeur-parc.html",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Technicienne ou technicien aux transports Ville de Saint-Jean-sur-Richelieu",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496138/ville-de-saint-jean-sur-richelieu/postes-techniques/monteregie/technicienne-ou-technicien-aux-transports.html",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "VILLE DE SAINTE-CATHERINE-DE-LA-JACQUES-CARTIERTrois municipalités unissent leurs forces pour attirer des médecins de famille",
-   "url": "https://rimq.qc.ca/article/municipal/categorie/sante/77/1234371/trois-municipalites-unissent-leurs-forces-pour-attirer-des-medecins-de-famille.html",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Pompier ou pompière préventionniste (remplacement)",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496142/ville-de-dolbeau-mistassini/postes-de-soutien/saguenay-lac-saint-jean/pompier-ou-pompiere-preventionniste-remplacement-.html",
+   "titre": "Technicien(ne) en ressources humaines",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496226/societe-du-parc-jean-drapeau/postes-techniques/montreal/technicien-ne-en-ressources-humaines.html",
    "raison": "titre métier/technique",
    "vuLe": "2026-12-16"
   },
@@ -144,22 +151,8 @@
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Ingénieur(e) en instrumentation et contrôle du bâtiment",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496152/ville-de-montreal/postes-techniques/montreal/ingenieur-e-en-instrumentation-et-controle-du-batiment.html",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Chauffeuse ou chauffeur - parc",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496139/ville-de-dollard-des-ormeaux/postes-techniques/montreal/chauffeuse-ou-chauffeur-parc.html",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Technicienne ou technicien aux transports",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496138/ville-de-saint-jean-sur-richelieu/postes-techniques/monteregie/technicienne-ou-technicien-aux-transports.html",
+   "titre": "Conseillère ou conseiller juridique – Avocate ou avocat",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496224/ville-de-levis/professionnels/chaudiere-appalaches/conseillere-ou-conseiller-juridique-avocate-ou-avocat.html",
    "raison": "titre métier/technique",
    "vuLe": "2026-12-16"
   },
@@ -339,13 +332,6 @@
    "vuLe": "2026-12-16"
   },
   {
-   "source": "Ville de Montréal - offres d'emploi (montreal.ca)",
-   "titre": "Spécialistes en ressources humaines",
-   "url": "https://montreal.ca/sujets/specialistes-en-ressources-humaines",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-16"
-  },
-  {
    "source": "Mon emploi en tourisme",
    "titre": "Serveur(euse)",
    "url": "https://cqrht.qc.ca/description_de_poste/serveur_serveuse_restauration/",
@@ -514,6 +500,13 @@
    "vuLe": "2026-12-16"
   },
   {
+   "source": "Ville de Montréal - offres d'emploi (montreal.ca)",
+   "titre": "Spécialistes en ressources humaines",
+   "url": "https://montreal.ca/sujets/specialistes-en-ressources-humaines",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
    "source": "Synergie économique Laurentides",
    "titre": "Close Search",
    "url": "https://synergielaurentides.ca/emploi/",
@@ -633,20 +626,6 @@
    "vuLe": "2026-12-16"
   },
   {
-   "source": "Collectif Récolte (offres sur Grenier)",
-   "titre": "Ressources humaines",
-   "url": "https://www.grenier.qc.ca/chroniques/ressources-humaines",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Collectif Récolte (offres sur Grenier)",
-   "titre": "RESSOURCES HUMAINES",
-   "url": "https://www.grenier.qc.ca/chroniques/ressources-humaines",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-16"
-  },
-  {
    "source": "FCEI",
    "titre": "Thinking of hiring a co-op student? Your Manitoba business could benefit!",
    "url": "https://www.cfib-fcei.ca/en/tools-resources/hiring-co-op-student-manitoba",
@@ -657,6 +636,20 @@
    "source": "UPA (Workday)",
    "titre": "Commis à la main-d'œuvre étrangère ()",
    "url": "https://upa.wd10.myworkdayjobs.com/Externe/job/Commis--la-main-d-uvre-trangre_DDP-00099",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Collectif Récolte (offres sur Grenier)",
+   "titre": "Ressources humaines",
+   "url": "https://www.grenier.qc.ca/chroniques/ressources-humaines",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Collectif Récolte (offres sur Grenier)",
+   "titre": "RESSOURCES HUMAINES",
+   "url": "https://www.grenier.qc.ca/chroniques/ressources-humaines",
    "raison": "titre métier/technique",
    "vuLe": "2026-12-16"
   },
@@ -675,20 +668,6 @@
    "vuLe": "2026-12-16"
   },
   {
-   "source": "Sollio Groupe Coopératif",
-   "titre": "Coopérateur",
-   "url": "https://www.cooperateur.coop/",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Sollio Groupe Coopératif",
-   "titre": "Stagiaire en assurances corporatives Direction financière · Montréal, Longueuil",
-   "url": "https://carrieres.sollio.coop/jobs/732354-stagiaire-en-assurances-corporatives",
-   "raison": "exclusion (stage/étudiant/ancien employeur)",
-   "vuLe": "2026-12-16"
-  },
-  {
    "source": "Banque Nationale",
    "titre": "Étudiant·e·s",
    "url": "https://emplois.bnc.ca/fr_CA/careers/studentsandintership",
@@ -699,6 +678,20 @@
    "source": "Banque Nationale",
    "titre": "Students and internships",
    "url": "https://emplois.bnc.ca/en_CA/careers/studentsandintership",
+   "raison": "exclusion (stage/étudiant/ancien employeur)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Sollio Groupe Coopératif",
+   "titre": "Coopérateur",
+   "url": "https://www.cooperateur.coop/",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Sollio Groupe Coopératif",
+   "titre": "Stagiaire en assurances corporatives Direction financière · Montréal, Longueuil",
+   "url": "https://carrieres.sollio.coop/jobs/732354-stagiaire-en-assurances-corporatives",
    "raison": "exclusion (stage/étudiant/ancien employeur)",
    "vuLe": "2026-12-16"
   },
@@ -836,13 +829,6 @@
    "vuLe": "2026-12-16"
   },
   {
-   "source": "MRC de Deux-Montagnes",
-   "titre": "Offres d'emploi",
-   "url": "https://mrc2m.qc.ca/emplois",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
    "source": "MRC Antoine-Labelle",
    "titre": "Offres d'emploi",
    "url": "https://www.mrcal.ca/emplois",
@@ -854,6 +840,55 @@
    "titre": "Postes partiels Pompiers.ères",
    "url": "https://www.mrcal.ca/emplois/pompiers",
    "raison": "titre métier/technique (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "MRC de la Rivière-du-Nord",
+   "titre": "Aller au contenu principal",
+   "url": "https://www.mrcrdn.qc.ca/emplois",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "MRC de la Rivière-du-Nord",
+   "titre": "Préposé(e) à temps plein – Expérience client",
+   "url": "https://d12oqns8b3bfa8.cloudfront.net/mrc-rdn/documentation/Desc_emploi__Prepose_EXP_Plein_PRRDN.pdf?v=1795537871",
+   "raison": "titre métier/technique (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "MRC de la Rivière-du-Nord",
+   "titre": "Préposé(e)s à temps partiel – Expérience client",
+   "url": "https://d12oqns8b3bfa8.cloudfront.net/mrc-rdn/documentation/Desc_emploi_Prepose_EXP_Partiel_PRRDN.pdf?v=1795537872",
+   "raison": "titre métier/technique (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "MRC de la Rivière-du-Nord",
+   "titre": "Préposé(e)s superviseurs à temps partiel",
+   "url": "https://d12oqns8b3bfa8.cloudfront.net/mrc-rdn/documentation/Desc_emploi_Sup_EXP_PRRDN.pdf?v=1795537872",
+   "raison": "titre métier/technique (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "MRC de la Rivière-du-Nord",
+   "titre": "Préposé(e) polyvalent entretien - Temps partiel de semaine",
+   "url": "https://d12oqns8b3bfa8.cloudfront.net/mrc-rdn/documentation/Preposee-polyvalent-entretien-temps-partiel-de-semaine-soir.pdf?v=1796052900",
+   "raison": "titre métier/technique (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "MRC de la Rivière-du-Nord",
+   "titre": "Préposé(e) polyvalent entretien - Temps partiel fin de semaine",
+   "url": "https://d12oqns8b3bfa8.cloudfront.net/mrc-rdn/documentation/Preposee-polyvalent-entretien-temps-partiel-fin-de-semaine-soir.pdf?v=1796052880",
+   "raison": "titre métier/technique (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "MRC de Deux-Montagnes",
+   "titre": "Offres d'emploi",
+   "url": "https://mrc2m.qc.ca/emplois",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-16"
   },
   {
@@ -913,45 +948,59 @@
    "vuLe": "2026-12-16"
   },
   {
-   "source": "MRC de la Rivière-du-Nord",
-   "titre": "Aller au contenu principal",
-   "url": "https://www.mrcrdn.qc.ca/emplois",
+   "source": "Ville de Mirabel",
+   "titre": "Appels d'offres et contrats",
+   "url": "https://www.mirabel.ca/appels-offres-listes-contrats",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-16"
   },
   {
-   "source": "MRC de la Rivière-du-Nord",
-   "titre": "Préposé(e) à temps plein – Expérience client",
-   "url": "https://d12oqns8b3bfa8.cloudfront.net/mrc-rdn/documentation/Desc_emploi__Prepose_EXP_Plein_PRRDN.pdf?v=1795537871",
+   "source": "Ville de Mirabel",
+   "titre": "Les Portes découvertes des ressources humaines",
+   "url": "https://www.mirabel.ca/evenements/les-portes-decouvertes-des-ressources-humaines",
    "raison": "titre métier/technique (Laurentides)",
    "vuLe": "2026-12-16"
   },
   {
-   "source": "MRC de la Rivière-du-Nord",
-   "titre": "Préposé(e)s à temps partiel – Expérience client",
-   "url": "https://d12oqns8b3bfa8.cloudfront.net/mrc-rdn/documentation/Desc_emploi_Prepose_EXP_Partiel_PRRDN.pdf?v=1795537872",
+   "source": "Ville de Mirabel",
+   "titre": "Formulaire – Programme d'échange pour emplois d'été (Châlons-en-Champagne)",
+   "url": "https://www.mirabel.ca/uploads/3._Culture_loisirs/3.3_Tourisme/offre-de-service-08022018155934.pdf",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Ville de Mirabel",
+   "titre": "Événements 1",
+   "url": "https://www.mirabel.ca/recherche?keyword=Emplois",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Ville de Mirabel",
+   "titre": "Documents et liens 1",
+   "url": "https://www.mirabel.ca/recherche?keyword=Emplois",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Ville de Saint-Eustache emplois",
+   "titre": "Contrats et appels d'offres",
+   "url": "https://www.saint-eustache.ca/ville/administration/contrats-et-appels-doffres",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Ville de Saint-Eustache emplois",
+   "titre": "Consultez la Politique de dotation des ressources humaines",
+   "url": "https://www.saint-eustache.ca/ville/vie-democratique/politiques-et-codes-dethique",
    "raison": "titre métier/technique (Laurentides)",
    "vuLe": "2026-12-16"
   },
   {
-   "source": "MRC de la Rivière-du-Nord",
-   "titre": "Préposé(e)s superviseurs à temps partiel",
-   "url": "https://d12oqns8b3bfa8.cloudfront.net/mrc-rdn/documentation/Desc_emploi_Sup_EXP_PRRDN.pdf?v=1795537872",
-   "raison": "titre métier/technique (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "MRC de la Rivière-du-Nord",
-   "titre": "Préposé(e) polyvalent entretien - Temps partiel de semaine",
-   "url": "https://d12oqns8b3bfa8.cloudfront.net/mrc-rdn/documentation/Preposee-polyvalent-entretien-temps-partiel-de-semaine-soir.pdf?v=1796052900",
-   "raison": "titre métier/technique (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "MRC de la Rivière-du-Nord",
-   "titre": "Préposé(e) polyvalent entretien - Temps partiel fin de semaine",
-   "url": "https://d12oqns8b3bfa8.cloudfront.net/mrc-rdn/documentation/Preposee-polyvalent-entretien-temps-partiel-fin-de-semaine-soir.pdf?v=1796052880",
-   "raison": "titre métier/technique (Laurentides)",
+   "source": "Ville de Saint-Eustache emplois",
+   "titre": "Le Service de police recrute! Joignez-vous à notre équipe",
+   "url": "https://www.saint-eustache.ca/carriere-police-saint-eustache",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-16"
   },
   {
@@ -1018,90 +1067,6 @@
    "vuLe": "2026-12-16"
   },
   {
-   "source": "Ville de Mirabel",
-   "titre": "Appels d'offres et contrats",
-   "url": "https://www.mirabel.ca/appels-offres-listes-contrats",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Ville de Mirabel",
-   "titre": "Les Portes découvertes des ressources humaines",
-   "url": "https://www.mirabel.ca/evenements/les-portes-decouvertes-des-ressources-humaines",
-   "raison": "titre métier/technique (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Ville de Mirabel",
-   "titre": "Formulaire – Programme d'échange pour emplois d'été (Châlons-en-Champagne)",
-   "url": "https://www.mirabel.ca/uploads/3._Culture_loisirs/3.3_Tourisme/offre-de-service-08022018155934.pdf",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Ville de Mirabel",
-   "titre": "Événements 1",
-   "url": "https://www.mirabel.ca/recherche?keyword=Emplois",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Ville de Mirabel",
-   "titre": "Documents et liens 1",
-   "url": "https://www.mirabel.ca/recherche?keyword=Emplois",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Ville de Saint-Eustache emplois",
-   "titre": "Contrats et appels d'offres",
-   "url": "https://www.saint-eustache.ca/ville/administration/contrats-et-appels-doffres",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Ville de Saint-Eustache emplois",
-   "titre": "Consultez la Politique de dotation des ressources humaines",
-   "url": "https://www.saint-eustache.ca/ville/vie-democratique/politiques-et-codes-dethique",
-   "raison": "titre métier/technique (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Ville de Saint-Eustache emplois",
-   "titre": "Le Service de police recrute! Joignez-vous à notre équipe",
-   "url": "https://www.saint-eustache.ca/carriere-police-saint-eustache",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Ville de Sainte-Thérèse",
-   "titre": "Appels d'offres et avis publics",
-   "url": "https://www.sainte-therese.ca/ville/administration/appels-doffres-et-avis-publics",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Ville de Sainte-Thérèse",
-   "titre": "Offres d'emploi",
-   "url": "https://www.sainte-therese.ca/emplois",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Ville de Sainte-Thérèse",
-   "titre": "Offres d'emploi",
-   "url": "https://www.sainte-therese.ca/recherche-par-mot?q=Offres%20d%27emploi",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Ville de Sainte-Thérèse",
-   "titre": "Toutes les offres d'emplois",
-   "url": "https://atlas.workland.com/careers/sainte-therese?open=jobs",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
    "source": "Ville de Mont-Tremblant",
    "titre": "Avis publics",
    "url": "https://vdmt.ca/informations-municipales/administration-et-finances/avis-publics-et-appels-doffres",
@@ -1147,13 +1112,6 @@
    "source": "Ville de Mont-Tremblant",
    "titre": "Candidature spontanée",
    "url": "https://vdmt.ca/emplois",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Ville de Blainville travailler",
-   "titre": "Remplissez le formulaire",
-   "url": "https://blainville.ca/ville/administration-municipale/formulaire-question-recrutement",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-16"
   },
@@ -1242,23 +1200,37 @@
    "vuLe": "2026-12-16"
   },
   {
-   "source": "Ville de Sainte-Adèle",
-   "titre": "Offres d'emplois",
-   "url": "https://jobs.glowinthecloud.com/vdsa-emploi",
+   "source": "Ville de Sainte-Thérèse",
+   "titre": "Appels d'offres et avis publics",
+   "url": "https://www.sainte-therese.ca/ville/administration/appels-doffres-et-avis-publics",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-16"
   },
   {
-   "source": "Ville de Sainte-Adèle",
-   "titre": "Candidature spontanée",
-   "url": "https://jobs.glowinthecloud.com/vdsa-emploi",
+   "source": "Ville de Sainte-Thérèse",
+   "titre": "Offres d'emploi",
+   "url": "https://www.sainte-therese.ca/emplois",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-16"
   },
   {
-   "source": "Ville de Sainte-Adèle",
-   "titre": "Fermer la rubrique",
-   "url": "https://vdsa.ca/emplois",
+   "source": "Ville de Sainte-Thérèse",
+   "titre": "Offres d'emploi",
+   "url": "https://www.sainte-therese.ca/recherche-par-mot?q=Offres%20d%27emploi",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Ville de Sainte-Thérèse",
+   "titre": "Toutes les offres d'emplois",
+   "url": "https://atlas.workland.com/careers/sainte-therese?open=jobs",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Ville de Blainville travailler",
+   "titre": "Remplissez le formulaire",
+   "url": "https://blainville.ca/ville/administration-municipale/formulaire-question-recrutement",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-16"
   },
@@ -1396,6 +1368,48 @@
    "vuLe": "2026-12-16"
   },
   {
+   "source": "Ville de Sainte-Adèle",
+   "titre": "Offres d'emplois",
+   "url": "https://jobs.glowinthecloud.com/vdsa-emploi",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Ville de Sainte-Adèle",
+   "titre": "Candidature spontanée",
+   "url": "https://jobs.glowinthecloud.com/vdsa-emploi",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Ville de Sainte-Adèle",
+   "titre": "Fermer la rubrique",
+   "url": "https://vdsa.ca/emplois",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Ville de Boisbriand",
+   "titre": "Site carrière par Teamtailor",
+   "url": "https://www.teamtailor.com/?utm_campaign=poweredby&utm_content=emploi.boisbriand.ca&utm_medium=referral&utm_source=career-site",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Ville de Prévost",
+   "titre": "Brigadier scolaire - Banque de candidature En savoir plus",
+   "url": "https://www.ville.prevost.qc.ca/emplois/brigadier-scolaire-substitut-1",
+   "raison": "titre métier/technique (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Ville de Prévost",
+   "titre": "Journalier - Saisonnier - Banque de candidature En savoir plus",
+   "url": "https://www.ville.prevost.qc.ca/emplois/journalier-banque-de-candidatures",
+   "raison": "titre métier/technique (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
    "source": "Municipalité de Piedmont",
    "titre": "Offres d'emploi",
    "url": "https://www.piedmont.ca/fr/municipalite/vie-municipale/offres-d-emploi/",
@@ -1459,20 +1473,6 @@
    "vuLe": "2026-12-16"
   },
   {
-   "source": "Ville de Prévost",
-   "titre": "Brigadier scolaire - Banque de candidature En savoir plus",
-   "url": "https://www.ville.prevost.qc.ca/emplois/brigadier-scolaire-substitut-1",
-   "raison": "titre métier/technique (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Ville de Prévost",
-   "titre": "Journalier - Saisonnier - Banque de candidature En savoir plus",
-   "url": "https://www.ville.prevost.qc.ca/emplois/journalier-banque-de-candidatures",
-   "raison": "titre métier/technique (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
    "source": "Sainte-Marguerite-du-Lac-Masson emplois",
    "titre": "Manoeuvre et préposé aux loisirs hivernaux (poste temporaire)",
    "url": "https://lacmasson.com/storage/app/media/uploaded-files/202612-59_manoeuvre_loisirs_hivernaux_interne.pdf",
@@ -1511,6 +1511,76 @@
    "source": "Municipalité de Val-Morin emploi",
    "titre": "Sauveteur.se à la piscine du camp Edphy",
    "url": "https://www.val-morin.ca/images/pdf/Sauveteur.se%20piscine.pdf",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Ville de Sainte-Agathe-des-Monts",
+   "titre": "Perspectives d'emplois",
+   "url": "https://vsadm.ca/notre-ville/carrieres/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Ville de Sainte-Agathe-des-Monts",
+   "titre": "Nos établissements",
+   "url": "https://vsadm.ca/notre-ville/carrieres/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Ville de Sainte-Agathe-des-Monts",
+   "titre": "Voir la description complète",
+   "url": "https://vsadm.ca/notre-ville/carrieres/operateur-en-traitement-des-eaux/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Ville de Sainte-Agathe-des-Monts",
+   "titre": "Voir la description complète",
+   "url": "https://vsadm.ca/notre-ville/carrieres/journaliers-aux-travaux-publics/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Ville de Sainte-Agathe-des-Monts",
+   "titre": "Voir la description complète",
+   "url": "https://vsadm.ca/notre-ville/carrieres/secretaire-genie/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Ville de Sainte-Agathe-des-Monts",
+   "titre": "Voir la description complète",
+   "url": "https://vsadm.ca/notre-ville/carrieres/surveillants-de-plateaux/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Saint-Colomban",
+   "titre": "Appels d'offres",
+   "url": "https://st-colomban.qc.ca/ville/administration/appels-doffres",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Ville de Mont-Laurier",
+   "titre": "SURVEILLANTS.ES-SAUVETEURS.EUSES ET MONITEURS.TRICES AQUATIQUES (2026-24) En savoir plus",
+   "url": "https://www.villemontlaurier.qc.ca/emplois/emploi/surveillantses-sauveteurseuses-et-moniteurstrices-aquatiques-2026-24",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Ville de Mont-Laurier",
+   "titre": "JOURNALIER, JOURNALIÈRE TEMPORAIRE (2026-36) En savoir plus",
+   "url": "https://www.villemontlaurier.qc.ca/emplois/emploi/journalier-journaliere-temporaire-2026-36",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Ville de Mont-Laurier",
+   "titre": "TECHNICIEN, TECHNICIENNE EN GESTION DOCUMENTAIRE (2026-31) En savoir plus",
+   "url": "https://www.villemontlaurier.qc.ca/emplois/emploi/technicien-technicienne-en-gestion-documentaire-2026-31",
    "raison": "titre métier/technique",
    "vuLe": "2026-12-16"
   },
@@ -1627,13 +1697,6 @@
    "vuLe": "2026-12-16"
   },
   {
-   "source": "Saint-Colomban",
-   "titre": "Appels d'offres",
-   "url": "https://st-colomban.qc.ca/ville/administration/appels-doffres",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
    "source": "Municipalité d'Oka",
    "titre": "Responsable administratif(ve) – Ressources humaines et greffe",
    "url": "https://municipalite.oka.qc.ca/emplois/offre-emploi-responsable-administratif-ressources-humaines-greffe/",
@@ -1644,27 +1707,6 @@
    "source": "Municipalité d'Oka",
    "titre": "Technicien administratif en urbanisme et environnement",
    "url": "https://municipalite.oka.qc.ca/emplois/technicien-administratif-en-urbanisme-et-environnement/",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Ville de Mont-Laurier",
-   "titre": "SURVEILLANTS.ES-SAUVETEURS.EUSES ET MONITEURS.TRICES AQUATIQUES (2026-24) En savoir plus",
-   "url": "https://www.villemontlaurier.qc.ca/emplois/emploi/surveillantses-sauveteurseuses-et-moniteurstrices-aquatiques-2026-24",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Ville de Mont-Laurier",
-   "titre": "JOURNALIER, JOURNALIÈRE TEMPORAIRE (2026-36) En savoir plus",
-   "url": "https://www.villemontlaurier.qc.ca/emplois/emploi/journalier-journaliere-temporaire-2026-36",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Ville de Mont-Laurier",
-   "titre": "TECHNICIEN, TECHNICIENNE EN GESTION DOCUMENTAIRE (2026-31) En savoir plus",
-   "url": "https://www.villemontlaurier.qc.ca/emplois/emploi/technicien-technicienne-en-gestion-documentaire-2026-31",
    "raison": "titre métier/technique",
    "vuLe": "2026-12-16"
   },
@@ -1726,6 +1768,125 @@
   },
   {
    "source": "Santé Québec Laurentides carrières",
+   "titre": "105 jours restants TC - Temps complet Mont-Laurier",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/technicienne-en-pharmacie-poste-permanent/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "Voir l'offre",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/technicienne-en-pharmacie-poste-permanent/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "Infirmier(-ère) | Assignation | Prévention et contrôle des infections",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/infirmier-ere-assignation-prevention-et-controle-des-infections/",
+   "raison": "titre métier/technique (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "105 jours restants TC - Temps complet Rivière-Rouge",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/infirmier-ere-assignation-prevention-et-controle-des-infections/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "Voir l'offre",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/infirmier-ere-assignation-prevention-et-controle-des-infections/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "Ergothérapeute | Plusieurs affectations disponibles",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/ergotherapeute-plusieurs-affectations-disponibles-3/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "22 jours restants TC - Temps complet St-Jérome / Prévost /Ste-Sophie",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/ergotherapeute-plusieurs-affectations-disponibles-3/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "Voir l'offre",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/ergotherapeute-plusieurs-affectations-disponibles-3/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "13 jours restants TC - Temps complet St-Jérome / Prévost /Ste-Sophie",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/cheffe-de-secteur-transport-externe-des-usagers/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "Voir l'offre",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/cheffe-de-secteur-transport-externe-des-usagers/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "13 jours restants TC - Temps complet St-Eustache / Mirabel ( St-Canut - St-Benoit)",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/cheffe-de-secteur-logistique-sud-saint-eustache-et-therese-de-blainville/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "Voir l'offre",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/cheffe-de-secteur-logistique-sud-saint-eustache-et-therese-de-blainville/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "6 jours restants TC - Temps complet Ste-Thérèse / Blainville / Rosemère / Ste-Anne-des-Plaines",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/cheffe-dunite-centre-dhebergement-hubert-maisonneuve/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "Voir l'offre",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/cheffe-dunite-centre-dhebergement-hubert-maisonneuve/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "Hygiéniste dentaire en CHSLD et Maisons des aînés",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/hygieniste-dentaire-en-chsld-et-maisons-des-aines-2/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "20 jours restants TC - Temps complet St-Jérome / Prévost /Ste-Sophie",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/hygieniste-dentaire-en-chsld-et-maisons-des-aines-2/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "Voir l'offre",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/hygieniste-dentaire-en-chsld-et-maisons-des-aines-2/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Santé Québec Laurentides carrières",
    "titre": "Travailleur (-euse) social(e) | Santé mentale adulte",
    "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/travailleur-euse-sociale-sante-mentale-adulte/",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
@@ -1733,7 +1894,7 @@
   },
   {
    "source": "Santé Québec Laurentides carrières",
-   "titre": "23 jours restants TC - Temps complet St-Jérome / Prévost /Ste-Sophie",
+   "titre": "22 jours restants TC - Temps complet St-Jérome / Prévost /Ste-Sophie",
    "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/travailleur-euse-sociale-sante-mentale-adulte/",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-16"
@@ -1754,7 +1915,7 @@
   },
   {
    "source": "Santé Québec Laurentides carrières",
-   "titre": "106 jours restants TPO - Temps partiel occasionnel Rivière-Rouge",
+   "titre": "105 jours restants TPO - Temps partiel occasionnel Rivière-Rouge",
    "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/auxiliaire-aux-services-de-sante-et-sociaux-prevention-du-deconditionnement-2/",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-16"
@@ -1775,7 +1936,7 @@
   },
   {
    "source": "Santé Québec Laurentides carrières",
-   "titre": "106 jours restants TPO - Temps partiel occasionnel Mont-Laurier",
+   "titre": "105 jours restants TPO - Temps partiel occasionnel Mont-Laurier",
    "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/auxiliaire-aux-services-de-sante-et-sociaux-prevention-du-deconditionnement/",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-16"
@@ -1784,139 +1945,6 @@
    "source": "Santé Québec Laurentides carrières",
    "titre": "Voir l'offre",
    "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/auxiliaire-aux-services-de-sante-et-sociaux-prevention-du-deconditionnement/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "106 jours restants TPR - Temps partiel régulier Rivière-Rouge",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/technicienne-en-education-specialisee-poste-clientele-adulte-di-tsa-tgc/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "Voir l'offre",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/technicienne-en-education-specialisee-poste-clientele-adulte-di-tsa-tgc/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "Psychologue | Poste à temps partiel | Direction de la protection de la jeunesse (DPJ)",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/psychologue-poste-a-temps-partiel-direction-de-la-protection-de-la-jeunesse-dpj/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "106 jours restants TPR - Temps partiel régulier Mont-Laurier",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/psychologue-poste-a-temps-partiel-direction-de-la-protection-de-la-jeunesse-dpj/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "Voir l'offre",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/psychologue-poste-a-temps-partiel-direction-de-la-protection-de-la-jeunesse-dpj/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "Infirmier(-ière) praticien(ne) spécialisé(e) | Postes permanents | Saint-Jérôme",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/infirmier-iere-praticienne-specialisee-postes-permanents-saint-jerome/",
-   "raison": "titre métier/technique (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "13 jours restants TC - Temps complet St-Jérome / Prévost /Ste-Sophie",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/infirmier-iere-praticienne-specialisee-postes-permanents-saint-jerome/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "Voir l'offre",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/infirmier-iere-praticienne-specialisee-postes-permanents-saint-jerome/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "Ergothérapeute | Poste à temps complet | Clientèle adulte DI-TSA",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/ergotherapeute-poste-a-temps-complet-clientele-adulte-di-tsa/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "106 jours restants TC - Temps complet Rivière-Rouge",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/ergotherapeute-poste-a-temps-complet-clientele-adulte-di-tsa/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "Voir l'offre",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/ergotherapeute-poste-a-temps-complet-clientele-adulte-di-tsa/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "Ergothérapeute | Poste à temps partiel | CHSLD",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/ergotherapeute-poste-a-temps-partiel-chsld/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "106 jours restants TPR - Temps partiel régulier Tremblant / Labelle",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/ergotherapeute-poste-a-temps-partiel-chsld/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "Voir l'offre",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/ergotherapeute-poste-a-temps-partiel-chsld/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "Assistant ou assistante technique en médecine dentaire",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/assistant-ou-assistante-technique-en-medecine-dentaire/",
-   "raison": "titre métier/technique (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "27 jours restants TPO - Temps partiel occasionnel Ste-Agathe-des-Monts",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/assistant-ou-assistante-technique-en-medecine-dentaire/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "Voir l'offre",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/assistant-ou-assistante-technique-en-medecine-dentaire/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "24 jours restants TC - Temps complet MRC d'Antoine-Labelle",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/conseiller-ere-en-recrutement-2/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "Voir l'offre",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/conseiller-ere-en-recrutement-2/",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-16"
   },
@@ -2027,6 +2055,27 @@
   },
   {
    "source": "Cégep de Saint-Jérôme",
+   "titre": "Soins infirmiers Technique",
+   "url": "https://www.cstj.qc.ca/programmes/soins-infirmiers/",
+   "raison": "titre métier/technique (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Cégep de Saint-Jérôme",
+   "titre": "Soins infirmiers (auxiliaires) Technique",
+   "url": "https://fcsei.cstj.qc.ca/programmes/soins-infirmiers-auxiliaires/",
+   "raison": "titre métier/technique (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Cégep de Saint-Jérôme",
+   "titre": "Soins infirmiers (auxiliaires) AEC",
+   "url": "https://fcsei.cstj.qc.ca/programmes/soins-infirmiers-auxiliaires/",
+   "raison": "titre métier/technique (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Cégep de Saint-Jérôme",
    "titre": "Mentorat étudiant",
    "url": "https://www.cstj.qc.ca/services-aux-etudiants/mentorat-etudiant/",
    "raison": "exclusion (stage/étudiant/ancien employeur)",
@@ -2114,202 +2163,6 @@
    "titre": "Service d’aide à l’intégration des étudiants (SAIDE)",
    "url": "https://www.cstj.qc.ca/services-aux-etudiants/saide2/",
    "raison": "exclusion (stage/étudiant/ancien employeur)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CSS de la Rivière-du-Nord",
-   "titre": "Appels d'offres",
-   "url": "https://cssrdn.gouv.qc.ca/a-propos/appels-doffres",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CSS de la Rivière-du-Nord",
-   "titre": "Consultez nos offres d'emploi et de stage",
-   "url": "https://atlas.workland.com/careers/cssrdn?open=jobs",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CSS de la Rivière-du-Nord",
-   "titre": "Travailler au CSSRDN",
-   "url": "https://cssrdn.gouv.qc.ca/carrieres/travailler-a-la-csrdn",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CSS de la Rivière-du-Nord",
-   "titre": "Mise à jour de mon dossier",
-   "url": "https://cssrdn.gouv.qc.ca/carrieres/mise-a-jour-de-mon-dossier",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CSS de la Rivière-du-Nord",
-   "titre": "Portraits d'employés",
-   "url": "https://cssrdn.gouv.qc.ca/carrieres/portraits-demployes",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CSS de la Rivière-du-Nord",
-   "titre": "Voir les offres",
-   "url": "https://atlas.workland.com/careers/cssrdn?open=jobs",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CSS de la Rivière-du-Nord",
-   "titre": "Parcours scolaire",
-   "url": "https://cssrdn.gouv.qc.ca/carrieres/travailler-a-la-csrdn",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CSS de la Rivière-du-Nord",
-   "titre": "Admission et inscription",
-   "url": "https://cssrdn.gouv.qc.ca/carrieres/travailler-a-la-csrdn",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CSS de la Rivière-du-Nord",
-   "titre": "Entretien et développement du parc immobilier",
-   "url": "https://cssrdn.gouv.qc.ca/carrieres/travailler-a-la-csrdn",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CSS de la Rivière-du-Nord",
-   "titre": "Ressources parents",
-   "url": "https://cssrdn.gouv.qc.ca/carrieres/travailler-a-la-csrdn",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CDCQ emplois",
-   "titre": "STAGE POUR ÉTUDIANT.E.S – TGMC Technique génie matériaux composites – Été 2026 – actuellement comblé",
-   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2026/04/Offre_stage_TGMC_Ete_2026-V01.pdf",
-   "raison": "exclusion (stage/étudiant/ancien employeur)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CDCQ emplois",
-   "titre": "STAGE POUR ÉTUDIANT.E.S – TCG Technique comptabilité gestion – Été 2026 – actuellement comblé",
-   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2026/04/Offre_stage_TCG_Ete_2026-V01.pdf",
-   "raison": "exclusion (stage/étudiant/ancien employeur)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CDCQ emplois",
-   "titre": "STAGE POUR ÉTUDIANT.E.S – TIM Technique intégration multimédia – Été 2026 – actuellement comblé",
-   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2026/04/Offre_stage_TIM_Ete_2026-V01.pdf",
-   "raison": "exclusion (stage/étudiant/ancien employeur)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CDCQ emplois",
-   "titre": "STAGE POUR ÉTUDIANT.E.S – TGM Technique de génie mécanique – Été 2026 – actuellement comblé",
-   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2026/04/Offre_stage_TGM_Ete_2026-V01-7.pdf",
-   "raison": "exclusion (stage/étudiant/ancien employeur)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CDCQ emplois",
-   "titre": "STAGE POUR ÉTUDIANT.E.S – SN Sciences de la nature – Été 2026 – actuellement comblé",
-   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2026/04/Offre_stage_SN_Ete_2026-V01.pdf",
-   "raison": "exclusion (stage/étudiant/ancien employeur)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CDCQ emplois",
-   "titre": "Cégep de Saint-Jérôme sous la rubrique emploi",
-   "url": "https://www.cstj.qc.ca/listes-des-emplois-disponibles/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CDCQ emplois",
-   "titre": "Technicien_ne en administration (S2325_TAD_01434)",
-   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2023/10/Technicien-ne-en-administration_oct.2023_S2325_TAD_01434.pdf",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CDCQ emplois",
-   "titre": "Technicien_ne en administration (S2306_TAD_01268)",
-   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2023/09/Technicien-ne-en-adminstration_sept_23_S2306_TAD_01268-1-1.pdf",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CDCQ emplois",
-   "titre": "Étudiant en TGMC (temps partiel hiver 2023)",
-   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2023/01/CDCQ_Offre_emploi_etudiants_TGM_TGMC_20230131.pdf",
-   "raison": "exclusion (stage/étudiant/ancien employeur)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CDCQ emplois",
-   "titre": "Étudiant en science de la nature (temps partiel hiver 2023)",
-   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2023/01/CDCQ_Offre_emploi_etudiants_Sc_Nat_20230127.pdf",
-   "raison": "exclusion (stage/étudiant/ancien employeur)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CDCQ emplois",
-   "titre": "Étudiant en TGMC (temps partiel hiver 2023)",
-   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2023/01/CDCQ_Offre_emploi_etudiants_TGMC_20221216.pdf",
-   "raison": "exclusion (stage/étudiant/ancien employeur)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CDCQ emplois",
-   "titre": "Étudiant en science de la nature (temps partiel hiver 2023)",
-   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2023/01/CDCQ_Offre_emploi_etudiants_Sc_Nat_20221216.pdf",
-   "raison": "exclusion (stage/étudiant/ancien employeur)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CDCQ emplois",
-   "titre": "Technicien(ne) en administration, Concours S3921-TAD 01268",
-   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2021/09/S3921-TAD_01268.pdf",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CDCQ emplois",
-   "titre": "Technicien(ne) en matériaux composites (Concours 41.19-TTP)",
-   "url": "https://www.cstj.qc.ca/wp-content/uploads/2019/08/TTP_CDCQ_S41.19-TTP_ao%C3%BBt2019.pdf",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CDCQ emplois",
-   "titre": "Technicien(ne) en matériaux composites (Concours 17.19-TTP)",
-   "url": "https://www.cstj.qc.ca/wp-content/uploads/2019/04/TTP_CDCQ_17.19-TTPAtelier_avril_2019.pdf",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CDCQ emplois",
-   "titre": "Technicien(ne) en matériaux composites (Concours 18.19-TTP)",
-   "url": "https://www.cstj.qc.ca/wp-content/uploads/2019/04/TTP_CDCQ_18.19-TTPlaboratoire_rempl_F_Lapierre_avril_2019.pdf",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CDCQ emplois",
-   "titre": "Technicien(ne) en matériaux composites (Concours 19.19-TTP)",
-   "url": "https://www.cstj.qc.ca/wp-content/uploads/2019/04/TTP_CDCQ_19.19-TTPlaboratoire_atelier_avril_2019.pdf",
-   "raison": "titre métier/technique",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CDCQ emplois",
-   "titre": "Technicien(ne) en génie mécanique (Concours 20.19-TTP)",
-   "url": "https://www.cstj.qc.ca/wp-content/uploads/2019/05/TTP_CDCQ_20.19-TTP_avril2019.pdf",
-   "raison": "titre métier/technique",
    "vuLe": "2026-12-16"
   },
   {
@@ -2439,6 +2292,202 @@
    "vuLe": "2026-12-16"
   },
   {
+   "source": "CDCQ emplois",
+   "titre": "STAGE POUR ÉTUDIANT.E.S – TGMC Technique génie matériaux composites – Été 2026 – actuellement comblé",
+   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2026/04/Offre_stage_TGMC_Ete_2026-V01.pdf",
+   "raison": "exclusion (stage/étudiant/ancien employeur)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CDCQ emplois",
+   "titre": "STAGE POUR ÉTUDIANT.E.S – TCG Technique comptabilité gestion – Été 2026 – actuellement comblé",
+   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2026/04/Offre_stage_TCG_Ete_2026-V01.pdf",
+   "raison": "exclusion (stage/étudiant/ancien employeur)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CDCQ emplois",
+   "titre": "STAGE POUR ÉTUDIANT.E.S – TIM Technique intégration multimédia – Été 2026 – actuellement comblé",
+   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2026/04/Offre_stage_TIM_Ete_2026-V01.pdf",
+   "raison": "exclusion (stage/étudiant/ancien employeur)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CDCQ emplois",
+   "titre": "STAGE POUR ÉTUDIANT.E.S – TGM Technique de génie mécanique – Été 2026 – actuellement comblé",
+   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2026/04/Offre_stage_TGM_Ete_2026-V01-7.pdf",
+   "raison": "exclusion (stage/étudiant/ancien employeur)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CDCQ emplois",
+   "titre": "STAGE POUR ÉTUDIANT.E.S – SN Sciences de la nature – Été 2026 – actuellement comblé",
+   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2026/04/Offre_stage_SN_Ete_2026-V01.pdf",
+   "raison": "exclusion (stage/étudiant/ancien employeur)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CDCQ emplois",
+   "titre": "Cégep de Saint-Jérôme sous la rubrique emploi",
+   "url": "https://www.cstj.qc.ca/listes-des-emplois-disponibles/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CDCQ emplois",
+   "titre": "Technicien_ne en administration (S2325_TAD_01434)",
+   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2023/10/Technicien-ne-en-administration_oct.2023_S2325_TAD_01434.pdf",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CDCQ emplois",
+   "titre": "Technicien_ne en administration (S2306_TAD_01268)",
+   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2023/09/Technicien-ne-en-adminstration_sept_23_S2306_TAD_01268-1-1.pdf",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CDCQ emplois",
+   "titre": "Étudiant en TGMC (temps partiel hiver 2023)",
+   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2023/01/CDCQ_Offre_emploi_etudiants_TGM_TGMC_20230131.pdf",
+   "raison": "exclusion (stage/étudiant/ancien employeur)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CDCQ emplois",
+   "titre": "Étudiant en science de la nature (temps partiel hiver 2023)",
+   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2023/01/CDCQ_Offre_emploi_etudiants_Sc_Nat_20230127.pdf",
+   "raison": "exclusion (stage/étudiant/ancien employeur)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CDCQ emplois",
+   "titre": "Étudiant en TGMC (temps partiel hiver 2023)",
+   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2023/01/CDCQ_Offre_emploi_etudiants_TGMC_20221216.pdf",
+   "raison": "exclusion (stage/étudiant/ancien employeur)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CDCQ emplois",
+   "titre": "Étudiant en science de la nature (temps partiel hiver 2023)",
+   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2023/01/CDCQ_Offre_emploi_etudiants_Sc_Nat_20221216.pdf",
+   "raison": "exclusion (stage/étudiant/ancien employeur)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CDCQ emplois",
+   "titre": "Technicien(ne) en administration, Concours S3921-TAD 01268",
+   "url": "https://www.cdcq.qc.ca/wp-content/uploads/2021/09/S3921-TAD_01268.pdf",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CDCQ emplois",
+   "titre": "Technicien(ne) en matériaux composites (Concours 41.19-TTP)",
+   "url": "https://www.cstj.qc.ca/wp-content/uploads/2019/08/TTP_CDCQ_S41.19-TTP_ao%C3%BBt2019.pdf",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CDCQ emplois",
+   "titre": "Technicien(ne) en matériaux composites (Concours 17.19-TTP)",
+   "url": "https://www.cstj.qc.ca/wp-content/uploads/2019/04/TTP_CDCQ_17.19-TTPAtelier_avril_2019.pdf",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CDCQ emplois",
+   "titre": "Technicien(ne) en matériaux composites (Concours 18.19-TTP)",
+   "url": "https://www.cstj.qc.ca/wp-content/uploads/2019/04/TTP_CDCQ_18.19-TTPlaboratoire_rempl_F_Lapierre_avril_2019.pdf",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CDCQ emplois",
+   "titre": "Technicien(ne) en matériaux composites (Concours 19.19-TTP)",
+   "url": "https://www.cstj.qc.ca/wp-content/uploads/2019/04/TTP_CDCQ_19.19-TTPlaboratoire_atelier_avril_2019.pdf",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CDCQ emplois",
+   "titre": "Technicien(ne) en génie mécanique (Concours 20.19-TTP)",
+   "url": "https://www.cstj.qc.ca/wp-content/uploads/2019/05/TTP_CDCQ_20.19-TTP_avril2019.pdf",
+   "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CSS de la Rivière-du-Nord",
+   "titre": "Appels d'offres",
+   "url": "https://cssrdn.gouv.qc.ca/a-propos/appels-doffres",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CSS de la Rivière-du-Nord",
+   "titre": "Consultez nos offres d'emploi et de stage",
+   "url": "https://atlas.workland.com/careers/cssrdn?open=jobs",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CSS de la Rivière-du-Nord",
+   "titre": "Travailler au CSSRDN",
+   "url": "https://cssrdn.gouv.qc.ca/carrieres/travailler-a-la-csrdn",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CSS de la Rivière-du-Nord",
+   "titre": "Mise à jour de mon dossier",
+   "url": "https://cssrdn.gouv.qc.ca/carrieres/mise-a-jour-de-mon-dossier",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CSS de la Rivière-du-Nord",
+   "titre": "Portraits d'employés",
+   "url": "https://cssrdn.gouv.qc.ca/carrieres/portraits-demployes",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CSS de la Rivière-du-Nord",
+   "titre": "Voir les offres",
+   "url": "https://atlas.workland.com/careers/cssrdn?open=jobs",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CSS de la Rivière-du-Nord",
+   "titre": "Parcours scolaire",
+   "url": "https://cssrdn.gouv.qc.ca/carrieres/travailler-a-la-csrdn",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CSS de la Rivière-du-Nord",
+   "titre": "Admission et inscription",
+   "url": "https://cssrdn.gouv.qc.ca/carrieres/travailler-a-la-csrdn",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CSS de la Rivière-du-Nord",
+   "titre": "Entretien et développement du parc immobilier",
+   "url": "https://cssrdn.gouv.qc.ca/carrieres/travailler-a-la-csrdn",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CSS de la Rivière-du-Nord",
+   "titre": "Ressources parents",
+   "url": "https://cssrdn.gouv.qc.ca/carrieres/travailler-a-la-csrdn",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
    "source": "CCI Argenteuil emplois",
    "titre": "Salon de l’emploi d’Argenteuil",
    "url": "https://cciargenteuil.ca/salon-de-lemploi-dargenteuil/",
@@ -2468,6 +2517,55 @@
   },
   {
    "source": "CCI Thérèse-De Blainville carrières",
+   "titre": "Nos ailes locales",
+   "url": "https://www.ccitb.ca/la-ccitb/carrieres/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CCI Thérèse-De Blainville (Chambre de commerce)",
+   "titre": "travailleur éloigné du marché du travail",
+   "url": "https://www.emploiquebec.gouv.qc.ca/entreprises/recruter/aide-financiere-a-lembauche/subventions-salariales-pour-employes/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CCI Thérèse-De Blainville (Chambre de commerce)",
+   "titre": "travailleur expérimenté (50 ans et plus)",
+   "url": "https://www.quebec.ca/entreprises-et-travailleurs-autonomes/administrer-gerer/embauche-gestion-personnel/recruter/embaucher-travailleurs-experimentes",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CCI Thérèse-De Blainville (Chambre de commerce)",
+   "titre": "travailleur handicapé",
+   "url": "https://www.emploiquebec.gouv.qc.ca/entreprises/recruter/aide-financiere-a-lembauche/integration-des-personnes-handicapees/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CCI Thérèse-De Blainville (Chambre de commerce)",
+   "titre": "Opération main-d’œuvre – Mesures ciblées pour certains secteurs prioritaires",
+   "url": "https://www.quebec.ca/gouvernement/ministere/emploi-solidarite-sociale/publications/operation-maindoeuvre",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CCI Thérèse-De Blainville (Chambre de commerce)",
+   "titre": "Boîte à outils",
+   "url": "https://www.ccitb.ca/la-ccitb/carrieres/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CCI Thérèse-De Blainville (Chambre de commerce)",
+   "titre": "Soutien aux entreprises",
+   "url": "https://www.ccitb.ca/la-ccitb/carrieres/",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "CCI Thérèse-De Blainville (Chambre de commerce)",
    "titre": "Nos ailes locales",
    "url": "https://www.ccitb.ca/la-ccitb/carrieres/",
    "raison": "titre sans mot-clé reconnu (Laurentides)",
@@ -2573,72 +2671,16 @@
   },
   {
    "source": "Eluta analyste Laurentides",
-   "titre": "Internships & Student (47)",
+   "titre": "Internships & Student (46)",
    "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC",
    "raison": "exclusion (stage/étudiant/ancien employeur)",
    "vuLe": "2026-12-16"
   },
   {
    "source": "Eluta conseiller Laurentides",
-   "titre": "Internships & Student (72)",
+   "titre": "Internships & Student (67)",
    "url": "https://www.eluta.ca/search?q=conseiller&l=Laurentides%2C+QC",
    "raison": "exclusion (stage/étudiant/ancien employeur)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CCI Thérèse-De Blainville (Chambre de commerce)",
-   "titre": "travailleur éloigné du marché du travail",
-   "url": "https://www.emploiquebec.gouv.qc.ca/entreprises/recruter/aide-financiere-a-lembauche/subventions-salariales-pour-employes/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CCI Thérèse-De Blainville (Chambre de commerce)",
-   "titre": "travailleur expérimenté (50 ans et plus)",
-   "url": "https://www.quebec.ca/entreprises-et-travailleurs-autonomes/administrer-gerer/embauche-gestion-personnel/recruter/embaucher-travailleurs-experimentes",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CCI Thérèse-De Blainville (Chambre de commerce)",
-   "titre": "travailleur handicapé",
-   "url": "https://www.emploiquebec.gouv.qc.ca/entreprises/recruter/aide-financiere-a-lembauche/integration-des-personnes-handicapees/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CCI Thérèse-De Blainville (Chambre de commerce)",
-   "titre": "Opération main-d’œuvre – Mesures ciblées pour certains secteurs prioritaires",
-   "url": "https://www.quebec.ca/gouvernement/ministere/emploi-solidarite-sociale/publications/operation-maindoeuvre",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CCI Thérèse-De Blainville (Chambre de commerce)",
-   "titre": "Boîte à outils",
-   "url": "https://www.ccitb.ca/la-ccitb/carrieres/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CCI Thérèse-De Blainville (Chambre de commerce)",
-   "titre": "Soutien aux entreprises",
-   "url": "https://www.ccitb.ca/la-ccitb/carrieres/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "CCI Thérèse-De Blainville (Chambre de commerce)",
-   "titre": "Nos ailes locales",
-   "url": "https://www.ccitb.ca/la-ccitb/carrieres/",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
-   "vuLe": "2026-12-16"
-  },
-  {
-   "source": "Laurentides International (carrières)",
-   "titre": "Recrutement de professionnels en exportation",
-   "url": "https://www.laurentidesinternational.com/services/recrutement-de-professionnels-en-exportation",
-   "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-16"
   },
   {
@@ -2737,6 +2779,13 @@
    "titre": "<p><span class=\"found\"><strong>{0}</strong></span>job postings found</p> Machine operators and inspectors, electrical apparatus manufacturing",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?fn21=94205&sort=M%23results-list-content",
    "raison": "titre métier/technique",
+   "vuLe": "2026-12-16"
+  },
+  {
+   "source": "Laurentides International (carrières)",
+   "titre": "Recrutement de professionnels en exportation",
+   "url": "https://www.laurentidesinternational.com/services/recrutement-de-professionnels-en-exportation",
+   "raison": "titre sans mot-clé reconnu (Laurentides)",
    "vuLe": "2026-12-16"
   }
  ]

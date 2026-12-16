@@ -1,17 +1,41 @@
 {
- "genereLe": "2026-12-16T03:23:46.815Z",
+ "genereLe": "2026-12-16T18:36:24.305Z",
  "date": "2026-12-16",
  "sourcesTotal": 151,
  "statuts": {
-  "ok": 87,
+  "ok": 90,
   "aucun poste": 44,
   "vide": 15,
-  "echec": 5
+  "echec": 2
  },
- "nouveauxCeJour": 146,
- "nouveauxTotal": 270,
+ "nouveauxCeJour": 58,
+ "nouveauxTotal": 297,
  "fenetreJours": 3,
  "nouveaux": [
+  {
+   "source": "Eluta analyste Laurentides",
+   "titre": "Analyste de la comptabilité/paie - Accounting/Payroll Analyst",
+   "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC",
+   "vuLe": "2026-12-16",
+   "pre": 9
+  },
+  {
+   "source": "Eluta analyste Laurentides",
+   "titre": "Analyste financier principal/ Lead Financial Analyst",
+   "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC",
+   "vuLe": "2026-12-16",
+   "pre": 9
+  },
+  {
+   "source": "Eluta analyste Laurentides",
+   "titre": "Analyste, Trésorerie / Analyst, Treasury",
+   "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC",
+   "vuLe": "2026-12-16",
+   "pre": 9,
+   "apercu": "1511 analyste jobs in Laurentides, QC on Eluta.ca - Search high quality jobs, direct from employer websites.",
+   "tele": "incertain",
+   "echeance": "jusqu'au rapport des écarts, en explorant les données pour en tirer "
+  },
   {
    "source": "Eluta analyste Laurentides",
    "titre": "Analyste financier / Analyste financière (FP A)",
@@ -31,6 +55,57 @@
   },
   {
    "source": "Eluta conseiller Laurentides",
+   "titre": "Conseiller(ère) / Conseiller(ère) principal(e) – Création de valeur, stratégie et transformation des affaires",
+   "url": "https://www.eluta.ca/search?q=conseiller&l=Laurentides%2C+QC",
+   "vuLe": "2026-12-16",
+   "pre": 9
+  },
+  {
+   "source": "Eluta conseiller Laurentides",
+   "titre": "Conseiller principal/Directeur Adjoint, Services-conseils, comptabilité et divulgation financière",
+   "url": "https://www.eluta.ca/search?q=conseiller&l=Laurentides%2C+QC",
+   "vuLe": "2026-12-16",
+   "pre": 9
+  },
+  {
+   "source": "Eluta conseiller Laurentides",
+   "titre": "Conseiller(ère) / Conseiller(ère) principal(e) - Ingénierie financière et modélisation, Assurance",
+   "url": "https://www.eluta.ca/search?q=conseiller&l=Laurentides%2C+QC",
+   "vuLe": "2026-12-16",
+   "pre": 9
+  },
+  {
+   "source": "Eluta conseiller Laurentides",
+   "titre": "Conseiller(ère) / Conseiller(ère) principal(e), Gestion intégrée des risques",
+   "url": "https://www.eluta.ca/search?q=conseiller&l=Laurentides%2C+QC",
+   "vuLe": "2026-12-16",
+   "pre": 9
+  },
+  {
+   "source": "Eluta conseiller Laurentides",
+   "titre": "Conseiller(ère) en ingénierie d'ensembles de données modernes - Conseiller(ère) principal(e)",
+   "url": "https://www.eluta.ca/search?q=conseiller&l=Laurentides%2C+QC",
+   "vuLe": "2026-12-16",
+   "pre": 9
+  },
+  {
+   "source": "Eluta conseiller Laurentides",
+   "titre": "Conseiller(ère) principal(e), Services-conseils en finance et opérations",
+   "url": "https://www.eluta.ca/search?q=conseiller&l=Laurentides%2C+QC",
+   "vuLe": "2026-12-16",
+   "pre": 9
+  },
+  {
+   "source": "Eluta conseiller Laurentides",
+   "titre": "Conseiller(ère) principal(e)- Services-conseils en gouvernance des données",
+   "url": "https://www.eluta.ca/search?q=conseiller&l=Laurentides%2C+QC",
+   "vuLe": "2026-12-16",
+   "pre": 9,
+   "apercu": "3919 conseiller jobs in Laurentides, QC on Eluta.ca - Search high quality jobs, direct from employer websites.",
+   "tele": "incertain"
+  },
+  {
+   "source": "Eluta conseiller Laurentides",
    "titre": "Premier(ère) conseiller(ère), Services Conseils en comptabilité, Marchés Financiers (Bilingue FR/ANGL)",
    "url": "https://www.eluta.ca/search?q=conseiller&l=Laurentides%2C+QC",
    "vuLe": "2026-12-16",
@@ -44,6 +119,27 @@
    "pre": 9,
    "apercu": "3913 conseiller jobs in Laurentides, QC on Eluta.ca - Search high quality jobs, direct from employer websites.",
    "tele": "incertain"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Analyste financier",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496225/ville-de-saint-jerome/postes-de-soutien/laurentides/analyste-financier.html",
+   "vuLe": "2026-12-16",
+   "pre": 9
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Analyste financier Ville de Saint-Jérôme",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496225/ville-de-saint-jerome/postes-de-soutien/laurentides/analyste-financier.html",
+   "vuLe": "2026-12-16",
+   "pre": 9,
+   "emp": "Ville de Saint-Jérôme",
+   "lieu": "Saint-Jérôme, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-01-05T23:30",
+   "titreOffre": "Analyste financier",
+   "apercu": "Analyste financier - Temporaire - Ville de Saint-Jérôme",
+   "tele": "aucune"
   },
   {
    "source": "Eluta analyste Laurentides",
@@ -157,16 +253,6 @@
    "tele": "aucune"
   },
   {
-   "source": "Eluta développement économique Laurentides",
-   "titre": "Directeur.rice développement des affaires – Bâtiment industriel",
-   "url": "https://www.eluta.ca/search?q=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC",
-   "vuLe": "2026-12-15",
-   "pre": 7,
-   "apercu": "572 développement économique jobs in Laurentides, QC on Eluta.ca - Search high quality jobs, direct from employer websites.",
-   "tele": "hybride",
-   "sal": "salaire annuel de départ est de 46 800,00 $"
-  },
-  {
    "source": "Guichet-Emplois économie circulaire Québec",
    "titre": "<p><span class=\"found\"><strong>{0}</strong></span>job postings found</p> Managers in aquaculture",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?fn21=80022&sort=M%23results-list-content",
@@ -219,6 +305,114 @@
    "tele": "hybride"
   },
   {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "Chef(fe) d’unité – Centre d’hébergement Hubert-Maisonneuve",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/cheffe-dunite-centre-dhebergement-hubert-maisonneuve/",
+   "vuLe": "2026-12-16",
+   "pre": 5,
+   "emp": {
+    "@type": "Organization",
+    "name": ""
+   },
+   "echeance": "2026-12-22T23:59:59-05:00",
+   "titreOffre": "Chef(fe) d’unité &amp;#8211; Centre d&amp;rsquo;hébergement Hubert-Maisonneuve",
+   "apercu": "<h2>Mandat</h2> <div class=\"default-text\"> <span></p> <p>! <strong>Attention </strong>! Veuillez d’abord vous assurer d’avoir créé votre profil sur la plateforme. Une fois cette étape complétée, <strong>retournez sur l’offre d’emploi et cliquez sur <span style=\"text-decoration:underline\">Postuler</span></strong><span style=\"text-decoration:underlin",
+   "tele": "aucune"
+  },
+  {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "Chef(fe) de secteur – Logistique Sud (Saint-Eustache et Thérèse-De Blainville)",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/cheffe-de-secteur-logistique-sud-saint-eustache-et-therese-de-blainville/",
+   "vuLe": "2026-12-16",
+   "pre": 5,
+   "emp": {
+    "@type": "Organization",
+    "name": ""
+   },
+   "echeance": "2026-12-29T23:59:59-05:00",
+   "titreOffre": "Chef(fe) de secteur &amp;#8211; Logistique Sud (Saint-Eustache et Thérèse-De Blainville)",
+   "apercu": "<h2>Mandat</h2> <div class=\"default-text\"> <span></p> <p>! <strong>Attention </strong>! Veuillez d’abord vous assurer d’avoir créé votre profil sur la plateforme. Une fois cette étape complétée, <strong>retournez sur l’offre d’emploi et cliquez sur <span style=\"text-decoration:underline\">Postuler</span></strong><span style=\"text-decoration:underlin",
+   "tele": "hybride"
+  },
+  {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "Chef(fe) de secteur – Transport externe des usagers",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/cheffe-de-secteur-transport-externe-des-usagers/",
+   "vuLe": "2026-12-16",
+   "pre": 5,
+   "emp": {
+    "@type": "Organization",
+    "name": ""
+   },
+   "echeance": "2026-12-29T23:59:59-05:00",
+   "titreOffre": "Chef(fe) de secteur – Transport externe des usagers",
+   "apercu": "<h2>Mandat</h2> <div class=\"default-text\"> <span></p> <p>! <strong>Attention </strong>! Veuillez d’abord vous assurer d’avoir créé votre profil sur la plateforme. Une fois cette étape complétée, <strong>retournez sur l’offre d’emploi et cliquez sur <span style=\"text-decoration:underline\">Postuler</span></strong><span style=\"text-decoration:underlin",
+   "tele": "hybride"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Assistant.e au coordonnateur du camp de jour",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496258/ville-de-saint-colomban/postes-de-soutien/laurentides/assistant-e-au-coordonnateur-du-camp-de-jour.html",
+   "vuLe": "2026-12-16",
+   "pre": 5
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Assistant.e au coordonnateur du camp de jour Ville de Saint-Colomban",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496258/ville-de-saint-colomban/postes-de-soutien/laurentides/assistant-e-au-coordonnateur-du-camp-de-jour.html",
+   "vuLe": "2026-12-16",
+   "pre": 5,
+   "emp": "Ville de Saint-Colomban",
+   "lieu": "Saint-Colomban, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-01-10T00:00",
+   "titreOffre": "Assistant.e au coordonnateur du camp de jour",
+   "apercu": "Assistant.e au coordonnateur du camp de jour - saisonnier - Ville de Saint-Colomban",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "chef.fe animateurs.trices camp de jour Ville de Saint-Colomban",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496263/ville-de-saint-colomban/postes-de-soutien/laurentides/chef-fe-animateurs-trices-camp-de-jour.html",
+   "vuLe": "2026-12-16",
+   "pre": 5,
+   "emp": "Ville de Saint-Colomban",
+   "lieu": "Saint-Colomban, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-01-10T00:00",
+   "titreOffre": "chef.fe animateurs.trices camp de jour",
+   "apercu": "chef.fe animateurs.trices camp de jour - saisonnier - Ville de Saint-Colomban",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Directrice ou directeur, Architecture et solutions technologiques Association des bibliothèques publiques du Québec MONTRÉAL",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/495209/association-des-bibliotheques-publiques-du-quebec/postes-cadres/montreal/directrice-ou-directeur-architecture-et-solutions-technologiques.html",
+   "vuLe": "2026-12-16",
+   "pre": 5,
+   "emp": "Association des bibliothèques publiques du Québec",
+   "lieu": "Montreal, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2026-12-20T00:00",
+   "titreOffre": "Directrice ou directeur, Architecture et solutions technologiques",
+   "apercu": "Relevant de la direction générale, vous aurez pour mission de piloter le pôle Techno, de gérer sa future équipe et d’agir comme principale référence technologique de l’ABPQ pour ce projet. Vous serez responsable de l’architecture, du développement et de l’évolution des solutions numériques. Concrètement, vous travaillerez sous la coordination fonct",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Directrice ou directeur, Expérience citoyenne et bibliothèque Association des bibliothèques publiques du Québec MONTRÉAL",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/495214/association-des-bibliotheques-publiques-du-quebec/postes-cadres/montreal/directrice-ou-directeur-experience-citoyenne-et-bibliotheque.html",
+   "vuLe": "2026-12-16",
+   "pre": 5,
+   "emp": "Association des bibliothèques publiques du Québec",
+   "lieu": "Montreal, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2026-12-20T00:00",
+   "titreOffre": "Directrice ou directeur, Expérience citoyenne et bibliothèque",
+   "apercu": "Relevant de la direction générale, vous aurez pour mission de piloter le pôle Biblio, de mobiliser sa future équipe et d’assurer une relation étroite avec les bibliothèques du Québec. Vous veillerez à ce que l’expérience et les besoins des bibliothèques ainsi que des citoyennes et citoyens soient pleinement pris en compte dans ce projet numérique. ",
+   "tele": "aucune"
+  },
+  {
    "source": "RIMQ emplois municipal",
    "titre": "Directeur Directrice du sport et plein air",
    "url": "https://rimq.qc.ca/offre/emplois/municipal/496110/ville-de-saint-eustache/postes-cadres/laurentides/directeur-directrice-du-sport-et-plein-air.html",
@@ -248,19 +442,29 @@
   },
   {
    "source": "Eluta développement économique Laurentides",
+   "titre": "Agente, agent de gestion financière",
+   "url": "https://www.eluta.ca/search?q=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC",
+   "vuLe": "2026-12-16",
+   "pre": 5
+  },
+  {
+   "source": "Eluta développement économique Laurentides",
+   "titre": "Chef associé(e), Accès au marché, produits biosimilaires et médicaments de marque",
+   "url": "https://www.eluta.ca/search?q=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC",
+   "vuLe": "2026-12-16",
+   "pre": 5,
+   "apercu": "552 développement économique jobs in Laurentides, QC on Eluta.ca - Search high quality jobs, direct from employer websites.",
+   "tele": "hybride",
+   "sal": "SALAIRE : Minimum : 56 647 $ Maximum : 103 015 $"
+  },
+  {
+   "source": "Eluta développement économique Laurentides",
    "titre": "Agente, agent - organisation et logistique des activités",
    "url": "https://www.eluta.ca/search?q=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC",
    "vuLe": "2026-12-16",
    "pre": 5,
    "apercu": "461 développement économique jobs in Laurentides, QC on Eluta.ca - Search high quality jobs, direct from employer websites.",
    "tele": "hybride"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New SaskJobs business development officer December 14, 2026 GTR IMMIGRATION INC. Location Regina (SK) Salary 45,000 and more based on experience - Negotiable SaskJobs Job number: 1567052",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925281?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 5
   },
   {
    "source": "Guichet-Emplois développement économique Montréal",
@@ -294,58 +498,15 @@
   },
   {
    "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com financial analyst December 14, 2026 Scafom Canada Location Etobicoke (ON) Salary $75,000.00 to $92,500.00 annually indeed.com Job number: 10354069859",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925269?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 4
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Jobillico junior financial analyst December 14, 2026 Gestion immobilière Laucandrique Location Brossard (QC) Salary $50,000.00 to $60,000.00 annually Jobillico Job number: 17775744",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50923812?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 4,
-   "apercu": "Look at this job opportunity for a junior financial analyst at Gestion immobilière Laucandrique At Brossard, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New indeed.com financial analyst December 14, 2026 Scafom Canada Location Etobicoke (ON) Salary $75,000.00 to $92,500.00 annually indeed.com Job number: 10354069859",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925269?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 4
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New CivicJobs.ca strategic sourcing analyst December 14, 2026 Saanich Police Department Location Saanich (BC) Salary $115,207.87 annually CivicJobs.ca Job number: 117865",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925882?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 4,
-   "apercu": "Look at this job opportunity for a strategic sourcing analyst at Saanich Police Department At Saanich, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com financial analyst December 14, 2026 Scafom Canada Location Etobicoke (ON) Salary $75,000.00 to $92,500.00 annually indeed.com Job number: 10354069859",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925269?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 4,
-   "apercu": "Look at this job opportunity for a financial analyst at Scafom Canada At Etobicoke, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois développement économique Laurentides",
-   "titre": "Talent.com marketing analyst December 07, 2026 FYidoctors Location Delta (BC) Salary $97,400.00 to $121,800.00 annually Talent.com Job number: 649500712322862157",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50882044?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 4,
-   "apercu": "Look at this job opportunity for a marketing analyst at FYidoctors At Delta, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
    "titre": "New CareerBeacon employer-employee relations coordinator December 15, 2026 Aker Solutions Location St. John's (NL) Salary $27.40 to $62.50 hourly CareerBeacon Job number: 2248187",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50933380?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 3
+  },
+  {
+   "source": "Guichet-Emplois analyste Laurentides",
+   "titre": "New JobsMedia.ca project administration officer December 16, 2026 ForêtCompétences Location Québec (QC) Salary $50,000.00 to $64,000.00 annually JobsMedia.ca Job number: 330140B1797431913",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936876?source=searchresults",
    "vuLe": "2026-12-16",
    "pre": 3
   },
@@ -914,6 +1075,44 @@
    "tele": "hybride"
   },
   {
+   "source": "Saint-Colomban",
+   "titre": "camp de jour Chef.fe animanteurs.trices",
+   "url": "https://st-colomban.qc.ca/carrieres/cheffe-animanteurstrices",
+   "vuLe": "2026-12-16",
+   "pre": 3,
+   "apercu": "Consultez tous les détails concernant l’offre dʼemploi « Chef.fe animanteurs.trices camp de jour (LOI-2026-48) » à la Ville de Saint-Colomban.",
+   "tele": "aucune"
+  },
+  {
+   "source": "Saint-Colomban",
+   "titre": "saisonnier Chef.fe accompagnateurs.trices camp de jour (LOI-2026-49)",
+   "url": "https://st-colomban.qc.ca/carrieres/cheffe-accompagnateurstrices-camp-de-jour-loi-2026-49",
+   "vuLe": "2026-12-16",
+   "pre": 3,
+   "apercu": "Consultez tous les détails concernant l’offre dʼemploi « Chef.fe accompagnateurs.trices camp de jour (LOI-2026-49) » à la Ville de Saint-Colomban.",
+   "tele": "aucune"
+  },
+  {
+   "source": "Saint-Colomban",
+   "titre": "camp de jour Assistant.e au coordonnateur du camp de jour (LOI-2026-47)",
+   "url": "https://st-colomban.qc.ca/carrieres/assistante-au-coordonnateur-du-camp-de-jour-loi-2026-47",
+   "vuLe": "2026-12-16",
+   "pre": 3,
+   "apercu": "Consultez tous les détails concernant l’offre dʼemploi « Assistant.e au coordonnateur du camp de jour (LOI-2026-47) » à la Ville de Saint-Colomban.",
+   "tele": "aucune"
+  },
+  {
+   "source": "MRC Antoine-Labelle",
+   "titre": "Poste occasionnel à temps plein (au moins jusqu'au 1er octobre 2027) Coordonnateur.trice régional.e en sécurité civile et préventionniste incendie (remplacement)",
+   "url": "https://www.mrcal.ca/emplois/coordonnateurtrice-regionale-en-securite-civile-et-preventionniste-incendie",
+   "vuLe": "2026-12-16",
+   "pre": 3,
+   "apercu": "Consultez tous les détails concernant l’offre dʼemploi « Coordonnateur.trice régional.e en sécurité civile et préventionniste incendie (remplacement) » à la MRC d’Antoine-Labelle.",
+   "tele": "aucune",
+   "sal": "Salaire horaire entre 44,06$ et 45,38$",
+   "echeance": "jusqu'au 1er octobre 2027) Coordonnateur"
+  },
+  {
    "source": "BMO",
    "titre": "Financial Center Manager",
    "url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260031294EXTERNALENUS/Financial-Center-Manager",
@@ -923,6 +1122,176 @@
    "lieu": "Indianapolis, Indiana",
    "titreOffre": "Financial Center Manager",
    "apercu": "<div><div><div><div><div><div><div><p style=\"text-align:left\"><span>Application Deadline:</span></p></div></div></div></div></div></div></div>12/06/2026<p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p><p style=\"text-align:left\">Address:</p>135 N Pennsylvania Street<p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></",
+   "tele": "aucune"
+  },
+  {
+   "source": "APDEQ",
+   "titre": "Conseiller·ère en développement des communautés",
+   "url": "https://apdeq.qc.ca/offre-demploi/conseiller%c2%b7ere-en-developpement-des-communautes-2/",
+   "vuLe": "2026-12-16",
+   "pre": 3,
+   "apercu": "La MRC de La Haute-Côte-Nord est à la recherche d'un·e Conseiller·ère en développement des communautés",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Conseillère ou conseiller en développement (tourisme)",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496217/ville-de-levis/professionnels/chaudiere-appalaches/conseillere-ou-conseiller-en-developpement-tourisme-.html",
+   "vuLe": "2026-12-16",
+   "pre": 3
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Coordonnateur(trice) en sécurité incendie et civile",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496240/mrc-des-maskoutains/professionnels/monteregie/coordonnateur-trice-en-securite-incendie-et-civile.html",
+   "vuLe": "2026-12-16",
+   "pre": 3
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Conseiller(ère) en développement des communautés",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496246/mrc-de-la-haute-cote-nord/professionnels/cote-nord/conseiller-ere-en-developpement-des-communautes.html",
+   "vuLe": "2026-12-16",
+   "pre": 3
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Coordonnateur(-trice) – Loisirs",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496231/ville-de-vaudreuil-dorion/postes-techniques/monteregie/coordonnateur-trice-loisirs.html",
+   "vuLe": "2026-12-16",
+   "pre": 3
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Adjoint-e administratif-ive",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496234/ville-de-saint-augustin-de-desmaures/postes-de-soutien/capitale-nationale/adjoint-e-administratif-ive.html",
+   "vuLe": "2026-12-16",
+   "pre": 3
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Conseillère ou conseiller en développement (tourisme) Ville de Lévis",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496217/ville-de-levis/professionnels/chaudiere-appalaches/conseillere-ou-conseiller-en-developpement-tourisme-.html",
+   "vuLe": "2026-12-16",
+   "pre": 3,
+   "emp": "Ville de Lévis",
+   "lieu": "Lévis, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-01-24T23:30",
+   "titreOffre": "Conseillère ou conseiller en développement (tourisme)",
+   "apercu": "Conseillère ou conseiller en développement (tourisme) - Temporaire, temps plein - Ville de Lévis",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Coordonnateur(-trice) – Loisirs Ville de Vaudreuil-Dorion",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496231/ville-de-vaudreuil-dorion/postes-techniques/monteregie/coordonnateur-trice-loisirs.html",
+   "vuLe": "2026-12-16",
+   "pre": 3,
+   "emp": "Ville de Vaudreuil-Dorion",
+   "lieu": "Vaudreuil-Dorion, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-01-03T16:30",
+   "titreOffre": "Coordonnateur(-trice) – Loisirs",
+   "apercu": "Coordonnateur(-trice) – Loisirs - Temporaire, temps plein - Ville de Vaudreuil-Dorion",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Adjoint-e administratif-ive Ville de Saint-Augustin-de-Desmaures",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496234/ville-de-saint-augustin-de-desmaures/postes-de-soutien/capitale-nationale/adjoint-e-administratif-ive.html",
+   "vuLe": "2026-12-16",
+   "pre": 3,
+   "emp": "Ville de Saint-Augustin-de-Desmaures",
+   "lieu": "Saint-Augustin-de-Desmaures, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-01-14T00:00",
+   "titreOffre": "Adjoint-e administratif-ive",
+   "apercu": "Adjoint-e administratif-ive - Permanent, temps plein - Ville de Saint-Augustin-de-Desmaures",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Coordonnateur(trice) en sécurité incendie et civile MRC des Maskoutains",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496240/mrc-des-maskoutains/professionnels/monteregie/coordonnateur-trice-en-securite-incendie-et-civile.html",
+   "vuLe": "2026-12-16",
+   "pre": 3,
+   "emp": "MRC des Maskoutains",
+   "lieu": "Saint-Hyacinthe, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-01-15T12:00",
+   "titreOffre": "Coordonnateur(trice) en sécurité incendie et civile",
+   "apercu": "Coordonnateur(trice) en sécurité incendie et civile - Permanent, temps partiel - MRC des Maskoutains",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Conseiller ou Conseillère en mobilité Ville de Victoriaville",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496261/ville-de-victoriaville/professionnels/centre-du-quebec/conseiller-ou-conseillere-en-mobilite-.html",
+   "vuLe": "2026-12-16",
+   "pre": 3,
+   "emp": "Ville de Victoriaville",
+   "lieu": "Victoriaville, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-01-31T00:00",
+   "titreOffre": "Conseiller ou Conseillère en mobilité ",
+   "apercu": "Conseiller ou Conseillère en mobilité - Temporaire temps plein - Ville de Victoriaville",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Directrice ou directeur génie Ville de Sorel-Tracy MONTÉRÉGIE",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/495321/ville-de-sorel-tracy/postes-cadres/monteregie/directrice-ou-directeur-genie.html",
+   "vuLe": "2026-12-16",
+   "pre": 3,
+   "emp": "Ville de Sorel-Tracy",
+   "lieu": "Sorel-Tracy, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-01-04T00:00",
+   "titreOffre": "Directrice ou directeur génie",
+   "apercu": "DIRECTRICE OU DIRECTEUR GÉNIE Concours no 2027-01-04-01| Date limite pour postuler : 4 janvier 2027 La Ville de Sorel-Tracy est à la recherche d’une personne pour occuper la fonction de directeur ou directrice du Service du génie, qui regroupe les divisions de l’eau, de la gestion des actifs immobiliers et du génie. Relevant du directeur général, l",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Directeur ou Directrice du Service de la gestion du territoire Ville de Victoriaville CENTRE-DU-QUÉBEC",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/494793/ville-de-victoriaville/postes-cadres/centre-du-quebec/directeur-ou-directrice-du-service-de-la-gestion-du-territoire.html",
+   "vuLe": "2026-12-16",
+   "pre": 3,
+   "emp": "Ville de Victoriaville",
+   "lieu": "Victoriaville, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2026-12-18T16:30",
+   "titreOffre": "Directeur ou Directrice du Service de la gestion du territoire",
+   "apercu": "Directeur ou Directrice du Service de la gestion du territoire - Permanent temps plein - Ville de Victoriaville",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Conseiller(ère) en développement des communautés MRC de La Haute-Côte-Nord CÔTE-NORD",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496246/mrc-de-la-haute-cote-nord/professionnels/cote-nord/conseiller-ere-en-developpement-des-communautes.html",
+   "vuLe": "2026-12-16",
+   "pre": 3,
+   "emp": "MRC de La Haute-Côte-Nord",
+   "lieu": "Les Escoumins, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-02-20T00:00",
+   "titreOffre": "Conseiller(ère) en développement des communautés",
+   "apercu": "Conseiller(ère) en développement des communautés - Permanent, temps plein - MRC de La Haute-Côte-Nord",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Coordonnateur aux opérations",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/495454/societe-de-developpement-de-la-baie-james/postes-de-soutien/nord-du-quebec/coordonnateur-aux-operations.html",
+   "vuLe": "2026-12-16",
+   "pre": 3,
+   "emp": "Société de développement de la Baie-James",
+   "lieu": "Matagami, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2026-12-20T00:00",
+   "titreOffre": "Coordonnateur aux opérations",
+   "apercu": "Coordonnateur aux opérations - Permanent - Société de développement de la Baie-James",
    "tele": "aucune"
   },
   {
@@ -1076,47 +1445,6 @@
    "tele": "aucune"
   },
   {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com digital marketing coordinator December 14, 2026 GUARANTEED PARTS Location Lachine (QC) Salary $50,000.00 to $55,000.00 annually indeed.com Job number: 10353932589",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925334?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 3
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com marketing coordinator December 14, 2026 QMC Metering Solutions Location North York (ON) Salary $55,000.00 to $70,000.00 annually indeed.com Job number: 10354156097",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50926634?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 3
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New indeed.com office coordinator December 14, 2026 The Reading Foundation Location Calgary (AB) Salary $25.00 hourly indeed.com Job number: 10353966775",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50923799?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 3,
-   "apercu": "Look at this job opportunity for a office coordinator at The Reading Foundation At Calgary, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New indeed.com office manager December 14, 2026 Architectural Millwork Niagara Location Niagara Falls (ON) Salary $21.91 to $37.50 hourly indeed.com Job number: 10354057834",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50924511?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 3,
-   "apercu": "Look at this job opportunity for a office manager at Architectural Millwork Niagara At Niagara Falls, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Jobillico administrative coordinator December 14, 2026 Fromagerie La Station de Compton Location Compton (QC) Salary $20.79 to $27.36 hourly Jobillico Job number: 17615535",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925266?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 3,
-   "apercu": "Look at this job opportunity for a administrative coordinator at Fromagerie La Station de Compton At Compton, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
    "source": "Sainte-Sophie emplois",
    "titre": "Saisonnier Temps plein Coordonnateur ou coordonnatrice du camp de jour En savoir plus",
    "url": "https://www.stesophie.ca/emplois/coordonnateur-ou-coordonnatrice-du-camp-de-jour",
@@ -1139,155 +1467,6 @@
    "echeance": "date limite pour postuler est à titre indicatif seulement puisque nous "
   },
   {
-   "source": "BMO",
-   "titre": "AI & Agent Enablement Analyst",
-   "url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260021899EXTERNALENUS/AI-Agent-Enablement-Analyst",
-   "vuLe": "2026-12-15",
-   "pre": 3,
-   "apercu": "Apply for AI & Agent Enablement Analyst job with Bank of Montreal in Chicago, IL 60603, United States of America. Data Analytics & Reporting at Bank of Montreal",
-   "tele": "aucune"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Analyste-programmeuse ou analyste-programmeur",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496032/ville-de-shawinigan/professionnels/mauricie/analyste-programmeuse-ou-analyste-programmeur.html",
-   "vuLe": "2026-12-15",
-   "pre": 3
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Chef·fe·s de programme | 4-10 ans | 11-13 ans | Intégration | Camp de jour 2027",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496054/ville-de-sainte-marie/postes-de-soutien/chaudiere-appalaches/chef-fe-s-de-programme-4-10-ans-11-13-ans-integration-camp-de-jour-2027.html",
-   "vuLe": "2026-12-15",
-   "pre": 3
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Coordonnateur·trice | Camp de jour 2027",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496055/ville-de-sainte-marie/postes-de-soutien/chaudiere-appalaches/coordonnateur-trice-camp-de-jour-2027.html",
-   "vuLe": "2026-12-15",
-   "pre": 3
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Chef(fe) de division aquatique et événements spéciaux",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496031/ville-de-saint-lambert/postes-cadres/monteregie/chef-fe-de-division-aquatique-et-evenements-speciaux.html",
-   "vuLe": "2026-12-15",
-   "pre": 3
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Adjoint exécutif ou adjointe exécutive",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496044/ville-de-levis/postes-cadres/chaudiere-appalaches/adjoint-executif-ou-adjointe-executive.html",
-   "vuLe": "2026-12-15",
-   "pre": 3
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Coordonnateur.trice entretien des immeubles",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496070/ville-de-saint-hyacinthe/postes-cadres/monteregie/coordonnateur-trice-entretien-des-immeubles.html",
-   "vuLe": "2026-12-15",
-   "pre": 3
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Chef(fe) de division aquatique et événements spéciaux Ville de Saint-Lambert",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496031/ville-de-saint-lambert/postes-cadres/monteregie/chef-fe-de-division-aquatique-et-evenements-speciaux.html",
-   "vuLe": "2026-12-15",
-   "pre": 3,
-   "emp": "Ville de Saint-Lambert",
-   "lieu": "Saint-Lambert, QC",
-   "sal": "0–0 YEAR",
-   "echeance": "2027-01-10T00:00",
-   "titreOffre": "Chef(fe) de division aquatique et événements spéciaux",
-   "apercu": "Chef(fe) de division aquatique et événements spéciaux - permanent - Ville de Saint-Lambert",
-   "tele": "aucune"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Analyste-programmeuse ou analyste-programmeur Ville de Shawinigan",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496032/ville-de-shawinigan/professionnels/mauricie/analyste-programmeuse-ou-analyste-programmeur.html",
-   "vuLe": "2026-12-15",
-   "pre": 3,
-   "emp": "Ville de Shawinigan",
-   "lieu": "Shawinigan, QC",
-   "sal": "0–0 YEAR",
-   "echeance": "2027-01-04T16:30",
-   "titreOffre": "Analyste-programmeuse ou analyste-programmeur",
-   "apercu": "Analyste-programmeuse ou analyste-programmeur - Poste temporaire, temps plein, col blanc - Ville de Shawinigan",
-   "tele": "aucune"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Conseillère juridique et assistante-greffière ou conseiller juridique et assistant-greffier Ville de Lévis",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496036/ville-de-levis/professionnels/chaudiere-appalaches/conseillere-juridique-et-assistante-greffiere-ou-conseiller-juridique-et-assistant-greffier.html",
-   "vuLe": "2026-12-15",
-   "pre": 3,
-   "emp": "Ville de Lévis",
-   "lieu": "Lévis, QC",
-   "sal": "0–0 YEAR",
-   "echeance": "2027-01-31T00:00",
-   "titreOffre": "Conseillère juridique et assistante-greffière ou conseiller juridique et assistant-greffier",
-   "apercu": "Conseillère juridique et assistante-greffière ou conseiller juridique et assistant-greffier - Permanent, temps plein - Ville de Lévis",
-   "tele": "aucune"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Adjoint exécutif ou adjointe exécutive Ville de Lévis",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496044/ville-de-levis/postes-cadres/chaudiere-appalaches/adjoint-executif-ou-adjointe-executive.html",
-   "vuLe": "2026-12-15",
-   "pre": 3,
-   "emp": "Ville de Lévis",
-   "lieu": "Lévis, QC",
-   "sal": "0–0 YEAR",
-   "echeance": "2027-01-29T00:00",
-   "titreOffre": "Adjoint exécutif ou adjointe exécutive",
-   "apercu": "Adjoint exécutif ou adjointe exécutive - Permanent, temps plein - Ville de Lévis",
-   "tele": "aucune"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Chef·fe·s de programme | 4-10 ans | 11-13 ans | Intégration | Camp de jour 2027 Ville de Sainte-Marie",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496054/ville-de-sainte-marie/postes-de-soutien/chaudiere-appalaches/chef-fe-s-de-programme-4-10-ans-11-13-ans-integration-camp-de-jour-2027.html",
-   "vuLe": "2026-12-15",
-   "pre": 3,
-   "emp": "Ville de Sainte-Marie",
-   "lieu": "Sainte-Marie, QC",
-   "sal": "0–0 YEAR",
-   "echeance": "2027-01-22T00:00",
-   "titreOffre": "Chef·fe·s de programme | 4-10 ans | 11-13 ans | Intégration | Camp de jour 2027",
-   "apercu": "Chef·fe·s de programme | 4-10 ans | 11-13 ans | Intégration | Camp de jour 2027 - Temporaire, temps plein et temps partiel - Ville de Sainte-Marie",
-   "tele": "aucune"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Coordonnateur·trice | Camp de jour 2027 Ville de Sainte-Marie",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496055/ville-de-sainte-marie/postes-de-soutien/chaudiere-appalaches/coordonnateur-trice-camp-de-jour-2027.html",
-   "vuLe": "2026-12-15",
-   "pre": 3,
-   "emp": "Ville de Sainte-Marie",
-   "lieu": "Sainte-Marie, QC",
-   "sal": "0–0 YEAR",
-   "echeance": "2027-01-22T00:00",
-   "titreOffre": "Coordonnateur·trice | Camp de jour 2027",
-   "apercu": "Coordonnateur·trice | Camp de jour 2027 - Temporaire, temps plein et temps partiel - Ville de Sainte-Marie",
-   "tele": "aucune"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Coordonnateur.trice entretien des immeubles Ville de Saint-Hyacinthe",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496070/ville-de-saint-hyacinthe/postes-cadres/monteregie/coordonnateur-trice-entretien-des-immeubles.html",
-   "vuLe": "2026-12-15",
-   "pre": 3,
-   "emp": "Ville de Saint-Hyacinthe",
-   "lieu": "Saint-Hyacinthe, QC",
-   "sal": "0–0 YEAR",
-   "echeance": "2027-01-08T00:00",
-   "titreOffre": "Coordonnateur.trice entretien des immeubles",
-   "apercu": "Coordonnateur.trice entretien des immeubles - Permanent - Ville de Saint-Hyacinthe",
-   "tele": "aucune"
-  },
-  {
    "source": "Guichet-Emplois chargé de projet Laurentides",
    "titre": "JobsMedia.ca industrial engineering project manager December 07, 2026 Groupe EBR Location Québec (QC) Salary $70,000.00 to $100,000.00 annually JobsMedia.ca Job number: 271631B1796637602",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50875963?source=searchresults",
@@ -1295,24 +1474,6 @@
    "pre": 3,
    "apercu": "Look at this job opportunity for a industrial engineering project manager at Groupe EBR At Québec, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
    "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com digital marketing coordinator December 14, 2026 GUARANTEED PARTS Location Lachine (QC) Salary $50,000.00 to $55,000.00 annually indeed.com Job number: 10353932589",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925334?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 3,
-   "apercu": "Look at this job opportunity for a digital marketing coordinator at GUARANTEED PARTS At Lachine, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com marketing coordinator December 14, 2026 QMC Metering Solutions Location North York (ON) Salary $55,000.00 to $70,000.00 annually indeed.com Job number: 10354156097",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50926634?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 3,
-   "apercu": "Look at this job opportunity for a marketing coordinator at QMC Metering Solutions At North York, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "hybride"
   },
   {
    "source": "Guichet-Emplois commissaire Laurentides",
@@ -1333,6 +1494,22 @@
    "tele": "aucune"
   },
   {
+   "source": "Ville de Sainte-Agathe-des-Monts",
+   "titre": "Collecte des matières résiduelles",
+   "url": "https://vsadm.ca/citoyens/matieres-residuelles/",
+   "vuLe": "2026-12-16",
+   "pre": 2,
+   "apercu": "Découvrez le calendrier des collectes et les règlements et les bonnes pratiques à appliquer pour une gestion des déchets optimale.",
+   "tele": "aucune"
+  },
+  {
+   "source": "Guichet-Emplois conseiller principal Laurentides",
+   "titre": "New indeed.com inside sales representative December 16, 2026 Lakeland Communications Vegreville Location Vegreville (AB) Salary $17.00 hourly indeed.com Job number: 10355877918",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936969?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 2
+  },
+  {
    "source": "Guichet-Emplois économie circulaire Québec",
    "titre": "<p><span class=\"found\"><strong>{0}</strong></span>job postings found</p> Landscape and horticulture technicians and specialists",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?fn21=22114&sort=M%23results-list-content",
@@ -1342,6 +1519,21 @@
    "tele": "hybride"
   },
   {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "Technicien(ne) en pharmacie | Poste permanent",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/technicienne-en-pharmacie-poste-permanent/",
+   "vuLe": "2026-12-16",
+   "pre": 2,
+   "emp": {
+    "@type": "Organization",
+    "name": ""
+   },
+   "echeance": "2027-03-31T23:59:59-04:00",
+   "titreOffre": "Technicien(ne) en pharmacie | Poste permanent",
+   "apercu": "<h2>Mandat</h2> <div class=\"default-text\"> <span></p> <p style=\"margin:0cm 0cm 12pt\"><strong><span style=\"font-size:9pt;font-family:Arial, sans-serif\">! Attention |</span></strong><span style=\"font-size:9pt;font-family:Arial, sans-serif\"> Veuillez d&rsquo;abord vous assurer d&rsquo;avoir créé votre profil sur la plateforme. Une fois cette étape com",
+   "tele": "aucune"
+  },
+  {
    "source": "Chantier de l'économie sociale",
    "titre": "Chargé(e) de projet – développement (remplacement de 1 an)",
    "url": "https://chantier.qc.ca/offres-demploi/chargee-de-projet-developpement-remplacement-de-1-an/",
@@ -1349,6 +1541,73 @@
    "pre": 2,
    "tele": "aucune",
    "apercu": " 15 décembre 2026 Chargé(e) de projet – développement (remplacement de 1 an) La personne titulaire a pour mandat de contribuer au développement socioéconomique des territoires de PME MTL Centre-Est, en appuyant des initiatives locales et en mobilisan"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Architecte paysagiste",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496249/ville-de-montreal/professionnels/montreal/architecte-paysagiste.html",
+   "vuLe": "2026-12-16",
+   "pre": 2
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "PRÉVISIONS BUDGÉTAIRES POUR L'ANNÉE 2027Mont-Tremblant mise sur la prudence et la planification",
+   "url": "https://rimq.qc.ca/article/municipal/categorie/finance/80/1234706/mont-tremblant-mise-sur-la-prudence-et-la-planification.html",
+   "vuLe": "2026-12-16",
+   "pre": 2,
+   "apercu": "La Ville de Mont-Tremblant a présenté le 14 décembre ses prévisions budgétaires pour l'année 2027 ainsi que son programme quinquennal d'immobilisations, lors des séances du conseil d&#. . .",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Architecte paysagiste Ville de Montréal",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496249/ville-de-montreal/professionnels/montreal/architecte-paysagiste.html",
+   "vuLe": "2026-12-16",
+   "pre": 2,
+   "emp": "Ville de Montréal",
+   "lieu": "Montréal, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-01-08T00:00",
+   "titreOffre": "Architecte paysagiste",
+   "apercu": "Architecte paysagiste - Emploi permanent - Ville de Montréal",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Technicien.ne en documentation Ville de Saint-Colomban",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496252/ville-de-saint-colomban/postes-techniques/laurentides/technicien-ne-en-documentation.html",
+   "vuLe": "2026-12-16",
+   "pre": 2,
+   "emp": "Ville de Saint-Colomban",
+   "lieu": "Saint-Colomban, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-01-17T00:00",
+   "titreOffre": "Technicien.ne en documentation",
+   "apercu": "Technicien.ne en documentation - temporaire, temps plein - Ville de Saint-Colomban",
+   "tele": "aucune"
+  },
+  {
+   "source": "Eluta développement économique Laurentides",
+   "titre": "Intervenant socioprofessionnel ANJ-8",
+   "url": "https://www.eluta.ca/search?q=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC",
+   "vuLe": "2026-12-16",
+   "pre": 2
+  },
+  {
+   "source": "Guichet-Emplois conseiller Laurentides",
+   "titre": "New indeed.com inside sales representative December 16, 2026 OT Communications Location Calgary (AB) Salary $45,000.00 to $124,000.00 annually indeed.com Job number: 10355844886",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936412?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 2
+  },
+  {
+   "source": "Guichet-Emplois conseiller Laurentides",
+   "titre": "New indeed.com inside sales representative December 16, 2026 Lakeland Communications Vegreville Location Vegreville (AB) Salary $17.00 hourly indeed.com Job number: 10355877918",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936969?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 2,
+   "apercu": "Look at this job opportunity for a inside sales representative at Lakeland Communications Vegreville At Vegreville, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
+   "tele": "aucune"
   },
   {
    "source": "Santé Québec Laurentides carrières",
@@ -1366,35 +1625,12 @@
    "tele": "aucune"
   },
   {
-   "source": "Station Mont Tremblant",
-   "titre": "SEE STATION MONT TREMBLANT JOB OFFERS",
-   "url": "https://www.tremblant.ca/about-us/jobs/station-mont-tremblant",
-   "vuLe": "2026-12-15",
-   "pre": 2,
-   "tele": "aucune",
-   "apercu": " "
-  },
-  {
    "source": "PME MTL carrières",
    "titre": "Chargé(e) de projet - développement (remplacement de 1 an)",
    "url": "https://pmemtl.com/carrieres/charg%C3%A9-e-de-projet-d%C3%A9veloppement",
    "vuLe": "2026-12-15",
    "pre": 2,
    "apercu": "Se joindre à PME MTL Centre-Est, c’est intégrer une équipe engagée et solidaire, où chaque personne a un impact réel sur sa communauté.",
-   "tele": "aucune"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Inspecteur.trice en urbanisme",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495970/municipalite-de-sainte-anne-des-lacs/professionnels/laurentides/inspecteur-trice-en-urbanisme.html",
-   "vuLe": "2026-12-15",
-   "pre": 2,
-   "emp": "Municipalité de Sainte-Anne-des-Lacs",
-   "lieu": "Sainte-Anne-des-Lacs, QC",
-   "sal": "0–0 YEAR",
-   "echeance": "2027-01-25T00:00",
-   "titreOffre": "Inspecteur.trice en urbanisme",
-   "apercu": "Inspecteur.trice en urbanisme - Permanent, temps plein - Municipalité de Sainte-Anne-des-Lacs",
    "tele": "aucune"
   },
   {
@@ -1422,6 +1658,120 @@
    "source": "Guichet-Emplois coût de revient Laurentides",
    "titre": "indeed.com cost accountant December 08, 2026 Karan Recruitment Location Delta (BC) Salary $80,000.00 to $100,000.00 annually indeed.com Job number: 10347661738",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50928443?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller principal Laurentides",
+   "titre": "New SaskJobs social worker December 16, 2026 Saskatchewan Health Authority Location Saskatoon (SK) Salary Pay Band Social Worker - BSW $35.13 to $42.96 (5 step range) SaskJobs Job number: 1567485",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936514?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller principal Laurentides",
+   "titre": "New CivicJobs.ca day camp leader December 16, 2026 Cowichan Valley Regional District Location Duncan (BC) Salary $24.11 hourly CivicJobs.ca Job number: 117891",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936389?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller principal Laurentides",
+   "titre": "New CivicJobs.ca recreation instructor December 16, 2026 Township of Langley Location Langley (BC) Salary $27.01 hourly CivicJobs.ca Job number: 117890",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936386?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller principal Laurentides",
+   "titre": "New Québec emploi chemical processing chief technician December 16, 2026 Solutions bleues canada inc. Location Boucherville (QC) Salary $36.00 hourly Québec emploi Job number: 049acfcf-11c7-409a-9a94-fb046c",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936393?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0,
+   "apercu": "Look at this job opportunity for a chemical processing chief technician at Solutions bleues canada inc. At Boucherville, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
+   "tele": "aucune"
+  },
+  {
+   "source": "Guichet-Emplois conseiller principal Laurentides",
+   "titre": "New indeed.com life skills coach December 16, 2026 Growing Families Society Location Drumheller (AB) Salary $24.00 to $25.00 hourly indeed.com Job number: 10355880012",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936986?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller principal Laurentides",
+   "titre": "New indeed.com sales associate December 16, 2026 DUER Location Banff (AB) Salary $18.00 to $21.00 hourly indeed.com Job number: 10355888074",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936992?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller principal Laurentides",
+   "titre": "New indeed.com customer service representative - call centre December 16, 2026 Another World VR Brampton and Mississauga Location Mississauga (ON) Salary $17.60 hourly indeed.com Job number: 10355879067",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936890?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller principal Laurentides",
+   "titre": "New CareerBeacon associate counsel December 16, 2026 Nova Scotia Nursing and Midwifery Regulator (NSNMR) Location Bedford (NS) Salary $32.86 to $115.38 hourly CareerBeacon Job number: 2248762",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50937057?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller principal Laurentides",
+   "titre": "New indeed.com accountant December 16, 2026 GH Renovations Inc. Location Toronto (ON) Salary $50,000.00 to $60,000.00 annually indeed.com Job number: 10355865879",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936896?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller principal Laurentides",
+   "titre": "New CivicJobs.ca lifeguard December 16, 2026 City of Surrey Location Surrey (BC) Salary $28.71 hourly CivicJobs.ca Job number: 117892",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936878?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller principal Laurentides",
+   "titre": "New indeed.com certified personal trainer December 16, 2026 Connect Performance Location Calgary (AB) Salary $50.00 to $70.00 hourly indeed.com Job number: 10355931753",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50937186?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller principal Laurentides",
+   "titre": "New CareerBeacon case management worker - corrections December 16, 2026 Shelter Nova Scotia Location Halifax (NS) Salary $23.40 to $23.40 hourly CareerBeacon Job number: 2248769",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50937212?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller principal Laurentides",
+   "titre": "New indeed.com human resources consultant December 16, 2026 ST ANDREW'S CENTRE Location Edmonton (AB) Salary $38.19 to $44.68 hourly indeed.com Job number: 10355949143",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50937185?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller principal Laurentides",
+   "titre": "New indeed.com inside sales representative December 16, 2026 Precision Design and Manufacturing Inc Location Westlock (AB) Salary $18.00 to $65.00 hourly indeed.com Job number: 10355925630",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50937152?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller principal Laurentides",
+   "titre": "New indeed.com social worker December 16, 2026 Health Zone Nurse Practitioner-Led Clinic Location London (ON) Salary $79,990.00 to $84,200.00 annually indeed.com Job number: 10355940670",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50937144?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller principal Laurentides",
+   "titre": "New indeed.com sales associate December 16, 2026 COST Cannabis Location Hamilton (ON) Salary $17.95 to $19.00 hourly indeed.com Job number: 10355911821",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50937160?source=searchresults",
    "vuLe": "2026-12-16",
    "pre": 0
   },
@@ -1555,6 +1905,61 @@
    "source": "Guichet-Emplois conseiller principal Laurentides",
    "titre": "New CareerBeacon customer service sales clerk December 15, 2026 Indigo Books & Music Location Whitehorse (YT) Salary $18.51 to $26.00 hourly CareerBeacon Job number: 3981704",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50933997?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois analyste Laurentides",
+   "titre": "New indeed.com office administrator December 16, 2026 DayCon Limited Location McDougall (ON) Salary $18.00 to $30.08 hourly indeed.com Job number: 10355818162",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936429?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0,
+   "apercu": "Look at this job opportunity for a office administrator at DayCon Limited At McDougall, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
+   "tele": "aucune"
+  },
+  {
+   "source": "Guichet-Emplois analyste Laurentides",
+   "titre": "New indeed.com office administrator December 16, 2026 K&S Kelly Tirecraft Location Gatineau (QC) Salary $22.00 to $26.00 hourly indeed.com Job number: 10355838123",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936451?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0,
+   "apercu": "Look at this job opportunity for a office administrator at K&S Kelly Tirecraft At Gatineau, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
+   "tele": "aucune"
+  },
+  {
+   "source": "Guichet-Emplois analyste Laurentides",
+   "titre": "New ApplyToEducation supply chain specialist - procurement December 16, 2026 Niagara Catholic District School Board Location Welland (ON) Salary $74,336.22 to $82,595.77 annually ApplyToEducation Job number: 4085713",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936884?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois analyste Laurentides",
+   "titre": "New indeed.com accountant December 16, 2026 GH Renovations Inc. Location Toronto (ON) Salary $50,000.00 to $60,000.00 annually indeed.com Job number: 10355865879",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936896?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois analyste Laurentides",
+   "titre": "New CareerBeacon data scientist December 16, 2026 Vestcor Location Fredericton (NB) Salary $83,000.00 to $139,000.00 annually CareerBeacon Job number: 2248768",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50937213?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0,
+   "apercu": "Look at this job opportunity for a data scientist at Vestcor At Fredericton, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
+   "tele": "aucune"
+  },
+  {
+   "source": "Guichet-Emplois analyste Laurentides",
+   "titre": "New indeed.com human resources consultant December 16, 2026 ST ANDREW'S CENTRE Location Edmonton (AB) Salary $38.19 to $44.68 hourly indeed.com Job number: 10355949143",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50937185?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois analyste Laurentides",
+   "titre": "New CareerBeacon office administrator December 16, 2026 Lyle Tilley Davidson Location Halifax (NS) Salary $22.00 to $46.21 hourly CareerBeacon Job number: 2242985",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50937171?source=searchresults",
    "vuLe": "2026-12-16",
    "pre": 0
   },
@@ -1773,6 +2178,27 @@
    "tele": "hybride"
   },
   {
+   "source": "Saint-Colomban",
+   "titre": "Poste temporaire à temps plein Technicien.ne en documentation (ADM-2026-46)",
+   "url": "https://st-colomban.qc.ca/carrieres/technicienne-en-documentation-adm-2026-46",
+   "vuLe": "2026-12-16",
+   "pre": 0,
+   "apercu": "Consultez tous les détails concernant l’offre dʼemploi « Technicien.ne en documentation (ADM-2026-46) » à la Ville de Saint-Colomban.",
+   "tele": "aucune"
+  },
+  {
+   "source": "Ville de Boisbriand",
+   "titre": "Préposé(e)s sites et locaux Service des loisirs · Hôtel de Ville de Boisbriand",
+   "url": "https://emploi.boisbriand.ca/jobs/8874237-prepose-e-s-sites-et-locaux",
+   "vuLe": "2026-12-16",
+   "pre": 0,
+   "emp": "Ville de Boisbriand",
+   "sal": "23.38 HOUR",
+   "titreOffre": "Préposé(e)s sites et locaux",
+   "apercu": "Tu es à la recherche d’un poste où ton sens du service, ta polyvalence et ton souci de la qualité font la différence?Tu souhaites contribuer à la préparation, à l’installation et au maintien en bon état des équipements et des différents plateaux municipaux?Tu veux participer au bon fonctionnement et à la sécurité des parcs, gymnases et salles des b",
+   "tele": "aucune"
+  },
+  {
    "source": "BMO",
    "titre": "Retail Relationship Banker",
    "url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260029320EXTERNALENUS/Retail-Relationship-Banker",
@@ -1868,6 +2294,136 @@
    "titreOffre": "Spécialiste en expérience citoyen - Mandat à durée indéterminée",
    "apercu": "Spécialiste en expérience citoyen - Mandat à durée indéterminée - Temps plein, surnuméraire - Ville de Drummondville",
    "tele": "aucune"
+  },
+  {
+   "source": "Guichet-Emplois conseiller Laurentides",
+   "titre": "New SaskJobs social worker December 16, 2026 Saskatchewan Health Authority Location Saskatoon (SK) Salary Pay Band Social Worker - BSW $35.13 to $42.96 (5 step range) SaskJobs Job number: 1567494",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936589?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller Laurentides",
+   "titre": "New SaskJobs social worker December 16, 2026 Saskatchewan Health Authority Location Saskatoon (SK) Salary Pay Band Social Worker - BSW $35.13 to $42.96 (5 step range) SaskJobs Job number: 1567491",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936544?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0,
+   "apercu": "Look at this job opportunity for a social worker at Saskatchewan Health Authority At Saskatoon, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
+   "tele": "aucune"
+  },
+  {
+   "source": "Guichet-Emplois conseiller Laurentides",
+   "titre": "New SaskJobs social worker December 16, 2026 Saskatchewan Health Authority Location Saskatoon (SK) Salary Pay Band Social Worker - BSW $35.13 to $42.96 (5 step range) SaskJobs Job number: 1567485",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936514?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0,
+   "apercu": "Look at this job opportunity for a social worker at Saskatchewan Health Authority At Saskatoon, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
+   "tele": "aucune"
+  },
+  {
+   "source": "Guichet-Emplois conseiller Laurentides",
+   "titre": "New CivicJobs.ca recreation instructor December 16, 2026 Township of Langley Location Langley (BC) Salary $27.01 hourly CivicJobs.ca Job number: 117890",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936386?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller Laurentides",
+   "titre": "New CivicJobs.ca day camp leader December 16, 2026 Cowichan Valley Regional District Location Duncan (BC) Salary $24.11 hourly CivicJobs.ca Job number: 117891",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936389?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller Laurentides",
+   "titre": "New indeed.com life skills coach December 16, 2026 Growing Families Society Location Drumheller (AB) Salary $24.00 to $25.00 hourly indeed.com Job number: 10355880012",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936986?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0,
+   "apercu": "Look at this job opportunity for a life skills coach at Growing Families Society At Drumheller, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
+   "tele": "aucune"
+  },
+  {
+   "source": "Guichet-Emplois conseiller Laurentides",
+   "titre": "New indeed.com sales associate December 16, 2026 DUER Location Banff (AB) Salary $18.00 to $21.00 hourly indeed.com Job number: 10355888074",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936992?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller Laurentides",
+   "titre": "New indeed.com customer service representative - call centre December 16, 2026 Another World VR Brampton and Mississauga Location Mississauga (ON) Salary $17.60 hourly indeed.com Job number: 10355879067",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936890?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0,
+   "apercu": "Look at this job opportunity for a customer service representative - call centre at Another World VR Brampton and Mississauga At Mississauga, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
+   "tele": "aucune"
+  },
+  {
+   "source": "Guichet-Emplois conseiller Laurentides",
+   "titre": "New CareerBeacon associate counsel December 16, 2026 Nova Scotia Nursing and Midwifery Regulator (NSNMR) Location Bedford (NS) Salary $32.86 to $115.38 hourly CareerBeacon Job number: 2248762",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50937057?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller Laurentides",
+   "titre": "New CivicJobs.ca lifeguard December 16, 2026 City of Surrey Location Surrey (BC) Salary $28.71 hourly CivicJobs.ca Job number: 117892",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936878?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0,
+   "apercu": "Look at this job opportunity for a lifeguard at City of Surrey At Surrey, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
+   "tele": "aucune"
+  },
+  {
+   "source": "Guichet-Emplois conseiller Laurentides",
+   "titre": "New indeed.com certified personal trainer December 16, 2026 Connect Performance Location Calgary (AB) Salary $50.00 to $70.00 hourly indeed.com Job number: 10355931753",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50937186?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0,
+   "apercu": "Look at this job opportunity for a certified personal trainer at Connect Performance At Calgary, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
+   "tele": "aucune"
+  },
+  {
+   "source": "Guichet-Emplois conseiller Laurentides",
+   "titre": "New CareerBeacon case management worker - corrections December 16, 2026 Shelter Nova Scotia Location Halifax (NS) Salary $23.40 to $23.40 hourly CareerBeacon Job number: 2248769",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50937212?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0,
+   "apercu": "Look at this job opportunity for a case management worker - corrections at Shelter Nova Scotia At Halifax, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
+   "tele": "aucune"
+  },
+  {
+   "source": "Guichet-Emplois conseiller Laurentides",
+   "titre": "New indeed.com human resources consultant December 16, 2026 ST ANDREW'S CENTRE Location Edmonton (AB) Salary $38.19 to $44.68 hourly indeed.com Job number: 10355949143",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50937185?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
+  },
+  {
+   "source": "Guichet-Emplois conseiller Laurentides",
+   "titre": "New indeed.com inside sales representative December 16, 2026 Precision Design and Manufacturing Inc Location Westlock (AB) Salary $18.00 to $65.00 hourly indeed.com Job number: 10355925630",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50937152?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0,
+   "apercu": "Look at this job opportunity for a inside sales representative at Precision Design and Manufacturing Inc At Westlock, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
+   "tele": "aucune"
+  },
+  {
+   "source": "Guichet-Emplois conseiller Laurentides",
+   "titre": "New indeed.com social worker December 16, 2026 Health Zone Nurse Practitioner-Led Clinic Location London (ON) Salary $79,990.00 to $84,200.00 annually indeed.com Job number: 10355940670",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50937144?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0,
+   "apercu": "Look at this job opportunity for a social worker at Health Zone Nurse Practitioner-Led Clinic At London, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
+   "tele": "aucune"
+  },
+  {
+   "source": "Guichet-Emplois conseiller Laurentides",
+   "titre": "New indeed.com sales associate December 16, 2026 COST Cannabis Location Hamilton (ON) Salary $17.95 to $19.00 hourly indeed.com Job number: 10355911821",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50937160?source=searchresults",
+   "vuLe": "2026-12-16",
+   "pre": 0
   },
   {
    "source": "Guichet-Emplois conseiller Laurentides",
@@ -2050,138 +2606,6 @@
    "tele": "aucune"
   },
   {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com customer service representative - call centre December 14, 2026 A1 Air Conditioning & Heating Location Oakville (ON) Salary $40,000.00 to $45,000.00 annually indeed.com Job number: 10354096419",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925354?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com sales associate December 14, 2026 Acadia Atlantic ULC Location Dartmouth (NS) Salary $20.00 to $24.00 hourly indeed.com Job number: 10354103985",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925276?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New SaskJobs clerk, deli counter December 14, 2026 The Pioneer Co-Operative Association Limited Location Swift Current (SK) Salary $16.32/hr - $21.07/hr SaskJobs Job number: 1567079",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925903?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com sales associate December 14, 2026 Red Apple Stores, ULC Location Invermere (BC) Salary $18.75 hourly indeed.com Job number: 10354122709",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925952?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New Hybrid indeed.com digital marketing specialist December 14, 2026 VRPL Location Oshawa (ON) Salary $50,000.00 to $75,000.00 annually indeed.com Job number: 10354119694",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925941?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com customer service representative - call centre December 14, 2026 MC Dispatch Location Edmonton (AB) Salary $18.00 to $22.00 hourly indeed.com Job number: 10354143647",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925893?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com account executive December 14, 2026 Freightcom Location Burnaby (BC) Salary $40,000.00 to $60,000.00 annually indeed.com Job number: 10354117286",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925940?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com account executive December 14, 2026 Freightcom Location Vancouver (BC) Salary $40,000.00 to $60,000.00 annually indeed.com Job number: 10354117060",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925918?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New JobsMedia.ca transportation engineer December 14, 2026 Ville de Québec Location Québec (QC) Salary $69,277.00 to $119,965.00 annually JobsMedia.ca Job number: 331368",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925885?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New CivicJobs.ca fitness instructor December 14, 2026 District of Saanich Location Saanich (BC) Salary $29.03 hourly CivicJobs.ca Job number: 117867",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50926625?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New CareerBeacon sales associate - retail December 14, 2026 Roots Location Whistler (BC) Salary $22.00 to $24.00 hourly CareerBeacon Job number: 4155041",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50927189?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New Talent.com position classifier December 14, 2026 County of Brant Location Brant (ON) Salary $26.75 hourly Talent.com Job number: 650405006318507025",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50928131?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New indeed.com accountant December 14, 2026 Dairy Max Location Mississauga (ON) Salary $18.50 hourly indeed.com Job number: 10353967192",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50923862?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0,
-   "apercu": "Look at this job opportunity for a accountant at Dairy Max At Mississauga, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New indeed.com senior accountant December 14, 2026 Ronco Safety Location Concord (ON) Salary $80,000.00 to $85,000.00 annually indeed.com Job number: 10353975446",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50923827?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0,
-   "apercu": "Look at this job opportunity for a senior accountant at Ronco Safety At Concord, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New indeed.com purchaser December 14, 2026 MSU Mississauga Ltd. Location Mississauga (ON) Salary $70,000.00 to $80,000.00 annually indeed.com Job number: 10354043118",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50924525?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0,
-   "apercu": "Look at this job opportunity for a purchaser at MSU Mississauga Ltd. At Mississauga, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New indeed.com account executive December 14, 2026 Freightcom Location Burnaby (BC) Salary $40,000.00 to $60,000.00 annually indeed.com Job number: 10354117286",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925940?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New indeed.com account executive December 14, 2026 Freightcom Location Vancouver (BC) Salary $40,000.00 to $60,000.00 annually indeed.com Job number: 10354117060",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925918?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Talent.com position classifier December 14, 2026 County of Brant Location Brant (ON) Salary $26.75 hourly Talent.com Job number: 650405006318507025",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50928131?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0
-  },
-  {
    "source": "Sainte-Sophie emplois",
    "titre": "Saisonnier Temps plein Responsable de site au camp de jour En savoir plus",
    "url": "https://www.stesophie.ca/emplois/responsable-de-site-au-camp-de-jour",
@@ -2217,24 +2641,6 @@
    "tele": "aucune"
   },
   {
-   "source": "BMO",
-   "titre": "De Novo Retail Relationship Banker",
-   "url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260033217EXTERNALENUS/De-Novo-Retail-Relationship-Banker",
-   "vuLe": "2026-12-15",
-   "pre": 0,
-   "apercu": "Apply for De Novo Retail Relationship Banker job with Bank of Montreal in Long Beach, CA 90802, United States of America. Retail Banking Sales & Service at Bank of Montreal",
-   "tele": "aucune"
-  },
-  {
-   "source": "BMO",
-   "titre": "Retail Relationship Banker",
-   "url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260033082EXTERNALENUS/Retail-Relationship-Banker",
-   "vuLe": "2026-12-15",
-   "pre": 0,
-   "apercu": "Apply for Retail Relationship Banker job with Bank of Montreal in Cedar Crest, NM 87008, United States of America. Retail Banking Sales & Service at Bank of Montreal",
-   "tele": "aucune"
-  },
-  {
    "source": "Emploi Cégep",
    "titre": "Consulter l'offre et postuler",
    "url": "https://www.cegeplapocatiere.qc.ca/job/technicienne-en-travaux-pratiques-sante-animale-2/",
@@ -2244,142 +2650,6 @@
    "tele": "aucune",
    "sal": "SALAIRE De 27,78 $ à 37,08 $",
    "echeance": "jusqu’au 5 mars 2027 / Temps complet LIEU DE TRAVAIL La Pocatière SA"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Spécialiste service de garde | Camp de jour 2027",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496060/ville-de-sainte-marie/postes-de-soutien/chaudiere-appalaches/specialiste-service-de-garde-camp-de-jour-2027.html",
-   "vuLe": "2026-12-15",
-   "pre": 0
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Spécialiste service de garde | Camp de jour 2027 Ville de Sainte-Marie",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496060/ville-de-sainte-marie/postes-de-soutien/chaudiere-appalaches/specialiste-service-de-garde-camp-de-jour-2027.html",
-   "vuLe": "2026-12-15",
-   "pre": 0,
-   "emp": "Ville de Sainte-Marie",
-   "lieu": "Sainte-Marie, QC",
-   "sal": "0–0 YEAR",
-   "echeance": "2027-01-22T00:00",
-   "titreOffre": "Spécialiste service de garde | Camp de jour 2027",
-   "apercu": "Spécialiste service de garde | Camp de jour 2027 - Temporaire, temps plein et temps partiel - Ville de Sainte-Marie",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com customer service representative - call centre December 14, 2026 A1 Air Conditioning & Heating Location Oakville (ON) Salary $40,000.00 to $45,000.00 annually indeed.com Job number: 10354096419",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925354?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0,
-   "apercu": "Look at this job opportunity for a customer service representative - call centre at A1 Air Conditioning & Heating At Oakville, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com sales associate December 14, 2026 Acadia Atlantic ULC Location Dartmouth (NS) Salary $20.00 to $24.00 hourly indeed.com Job number: 10354103985",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925276?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0,
-   "apercu": "Look at this job opportunity for a sales associate at Acadia Atlantic ULC At Dartmouth, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New SaskJobs clerk, deli counter December 14, 2026 The Pioneer Co-Operative Association Limited Location Swift Current (SK) Salary $16.32/hr - $21.07/hr SaskJobs Job number: 1567079",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925903?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0,
-   "apercu": "Look at this job opportunity for a clerk, deli counter at The Pioneer Co-Operative Association Limited At Swift Current, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com sales associate December 14, 2026 Red Apple Stores, ULC Location Invermere (BC) Salary $18.75 hourly indeed.com Job number: 10354122709",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925952?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0,
-   "apercu": "Look at this job opportunity for a sales associate at Red Apple Stores, ULC At Invermere, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New Hybrid indeed.com digital marketing specialist December 14, 2026 VRPL Location Oshawa (ON) Salary $50,000.00 to $75,000.00 annually indeed.com Job number: 10354119694",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925941?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0,
-   "apercu": "Look at this job opportunity for a digital marketing specialist at VRPL At Oshawa, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "hybride"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com customer service representative - call centre December 14, 2026 MC Dispatch Location Edmonton (AB) Salary $18.00 to $22.00 hourly indeed.com Job number: 10354143647",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925893?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0,
-   "apercu": "Look at this job opportunity for a customer service representative - call centre at MC Dispatch At Edmonton, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com account executive December 14, 2026 Freightcom Location Burnaby (BC) Salary $40,000.00 to $60,000.00 annually indeed.com Job number: 10354117286",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925940?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0,
-   "apercu": "Look at this job opportunity for a account executive at Freightcom At Burnaby, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com account executive December 14, 2026 Freightcom Location Vancouver (BC) Salary $40,000.00 to $60,000.00 annually indeed.com Job number: 10354117060",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925918?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0,
-   "apercu": "Look at this job opportunity for a account executive at Freightcom At Vancouver, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New JobsMedia.ca transportation engineer December 14, 2026 Ville de Québec Location Québec (QC) Salary $69,277.00 to $119,965.00 annually JobsMedia.ca Job number: 331368",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925885?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0,
-   "apercu": "Look at this job opportunity for a transportation engineer at Ville de Québec At Québec, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New CivicJobs.ca fitness instructor December 14, 2026 District of Saanich Location Saanich (BC) Salary $29.03 hourly CivicJobs.ca Job number: 117867",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50926625?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0,
-   "apercu": "Look at this job opportunity for a fitness instructor at District of Saanich At Saanich, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New CareerBeacon sales associate - retail December 14, 2026 Roots Location Whistler (BC) Salary $22.00 to $24.00 hourly CareerBeacon Job number: 4155041",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50927189?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0,
-   "apercu": "Look at this job opportunity for a sales associate - retail at Roots At Whistler, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New Talent.com position classifier December 14, 2026 County of Brant Location Brant (ON) Salary $26.75 hourly Talent.com Job number: 650405006318507025",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50928131?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0,
-   "apercu": "Look at this job opportunity for a position classifier at County of Brant At Brant, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Guichet-Emplois développement économique Montréal",
-   "titre": "Talent.com marketing analyst December 07, 2026 FYidoctors Location Delta (BC) Salary $97,400.00 to $121,800.00 annually Talent.com Job number: 649500712322862157",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50882044?source=searchresults",
-   "vuLe": "2026-12-15",
-   "pre": 0
   },
   {
    "source": "Cégep de Saint-Jérôme",
@@ -2431,549 +2701,399 @@
  "disparus": [
   {
    "source": "Guichet-Emplois développement économique Montréal",
-   "titre": "New Talent.com marketing analyst December 07, 2026 FYidoctors Location Delta (BC) Salary $97,400.00 to $121,800.00 annually Talent.com Job number: 649500712322862157",
+   "titre": "Talent.com marketing analyst December 07, 2026 FYidoctors Location Delta (BC) Salary $97,400.00 to $121,800.00 annually Talent.com Job number: 649500712322862157",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50882044?source=searchresults"
   },
   {
-   "source": "Guichet-Emplois développement économique Montréal",
-   "titre": "Talent.com sales analyst November 20, 2026 ADECCO Location Markham (ON) Salary $70,000.00 to $75,000.00 annually Talent.com Job number: 646879305734362725",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900047?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois développement économique Laurentides",
-   "titre": "New Talent.com marketing analyst December 07, 2026 FYidoctors Location Delta (BC) Salary $97,400.00 to $121,800.00 annually Talent.com Job number: 649500712322862157",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50882044?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois développement économique Laurentides",
-   "titre": "Talent.com sales analyst November 20, 2026 ADECCO Location Markham (ON) Salary $70,000.00 to $75,000.00 annually Talent.com Job number: 646879305734362725",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900047?source=searchresults"
+   "source": "Guichet-Emplois conseiller Laurentides",
+   "titre": "New Talent.com position classifier December 14, 2026 County of Brant Location Brant (ON) Salary $26.75 hourly Talent.com Job number: 650405006318507025",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50928131?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com sales associate December 13, 2026 JUST COZY Location Burnaby (BC) Salary $18.25 hourly indeed.com Job number: 10353126015",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50919265?source=searchresults"
+   "titre": "New CareerBeacon sales associate - retail December 14, 2026 Roots Location Whistler (BC) Salary $22.00 to $24.00 hourly CareerBeacon Job number: 4155041",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50927189?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New ZipRecruiter lawyer December 13, 2026 Lyons Law Firm Professional Corporation Location Simcoe (ON) Salary $86,373.00 annually ZipRecruiter Job number: 500ab72555",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50919184?source=searchresults"
+   "titre": "New CivicJobs.ca fitness instructor December 14, 2026 District of Saanich Location Saanich (BC) Salary $29.03 hourly CivicJobs.ca Job number: 117867",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50926625?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com sales associate December 13, 2026 Vape Street Location Abbotsford (BC) Salary $18.25 hourly indeed.com Job number: 10353021660",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918601?source=searchresults"
+   "titre": "New indeed.com marketing coordinator December 14, 2026 QMC Metering Solutions Location North York (ON) Salary $55,000.00 to $70,000.00 annually indeed.com Job number: 10354156097",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50926634?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com hardware store clerk December 13, 2026 Quincaillerie St-Sacrement Location Salary $18.00 hourly indeed.com Job number: 10353010300",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918470?source=searchresults"
+   "titre": "New JobsMedia.ca transportation engineer December 14, 2026 Ville de Québec Location Québec (QC) Salary $69,277.00 to $119,965.00 annually JobsMedia.ca Job number: 331368",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925885?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New CareerBeacon sales associate - retail December 13, 2026 Roots Location Kitsilano (BC) Salary $18.50 to $18.50 hourly CareerBeacon Job number: 4175356",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918429?source=searchresults"
+   "titre": "New indeed.com account executive December 14, 2026 Freightcom Location Vancouver (BC) Salary $40,000.00 to $60,000.00 annually indeed.com Job number: 10354117060",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925918?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New CareerBeacon sales associate - retail December 13, 2026 Roots Location Ottawa (ON) Salary $17.95 to $17.95 hourly CareerBeacon Job number: 4059083",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918431?source=searchresults"
+   "titre": "New indeed.com account executive December 14, 2026 Freightcom Location Burnaby (BC) Salary $40,000.00 to $60,000.00 annually indeed.com Job number: 10354117286",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925940?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com esthetician December 13, 2026 Loshen & Crem Location Edmonton (AB) Salary $20.00 hourly indeed.com Job number: 10352983865",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918257?source=searchresults"
+   "titre": "New indeed.com customer service representative - call centre December 14, 2026 MC Dispatch Location Edmonton (AB) Salary $18.00 to $22.00 hourly indeed.com Job number: 10354143647",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925893?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New JobsMedia.ca commercial traveller - wholesale December 13, 2026 Club Floral Location Saint-Laurent (QC) Salary $45,000.00 to $55,000.00 annually JobsMedia.ca Job number: 326401B1797156002",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917730?source=searchresults"
+   "titre": "New Hybrid indeed.com digital marketing specialist December 14, 2026 VRPL Location Oshawa (ON) Salary $50,000.00 to $75,000.00 annually indeed.com Job number: 10354119694",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925941?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New JobsMedia.ca Technical advisor - construction December 13, 2026 DPHV | Consultants en structure Location Laval (QC) Salary $25.00 to $45.00 hourly JobsMedia.ca Job number: 306508B1797156002",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917724?source=searchresults"
+   "titre": "New indeed.com sales associate December 14, 2026 Red Apple Stores, ULC Location Invermere (BC) Salary $18.75 hourly indeed.com Job number: 10354122709",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925952?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New CareerBeacon social worker December 13, 2026 Vitalité Health Network Location Saint-Quentin (NB) Salary $38.47 to $52.31 hourly CareerBeacon Job number: 212883",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917898?source=searchresults"
+   "titre": "New SaskJobs clerk, deli counter December 14, 2026 The Pioneer Co-Operative Association Limited Location Swift Current (SK) Salary $16.32/hr - $21.07/hr SaskJobs Job number: 1567079",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925903?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New Talent.com communications expert December 13, 2026 Mercor Location Toronto (ON) Salary $80.00 hourly Talent.com Job number: 631821981823278873",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917792?source=searchresults"
+   "titre": "New indeed.com sales associate December 14, 2026 Acadia Atlantic ULC Location Dartmouth (NS) Salary $20.00 to $24.00 hourly indeed.com Job number: 10354103985",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925276?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New Talent.com financial sales and service officer December 13, 2026 Mercor Location Toronto (ON) Salary $70.00 hourly Talent.com Job number: 637894958376747301",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917799?source=searchresults"
+   "titre": "New indeed.com digital marketing coordinator December 14, 2026 GUARANTEED PARTS Location Lachine (QC) Salary $50,000.00 to $55,000.00 annually indeed.com Job number: 10353932589",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925334?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New Talent.com industrial hygienist December 13, 2026 Mercor Location Toronto (ON) Salary $65.00 to $75.00 hourly Talent.com Job number: 637592654014318400",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917800?source=searchresults"
+   "titre": "New indeed.com financial analyst December 14, 2026 Scafom Canada Location Etobicoke (ON) Salary $75,000.00 to $92,500.00 annually indeed.com Job number: 10354069859",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925269?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New Talent.com financial sales and service officer December 13, 2026 Mercor Location Toronto (ON) Salary $1,500.00 monthly Talent.com Job number: 633684131524517318",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917976?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New Talent.com financial sales and service officer December 13, 2026 Mercor Location Toronto (ON) Salary $70.00 to $110.00 hourly Talent.com Job number: 637868409570525477",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917978?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New Talent.com financial sales and service officer December 13, 2026 Mercor Location Toronto (ON) Salary $85.00 to $100.00 hourly Talent.com Job number: 621730495405887631",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918008?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New Talent.com financial sales and service officer December 13, 2026 Mercor Location Toronto (ON) Salary $60.00 to $70.00 hourly Talent.com Job number: 632352087958361733",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918035?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New Talent.com financial sales and service officer December 13, 2026 Mercor Location Toronto (ON) Salary $85.00 hourly Talent.com Job number: 641833705811478578",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918061?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New Talent.com investment analyst December 13, 2026 Mercor Location Toronto (ON) Salary $80.00 to $160.00 hourly Talent.com Job number: 635367472504179536",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918116?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New Talent.com information consultant December 13, 2026 Source Code Location Toronto (ON) Salary $88.86 hourly Talent.com Job number: 639522454695712166",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917893?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois chargé de projet Laurentides",
-   "titre": "New JobsMedia.ca industrial engineering project manager December 07, 2026 Groupe EBR Location Québec (QC) Salary $70,000.00 to $100,000.00 annually JobsMedia.ca Job number: 271631B1796637602",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50875963?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois chargé de projet Laurentides",
-   "titre": "New indeed.com environmental project manager December 10, 2026 Design 1 - Environmental Inspections Location Dartmouth (NS) Salary $70,000.00 to $90,000.00 annually indeed.com Job number: 10350697666",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50897085?source=searchresults"
+   "titre": "New indeed.com customer service representative - call centre December 14, 2026 A1 Air Conditioning & Heating Location Oakville (ON) Salary $40,000.00 to $45,000.00 annually indeed.com Job number: 10354096419",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925354?source=searchresults"
   },
   {
    "source": "Eluta développement économique Laurentides",
-   "titre": "Directeur, Économie sociale et financement touristique (Montréal ou Québec)",
+   "titre": "Directeur.rice développement des affaires – Bâtiment industriel",
    "url": "https://www.eluta.ca/search?q=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC"
   },
   {
-   "source": "RIMQ emplois municipal",
-   "titre": "Coordonnateur aux opérations Société de développement de la Baie-James NORD-DU-QUÉBEC",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495454/societe-de-developpement-de-la-baie-james/postes-de-soutien/nord-du-quebec/coordonnateur-aux-operations.html"
+   "source": "Eluta commissaire Québec",
+   "titre": "Conseillère ou conseiller en communication numérique (emploi occasionnel – 1 an)",
+   "url": "https://www.eluta.ca/search?q=commissaire&l=Qu%C3%A9bec"
+  },
+  {
+   "source": "Guichet-Emplois développement économique Laurentides",
+   "titre": "Talent.com marketing analyst December 07, 2026 FYidoctors Location Delta (BC) Salary $97,400.00 to $121,800.00 annually Talent.com Job number: 649500712322862157",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50882044?source=searchresults"
+  },
+  {
+   "source": "Guichet-Emplois chargé de projet Laurentides",
+   "titre": "Jobillico organization and productivity project officer November 16, 2026 Centre de services scolaire des Premières-Seigneuries Location Québec (QC) Salary $27.30 to $35.31 hourly Jobillico Job number: 17702775",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50738760?source=searchresults"
+  },
+  {
+   "source": "Guichet-Emplois chargé de projet Laurentides",
+   "titre": "New Talent.com environmental project manager December 08, 2026 Canacre Location Calgary (AB) Salary $75,000.00 to $105,000.00 annually Talent.com Job number: 649538702730073787",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881401?source=searchresults"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Chargé de projet en environnement et responsable de la géomatique",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495819/mrc-de-la-riviere-du-nord/postes-techniques/laurentides/charge-de-projet-en-environnement-et-responsable-de-la-geomatique.html"
+   "titre": "Directeur (trice) de l'urbanisme",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/494534/ville-de-sainte-anne-de-bellevue/postes-cadres/montreal/directeur-trice-de-l-urbanisme.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Conseiller en aménagement du territoire et urbanisme",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495813/mrc-de-maria-chapdelaine/professionnels/saguenay-lac-saint-jean/conseiller-en-amenagement-du-territoire-et-urbanisme.html"
+   "titre": "Coordonnateur.trice entretien des immeubles Ville de Saint-Hyacinthe",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496070/ville-de-saint-hyacinthe/postes-cadres/monteregie/coordonnateur-trice-entretien-des-immeubles.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Responsable de projets - Traitement et pompage des eaux Ville de Gatineau",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495906/ville-de-gatineau/professionnels/outaouais/responsable-de-projets-traitement-et-pompage-des-eaux.html"
+   "titre": "Spécialiste service de garde | Camp de jour 2027 Ville de Sainte-Marie",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496060/ville-de-sainte-marie/postes-de-soutien/chaudiere-appalaches/specialiste-service-de-garde-camp-de-jour-2027.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Responsable de projets - Planification des actifs Ville de Gatineau",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495894/ville-de-gatineau/professionnels/outaouais/responsable-de-projets-planification-des-actifs.html"
+   "titre": "Coordonnateur·trice | Camp de jour 2027 Ville de Sainte-Marie",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496055/ville-de-sainte-marie/postes-de-soutien/chaudiere-appalaches/coordonnateur-trice-camp-de-jour-2027.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Directrice ou directeur des travaux publics Ville de Sainte-Adèle",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495877/ville-de-sainte-adele/postes-cadres/laurentides/directrice-ou-directeur-des-travaux-publics.html"
+   "titre": "Chef·fe·s de programme | 4-10 ans | 11-13 ans | Intégration | Camp de jour 2027 Ville de Sainte-Marie",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496054/ville-de-sainte-marie/postes-de-soutien/chaudiere-appalaches/chef-fe-s-de-programme-4-10-ans-11-13-ans-integration-camp-de-jour-2027.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Chef(fe) de section- Bibliothèque (Frontenac) Ville de Montréal",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495872/ville-de-montreal/postes-cadres/montreal/chef-fe-de-section-bibliotheque-frontenac-.html"
+   "titre": "Adjoint exécutif ou adjointe exécutive Ville de Lévis",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496044/ville-de-levis/postes-cadres/chaudiere-appalaches/adjoint-executif-ou-adjointe-executive.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Chef(fe) de division - Aménagement (Architecture du paysage) Ville de Brossard",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495864/ville-de-brossard/postes-cadres/monteregie/chef-fe-de-division-amenagement-architecture-du-paysage-.html"
+   "titre": "Conseillère juridique et assistante-greffière ou conseiller juridique et assistant-greffier Ville de Lévis",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496036/ville-de-levis/professionnels/chaudiere-appalaches/conseillere-juridique-et-assistante-greffiere-ou-conseiller-juridique-et-assistant-greffier.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Adjoint(e) à la direction générale et à la mairie Ville de Sainte-Anne-des-Plaines",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495859/ville-de-sainte-anne-des-plaines/postes-cadres/laurentides/adjoint-e-a-la-direction-generale-et-a-la-mairie.html"
+   "titre": "Analyste-programmeuse ou analyste-programmeur Ville de Shawinigan",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496032/ville-de-shawinigan/professionnels/mauricie/analyste-programmeuse-ou-analyste-programmeur.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Agente ou agent de police - Recrue (Poste régulier) Ville de Longueuil",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495857/ville-de-longueuil/postes-techniques/monteregie/agente-ou-agent-de-police-recrue-poste-regulier-.html"
+   "titre": "Chef(fe) de division aquatique et événements spéciaux Ville de Saint-Lambert",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496031/ville-de-saint-lambert/postes-cadres/monteregie/chef-fe-de-division-aquatique-et-evenements-speciaux.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Agent de bureau - Service de l'équipement et des travaux publics Ville de Mirabel",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495844/ville-de-mirabel/postes-de-soutien/laurentides/agent-de-bureau-service-de-l-equipement-et-des-travaux-publics.html"
+   "titre": "Coordonnateur.trice entretien des immeubles",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496070/ville-de-saint-hyacinthe/postes-cadres/monteregie/coordonnateur-trice-entretien-des-immeubles.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Chef/Cheffe de section - approvisionnements Ville de Kirkland",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495833/ville-de-kirkland/postes-cadres/montreal/chef-cheffe-de-section-approvisionnements.html"
+   "titre": "Adjoint exécutif ou adjointe exécutive",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496044/ville-de-levis/postes-cadres/chaudiere-appalaches/adjoint-executif-ou-adjointe-executive.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Directeur.rice du service des travaux publics Municipalité du Village de Val-David",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495828/municipalite-du-village-de-val-david/postes-cadres/laurentides/directeur-rice-du-service-des-travaux-publics.html"
+   "titre": "Chef(fe) de division aquatique et événements spéciaux",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496031/ville-de-saint-lambert/postes-cadres/monteregie/chef-fe-de-division-aquatique-et-evenements-speciaux.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Coordonnateur des loisirs, des sports et installations récréatives",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495918/municipalite-de-lac-etchemin/postes-cadres/chaudiere-appalaches/coordonnateur-des-loisirs-des-sports-et-installations-recreatives.html"
+   "titre": "Spécialiste service de garde | Camp de jour 2027",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496060/ville-de-sainte-marie/postes-de-soutien/chaudiere-appalaches/specialiste-service-de-garde-camp-de-jour-2027.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Directrice ou directeur des travaux publics",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495877/ville-de-sainte-adele/postes-cadres/laurentides/directrice-ou-directeur-des-travaux-publics.html"
+   "titre": "Coordonnateur·trice | Camp de jour 2027",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496055/ville-de-sainte-marie/postes-de-soutien/chaudiere-appalaches/coordonnateur-trice-camp-de-jour-2027.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Chef(fe) de section- Bibliothèque (Frontenac)",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495872/ville-de-montreal/postes-cadres/montreal/chef-fe-de-section-bibliotheque-frontenac-.html"
+   "titre": "Chef·fe·s de programme | 4-10 ans | 11-13 ans | Intégration | Camp de jour 2027",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496054/ville-de-sainte-marie/postes-de-soutien/chaudiere-appalaches/chef-fe-s-de-programme-4-10-ans-11-13-ans-integration-camp-de-jour-2027.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Chef(fe) de division - Aménagement (Architecture du paysage)",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495864/ville-de-brossard/postes-cadres/monteregie/chef-fe-de-division-amenagement-architecture-du-paysage-.html"
+   "titre": "Analyste-programmeuse ou analyste-programmeur",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496032/ville-de-shawinigan/professionnels/mauricie/analyste-programmeuse-ou-analyste-programmeur.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Agent de bureau - Service de l'équipement et des travaux publics",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495844/ville-de-mirabel/postes-de-soutien/laurentides/agent-de-bureau-service-de-l-equipement-et-des-travaux-publics.html"
+   "titre": "Inspecteur.trice en urbanisme",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/495970/municipalite-de-sainte-anne-des-lacs/professionnels/laurentides/inspecteur-trice-en-urbanisme.html"
   },
   {
-   "source": "RIMQ emplois municipal",
-   "titre": "Agente ou agent de police - Recrue (Poste régulier)",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495857/ville-de-longueuil/postes-techniques/monteregie/agente-ou-agent-de-police-recrue-poste-regulier-.html"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Responsable de projets - Traitement et pompage des eaux",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495906/ville-de-gatineau/professionnels/outaouais/responsable-de-projets-traitement-et-pompage-des-eaux.html"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Responsable de projets - Planification des actifs",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495894/ville-de-gatineau/professionnels/outaouais/responsable-de-projets-planification-des-actifs.html"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "BUDGET 2027Sainte-Marthe-sur-le-Lac présente un budget responsable, fondé sur la rigueur et la saine gestion",
-   "url": "https://rimq.qc.ca/article/municipal/categorie/finance/80/1233679/sainte-marthe-sur-le-lac-presente-un-budget-responsable-fonde-sur-la-rigueur-et-la-saine-gestion.html"
-  },
-  {
-   "source": "Emploi Cégep",
-   "titre": "Consulter l'offre et postuler",
-   "url": "https://www.cegeplapocatiere.qc.ca/job/chargee-de-cours-aec-comptabilite-2/"
-  },
-  {
-   "source": "Emploi Cégep",
-   "titre": "Consulter l'offre et postuler",
-   "url": "https://www.cegeplapocatiere.qc.ca/job/chargee-de-cours-aec-hygiene-du-travail/"
-  },
-  {
-   "source": "Emploi Cégep",
-   "titre": "Consulter l'offre et postuler",
-   "url": "https://www.cegeplapocatiere.qc.ca/job/chargee-de-cours-aec-comptabilite-informatisee/"
+   "source": "APDEQ",
+   "titre": "Analyste de crédit (contrat de 8 à 12 mois)",
+   "url": "https://apdeq.qc.ca/offre-demploi/analyste-de-credit-contrat-de-8-a-12-mois/"
   },
   {
    "source": "BMO",
-   "titre": "Premier Client Specialist",
-   "url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260027292EXTERNALENUS/Premier-Client-Specialist"
+   "titre": "Retail Relationship Banker",
+   "url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260033082EXTERNALENUS/Retail-Relationship-Banker"
   },
   {
    "source": "BMO",
-   "titre": "Premier Client Specialist",
-   "url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260026209EXTERNALENUS/Premier-Client-Specialist"
+   "titre": "AI & Agent Enablement Analyst",
+   "url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260021899EXTERNALENUS/AI-Agent-Enablement-Analyst"
   },
   {
    "source": "BMO",
-   "titre": "Associate Banker",
-   "url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260028505EXTERNALENUS/Associate-Banker"
+   "titre": "De Novo Retail Relationship Banker",
+   "url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260033217EXTERNALENUS/De-Novo-Retail-Relationship-Banker"
   },
   {
-   "source": "BMO",
-   "titre": "Associate Banker",
-   "url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260030373EXTERNALENUS/Associate-Banker"
+   "source": "Ville de Lachute",
+   "titre": "Soumettre ma candidature",
+   "url": "http://www.jobillico.com/fr/offre-d-emploi/ville-de-lachute-qkjicj/contrema-tre-service-des-travaux-publics/17598594"
   },
   {
-   "source": "BMO",
-   "titre": "Business Banking Relationship Manager",
-   "url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260027916EXTERNALENUS/Business-Banking-Relationship-Manager"
+   "source": "Saint-Colomban",
+   "titre": "permanent, temps plein Technicien.ne en nouvelles technologies (LOI-2026-39)",
+   "url": "https://st-colomban.qc.ca/carrieres/technicienne-en-nouvelles-technologies"
+  },
+  {
+   "source": "Station Mont Tremblant",
+   "titre": "SEE STATION MONT TREMBLANT JOB OFFERS",
+   "url": "https://www.tremblant.ca/about-us/jobs/station-mont-tremblant"
   },
   {
    "source": "Santé Québec Laurentides carrières",
-   "titre": "Éducateur(-trice) ou Technicien(ne) en éducation spécialisée | Clientèle 0 – 18 ans",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/educateur-trice-ou-technicienne-en-education-specialisee-clientele-0-18-ans/"
-  },
-  {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "Intervenant(e) social(e) | Remplacement | Évaluation et orientation (DPJ)",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/intervenante-sociale-remplacement-evaluation-et-orientation-dpj-3/"
+   "titre": "Assistant(e) chef technicien(ne) en diététique | Service des activités d’alimentation",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/assistante-chef-technicienne-en-dietetique-service-des-activites-dalimentation-4/"
   },
   {
    "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New ZipRecruiter computer network technician December 12, 2026 Heroistic Software Consulting Group Ltd Location Surrey (BC) Salary $41.75 hourly ZipRecruiter Job number: a28931fb64",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50916544?source=searchresults"
+   "titre": "New Talent.com position classifier December 14, 2026 County of Brant Location Brant (ON) Salary $26.75 hourly Talent.com Job number: 650405006318507025",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50928131?source=searchresults"
   },
   {
    "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New ZipRecruiter human resources generalist December 12, 2026 MSI Location Mississauga (ON) Salary $93,570.75 annually ZipRecruiter Job number: 7e52cc885",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50916549?source=searchresults"
+   "titre": "New indeed.com account executive December 14, 2026 Freightcom Location Vancouver (BC) Salary $40,000.00 to $60,000.00 annually indeed.com Job number: 10354117060",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925918?source=searchresults"
   },
   {
    "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New ZipRecruiter accountant December 13, 2026 Krishnan & Company Professional Corporation Location Bowmanville (ON) Salary $86,373.00 annually ZipRecruiter Job number: 503e8a7c31",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50919189?source=searchresults"
+   "titre": "New indeed.com account executive December 14, 2026 Freightcom Location Burnaby (BC) Salary $40,000.00 to $60,000.00 annually indeed.com Job number: 10354117286",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925940?source=searchresults"
   },
   {
    "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Québec emploi auditor-CA (chartered accountant) December 13, 2026 Apsv comptables professionnels agrees inc. Location Montréal (QC) Salary $40.66 hourly Québec emploi Job number: 77c9a4d1-187f-4c42-ada3-4076e9",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918723?source=searchresults"
+   "titre": "New CivicJobs.ca strategic sourcing analyst December 14, 2026 Saanich Police Department Location Saanich (BC) Salary $115,207.87 annually CivicJobs.ca Job number: 117865",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925882?source=searchresults"
   },
   {
    "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New CareerBeacon project accountant December 13, 2026 Hanson Group of Companies Location Fredericton (NB) Salary $25.48 to $72.12 hourly CareerBeacon Job number: 2248040",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918733?source=searchresults"
+   "titre": "New Jobillico administrative coordinator December 14, 2026 Fromagerie La Station de Compton Location Compton (QC) Salary $20.79 to $27.36 hourly Jobillico Job number: 17615535",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925266?source=searchresults"
   },
   {
    "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Jobillico assistant controller December 13, 2026 Éloi Moisan inc. Location Saint-Gilbert (QC) Salary $70,000.00 to $90,000.00 annually Jobillico Job number: 17617461",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917744?source=searchresults"
+   "titre": "New indeed.com financial analyst December 14, 2026 Scafom Canada Location Etobicoke (ON) Salary $75,000.00 to $92,500.00 annually indeed.com Job number: 10354069859",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925269?source=searchresults"
   },
   {
    "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Talent.com server administrator December 13, 2026 Analyst Technical Solutions Location Toronto (ON) Salary $95.00 to $100.00 hourly Talent.com Job number: 636491666487256759",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917840?source=searchresults"
+   "titre": "New SaskJobs business development officer December 14, 2026 GTR IMMIGRATION INC. Location Regina (SK) Salary 45,000 and more based on experience - Negotiable SaskJobs Job number: 1567052",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925281?source=searchresults"
   },
   {
    "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Talent.com applied mathematician December 13, 2026 Mercor Location Toronto (ON) Salary $61.00 to $77.00 hourly Talent.com Job number: 632977067909513969",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917788?source=searchresults"
+   "titre": "New indeed.com office manager December 14, 2026 Architectural Millwork Niagara Location Niagara Falls (ON) Salary $21.91 to $37.50 hourly indeed.com Job number: 10354057834",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50924511?source=searchresults"
   },
   {
    "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Talent.com industrial hygienist December 13, 2026 Mercor Location Toronto (ON) Salary $65.00 to $75.00 hourly Talent.com Job number: 637592654014318400",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917800?source=searchresults"
+   "titre": "New indeed.com purchaser December 14, 2026 MSU Mississauga Ltd. Location Mississauga (ON) Salary $70,000.00 to $80,000.00 annually indeed.com Job number: 10354043118",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50924525?source=searchresults"
   },
   {
    "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Talent.com mathematician December 13, 2026 Mercor Location Toronto (ON) Salary $70.00 hourly Talent.com Job number: 634407407487944496",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917848?source=searchresults"
+   "titre": "New Jobillico junior financial analyst December 14, 2026 Gestion immobilière Laucandrique Location Brossard (QC) Salary $50,000.00 to $60,000.00 annually Jobillico Job number: 17775744",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50923812?source=searchresults"
   },
   {
    "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Talent.com data scientist December 13, 2026 Mercor Location Toronto (ON) Salary $120.00 to $180.00 daily Talent.com Job number: 643707467682095079",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917850?source=searchresults"
+   "titre": "New indeed.com senior accountant December 14, 2026 Ronco Safety Location Concord (ON) Salary $80,000.00 to $85,000.00 annually indeed.com Job number: 10353975446",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50923827?source=searchresults"
   },
   {
    "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Talent.com data engineer December 13, 2026 Mercor Location Toronto (ON) Salary $80.00 hourly Talent.com Job number: 631967168007511833",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917873?source=searchresults"
+   "titre": "New indeed.com office coordinator December 14, 2026 The Reading Foundation Location Calgary (AB) Salary $25.00 hourly indeed.com Job number: 10353966775",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50923799?source=searchresults"
   },
   {
    "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Talent.com informatics security consultant December 13, 2026 Mercor Location Toronto (ON) Salary $80.00 hourly Talent.com Job number: 623142170280069189",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917912?source=searchresults"
+   "titre": "New indeed.com accountant December 14, 2026 Dairy Max Location Mississauga (ON) Salary $18.50 hourly indeed.com Job number: 10353967192",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50923862?source=searchresults"
   },
   {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Talent.com accountant December 13, 2026 Mercor Location Toronto (ON) Salary $95.00 hourly Talent.com Job number: 646216544626350400",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917941?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Talent.com server administrator December 13, 2026 Mercor Location Toronto (ON) Salary $85.00 hourly Talent.com Job number: 626159744669460843",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918013?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Talent.com administration analyst December 13, 2026 Mercor Location Toronto (ON) Salary $50.00 to $60.00 hourly Talent.com Job number: 633748205199558345",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918106?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Talent.com investment analyst December 13, 2026 Mercor Location Toronto (ON) Salary $80.00 to $160.00 hourly Talent.com Job number: 635367472504179536",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918116?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Talent.com actuarial analyst December 13, 2026 Mercor Location Toronto (ON) Salary $80.00 hourly Talent.com Job number: 638480187329613033",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918173?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Talent.com data scientist December 13, 2026 Mercor Location Toronto (ON) Salary $60.00 to $70.00 hourly Talent.com Job number: 634363115941535496",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918239?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Talent.com accountant December 13, 2026 Recrutement BeeLink Location Montréal (QC) Salary $50,000.00 to $65,000.00 annually Talent.com Job number: 559309708624856524",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918237?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Talent.com artificial intelligence designer December 13, 2026 Source Code Location Toronto (ON) Salary $126.50 daily Talent.com Job number: 627081053413712563",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918096?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Talent.com administrative coordinator December 13, 2026 The Agency | A Two Twelve Company Location Grande Prairie (AB) Salary $46,000.00 annually Talent.com Job number: 571649163686446568",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918056?source=searchresults"
+   "source": "Guichet-Emplois économie circulaire Québec",
+   "titre": "Jobillico public affairs officer November 16, 2026 ÉTS - École de technologie supérieure Location Montréal (QC) Salary $41.78 to $60.10 hourly Jobillico Job number: 17704011",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50742744?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com sales associate December 13, 2026 JUST COZY Location Burnaby (BC) Salary $18.25 hourly indeed.com Job number: 10353126015",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50919265?source=searchresults"
+   "titre": "New Talent.com position classifier December 14, 2026 County of Brant Location Brant (ON) Salary $26.75 hourly Talent.com Job number: 650405006318507025",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50928131?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New ZipRecruiter accountant December 13, 2026 Krishnan & Company Professional Corporation Location Bowmanville (ON) Salary $86,373.00 annually ZipRecruiter Job number: 503e8a7c31",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50919189?source=searchresults"
+   "titre": "New CareerBeacon sales associate - retail December 14, 2026 Roots Location Whistler (BC) Salary $22.00 to $24.00 hourly CareerBeacon Job number: 4155041",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50927189?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New ZipRecruiter lawyer December 13, 2026 Lyons Law Firm Professional Corporation Location Simcoe (ON) Salary $86,373.00 annually ZipRecruiter Job number: 500ab72555",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50919184?source=searchresults"
+   "titre": "New CivicJobs.ca fitness instructor December 14, 2026 District of Saanich Location Saanich (BC) Salary $29.03 hourly CivicJobs.ca Job number: 117867",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50926625?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New Talent.com software developer December 13, 2026 Careers in Ag - Agricultural Manufacturers of Canada Location St. Brieux (SK) Salary $23.14 to $35.87 hourly Talent.com Job number: 649942687373724162",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50919221?source=searchresults"
+   "titre": "New indeed.com marketing coordinator December 14, 2026 QMC Metering Solutions Location North York (ON) Salary $55,000.00 to $70,000.00 annually indeed.com Job number: 10354156097",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50926634?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New Québec emploi auditor-CA (chartered accountant) December 13, 2026 Apsv comptables professionnels agrees inc. Location Montréal (QC) Salary $40.66 hourly Québec emploi Job number: 77c9a4d1-187f-4c42-ada3-4076e9",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918723?source=searchresults"
+   "titre": "New JobsMedia.ca transportation engineer December 14, 2026 Ville de Québec Location Québec (QC) Salary $69,277.00 to $119,965.00 annually JobsMedia.ca Job number: 331368",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925885?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New CareerBeacon project accountant December 13, 2026 Hanson Group of Companies Location Fredericton (NB) Salary $25.48 to $72.12 hourly CareerBeacon Job number: 2248040",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918733?source=searchresults"
+   "titre": "New indeed.com account executive December 14, 2026 Freightcom Location Vancouver (BC) Salary $40,000.00 to $60,000.00 annually indeed.com Job number: 10354117060",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925918?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com sales associate December 13, 2026 Vape Street Location Abbotsford (BC) Salary $18.25 hourly indeed.com Job number: 10353021660",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918601?source=searchresults"
+   "titre": "New indeed.com account executive December 14, 2026 Freightcom Location Burnaby (BC) Salary $40,000.00 to $60,000.00 annually indeed.com Job number: 10354117286",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925940?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com hardware store clerk December 13, 2026 Quincaillerie St-Sacrement Location Salary $18.00 hourly indeed.com Job number: 10353010300",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918470?source=searchresults"
+   "titre": "New indeed.com customer service representative - call centre December 14, 2026 MC Dispatch Location Edmonton (AB) Salary $18.00 to $22.00 hourly indeed.com Job number: 10354143647",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925893?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New Talent.com software developer December 13, 2026 Source Code Location Toronto (ON) Salary $77.24 hourly Talent.com Job number: 633398894243088073",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918482?source=searchresults"
+   "titre": "New Hybrid indeed.com digital marketing specialist December 14, 2026 VRPL Location Oshawa (ON) Salary $50,000.00 to $75,000.00 annually indeed.com Job number: 10354119694",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925941?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New CareerBeacon sales associate - retail December 13, 2026 Roots Location Kitsilano (BC) Salary $18.50 to $18.50 hourly CareerBeacon Job number: 4175356",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918429?source=searchresults"
+   "titre": "New indeed.com sales associate December 14, 2026 Red Apple Stores, ULC Location Invermere (BC) Salary $18.75 hourly indeed.com Job number: 10354122709",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925952?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New CareerBeacon sales associate - retail December 13, 2026 Roots Location Ottawa (ON) Salary $17.95 to $17.95 hourly CareerBeacon Job number: 4059083",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918431?source=searchresults"
+   "titre": "New SaskJobs clerk, deli counter December 14, 2026 The Pioneer Co-Operative Association Limited Location Swift Current (SK) Salary $16.32/hr - $21.07/hr SaskJobs Job number: 1567079",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925903?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com esthetician December 13, 2026 Loshen & Crem Location Edmonton (AB) Salary $20.00 hourly indeed.com Job number: 10352983865",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918257?source=searchresults"
+   "titre": "New indeed.com sales associate December 14, 2026 Acadia Atlantic ULC Location Dartmouth (NS) Salary $20.00 to $24.00 hourly indeed.com Job number: 10354103985",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925276?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New JobsMedia.ca commercial traveller - wholesale December 13, 2026 Club Floral Location Saint-Laurent (QC) Salary $45,000.00 to $55,000.00 annually JobsMedia.ca Job number: 326401B1797156002",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917730?source=searchresults"
+   "titre": "New indeed.com digital marketing coordinator December 14, 2026 GUARANTEED PARTS Location Lachine (QC) Salary $50,000.00 to $55,000.00 annually indeed.com Job number: 10353932589",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925334?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New JobsMedia.ca Technical advisor - construction December 13, 2026 DPHV | Consultants en structure Location Laval (QC) Salary $25.00 to $45.00 hourly JobsMedia.ca Job number: 306508B1797156002",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917724?source=searchresults"
+   "titre": "New indeed.com financial analyst December 14, 2026 Scafom Canada Location Etobicoke (ON) Salary $75,000.00 to $92,500.00 annually indeed.com Job number: 10354069859",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925269?source=searchresults"
   },
   {
    "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New Jobillico assistant controller December 13, 2026 Éloi Moisan inc. Location Saint-Gilbert (QC) Salary $70,000.00 to $90,000.00 annually Jobillico Job number: 17617461",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917744?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New CareerBeacon social worker December 13, 2026 Vitalité Health Network Location Saint-Quentin (NB) Salary $38.47 to $52.31 hourly CareerBeacon Job number: 212883",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917898?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New Talent.com software developer December 13, 2026 Assembler AI Location Montréal (QC) Salary $50.00 hourly Talent.com Job number: 635580545290471922",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918109?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New Talent.com communications consultant December 13, 2026 Gestalt Communications Location Oakville (ON) Salary $75,000.00 to $80,000.00 annually Talent.com Job number: 643277666164149539",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918124?source=searchresults"
+   "titre": "New indeed.com customer service representative - call centre December 14, 2026 A1 Air Conditioning & Heating Location Oakville (ON) Salary $40,000.00 to $45,000.00 annually indeed.com Job number: 10354096419",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925354?source=searchresults"
   },
   {
    "source": "Eluta analyste Laurentides",
-   "titre": "Analyste sénior en gouvernance TI \\/ Senior Governance Analyst IT",
+   "titre": "Analyste Finance Trésorerie / Financial Treasury Analyst",
    "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC"
   },
   {
    "source": "Eluta analyste Laurentides",
-   "titre": "KYC Analyst / Analyste, mesures de connaissance de la clientèle (Fixed-Term Contract)",
+   "titre": "Analyste commerciale // Business Analyst",
    "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC"
-  },
-  {
-   "source": "Eluta analyste Laurentides",
-   "titre": "Analyste d'affaires/ Business Analyst",
-   "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC"
-  },
-  {
-   "source": "Eluta analyste Laurentides",
-   "titre": "Analyste Conformité LAB - AML Compliance Analyst",
-   "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC"
-  },
-  {
-   "source": "Eluta analyste Laurentides",
-   "titre": "Cyber Security Analyst/Analyste en cybersécurité",
-   "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC"
-  },
-  {
-   "source": "Eluta analyste Laurentides",
-   "titre": "Analyste principale ou analyste principal de prêts",
-   "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC"
-  },
-  {
-   "source": "Eluta conseiller Laurentides",
-   "titre": "Conseiller(ère) Workday, Services-conseils sur les applications pour les entreprises, gestion du capital humain (HCM) - Sherbrooke, QC (Bilingue FR/AN...",
-   "url": "https://www.eluta.ca/search?q=conseiller&l=Laurentides%2C+QC"
-  },
-  {
-   "source": "Eluta conseiller Laurentides",
-   "titre": "Conseiller(ère) en ingénierie d'ensembles de données modernes - Conseiller(ère) principal(e)",
-   "url": "https://www.eluta.ca/search?q=conseiller&l=Laurentides%2C+QC"
-  },
-  {
-   "source": "Guichet-Emplois coût de revient Laurentides",
-   "titre": "New indeed.com cost accountant December 08, 2026 Karan Recruitment Location Delta (BC) Salary $80,000.00 to $100,000.00 annually indeed.com Job number: 10347661738",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50894681?source=searchresults"
   },
   {
    "source": "Guichet-Emplois coût de revient Montréal-Laval",
-   "titre": "New indeed.com cost accountant December 08, 2026 Karan Recruitment Location Delta (BC) Salary $80,000.00 to $100,000.00 annually indeed.com Job number: 10347661738",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50894681?source=searchresults"
+   "titre": "New CareerBeacon cost financial analyst December 08, 2026 Olli Brands Inc. Location Toronto (ON) Salary $75,250.00 to $86,500.00 annually CareerBeacon Job number: 2db4b946-b86d-4a1c-95f6-721855b4aaa8",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881378?source=searchresults"
+  },
+  {
+   "source": "Guichet-Emplois coût de revient Laurentides",
+   "titre": "New CareerBeacon cost financial analyst December 08, 2026 Olli Brands Inc. Location Toronto (ON) Salary $75,250.00 to $86,500.00 annually CareerBeacon Job number: 2db4b946-b86d-4a1c-95f6-721855b4aaa8",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881378?source=searchresults"
   }
  ],
- "ecartesCeJour": 391
+ "ecartesCeJour": 398
 }
