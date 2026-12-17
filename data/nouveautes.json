@@ -1,17 +1,72 @@
 {
- "genereLe": "2026-12-16T18:36:24.305Z",
- "date": "2026-12-16",
+ "genereLe": "2026-12-17T14:59:56.327Z",
+ "date": "2026-12-17",
  "sourcesTotal": 151,
  "statuts": {
-  "ok": 90,
-  "aucun poste": 44,
-  "vide": 15,
-  "echec": 2
+  "echec": 39,
+  "ok": 59,
+  "aucun poste": 42,
+  "vide": 11
  },
- "nouveauxCeJour": 58,
- "nouveauxTotal": 297,
+ "nouveauxCeJour": 27,
+ "nouveauxTotal": 307,
  "fenetreJours": 3,
  "nouveaux": [
+  {
+   "source": "Eluta analyste Laurentides",
+   "titre": "Analyste / Analyste principal(e), Investissements immobiliers",
+   "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC",
+   "vuLe": "2026-12-17",
+   "pre": 11
+  },
+  {
+   "source": "Eluta analyste Laurentides",
+   "titre": "Analyste qualité conformité fournisseurs/ Quality Analyst(Supplier Conformance Management)",
+   "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC",
+   "vuLe": "2026-12-17",
+   "pre": 9
+  },
+  {
+   "source": "Eluta analyste Laurentides",
+   "titre": "Analyste financier principal, FP A (contrat de 12 mois) / Senior Financial Analyst, FP A (12-Month Contract)",
+   "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC",
+   "vuLe": "2026-12-17",
+   "pre": 9
+  },
+  {
+   "source": "Eluta analyste Laurentides",
+   "titre": "Analyste principal ou Analyste principale d’affaires",
+   "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC",
+   "vuLe": "2026-12-17",
+   "pre": 9
+  },
+  {
+   "source": "Eluta analyste Laurentides",
+   "titre": "People Operations Analyst/Analyste aux opérations des personnes",
+   "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC",
+   "vuLe": "2026-12-17",
+   "pre": 9,
+   "apercu": "1519 analyste jobs in Laurentides, QC on Eluta.ca - Search high quality jobs, direct from employer websites.",
+   "tele": "incertain"
+  },
+  {
+   "source": "Eluta conseiller Laurentides",
+   "titre": "Conseiller.ère, Services-conseils transactionnels, ELT",
+   "url": "https://www.eluta.ca/search?q=conseiller&l=Laurentides%2C+QC",
+   "vuLe": "2026-12-17",
+   "pre": 9,
+   "apercu": "3987 conseiller jobs in Laurentides, QC on Eluta.ca - Search high quality jobs, direct from employer websites.",
+   "tele": "incertain"
+  },
+  {
+   "source": "Eluta développement économique Laurentides",
+   "titre": "Conseiller.ère en prévention - Québec",
+   "url": "https://www.eluta.ca/search?q=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC",
+   "vuLe": "2026-12-17",
+   "pre": 9,
+   "apercu": "554 développement économique jobs in Laurentides, QC on Eluta.ca - Search high quality jobs, direct from employer websites.",
+   "tele": "hybride"
+  },
   {
    "source": "Eluta analyste Laurentides",
    "titre": "Analyste de la comptabilité/paie - Accounting/Payroll Analyst",
@@ -105,22 +160,6 @@
    "tele": "incertain"
   },
   {
-   "source": "Eluta conseiller Laurentides",
-   "titre": "Premier(ère) conseiller(ère), Services Conseils en comptabilité, Marchés Financiers (Bilingue FR/ANGL)",
-   "url": "https://www.eluta.ca/search?q=conseiller&l=Laurentides%2C+QC",
-   "vuLe": "2026-12-16",
-   "pre": 9
-  },
-  {
-   "source": "Eluta conseiller Laurentides",
-   "titre": "Conseiller(ère) en sécurité financière - Centre de conseils",
-   "url": "https://www.eluta.ca/search?q=conseiller&l=Laurentides%2C+QC",
-   "vuLe": "2026-12-16",
-   "pre": 9,
-   "apercu": "3913 conseiller jobs in Laurentides, QC on Eluta.ca - Search high quality jobs, direct from employer websites.",
-   "tele": "incertain"
-  },
-  {
    "source": "RIMQ emplois municipal",
    "titre": "Analyste financier",
    "url": "https://rimq.qc.ca/offre/emplois/municipal/496225/ville-de-saint-jerome/postes-de-soutien/laurentides/analyste-financier.html",
@@ -140,13 +179,6 @@
    "titreOffre": "Analyste financier",
    "apercu": "Analyste financier - Temporaire - Ville de Saint-Jérôme",
    "tele": "aucune"
-  },
-  {
-   "source": "Eluta analyste Laurentides",
-   "titre": "Analyste en application des paiements/Cash Application Analyst",
-   "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC",
-   "vuLe": "2026-12-15",
-   "pre": 9
   },
   {
    "source": "Eluta analyste Laurentides",
@@ -189,67 +221,66 @@
    "tele": "incertain"
   },
   {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "Conseiller(-ère) en recrutement",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/conseiller-ere-en-recrutement-2/",
-   "vuLe": "2026-12-15",
-   "pre": 9,
-   "emp": {
-    "@type": "Organization",
-    "name": ""
-   },
-   "echeance": "2027-01-08T23:59:59-05:00",
-   "titreOffre": "Conseiller(-ère) en recrutement",
-   "apercu": "<h2>Mandat</h2> <div class=\"default-text\"> <span></p> <p style=\"margin:0cm 0cm 12pt\"><strong><span style=\"font-size:9pt;font-family:Verdana, sans-serif\">AVIS AUX CANDIDATS : </span></strong><span style=\"font-size:9pt;font-family:Verdana, sans-serif\">Dans le cadre des mesures liées au gel d’embauche, seuls les membres du réseau de la santé et des se",
-   "tele": "hybride"
-  },
-  {
    "source": "RIMQ emplois municipal",
-   "titre": "Commissaire adjoint(e) - Développement économique",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496157/ville-de-montreal/professionnels/montreal/commissaire-adjoint-e-developpement-economique.html",
-   "vuLe": "2026-12-16",
+   "titre": "Agent(e) technique en environnement",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496312/ville-de-montreal/postes-techniques/montreal/agent-e-technique-en-environnement.html",
+   "vuLe": "2026-12-17",
    "pre": 7
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Gestionnaire de projets (construction et / ou rénovation de bâtiments (poste temporaire environ 1 an) Ville de Montréal",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496143/ville-de-montreal/professionnels/montreal/gestionnaire-de-projets-construction-et-ou-renovation-de-batiments-poste-temporaire-environ-1-an-.html",
-   "vuLe": "2026-12-16",
+   "titre": "Agent(e) technique en environnement Ville de Montréal",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496312/ville-de-montreal/postes-techniques/montreal/agent-e-technique-en-environnement.html",
+   "vuLe": "2026-12-17",
    "pre": 7,
    "emp": "Ville de Montréal",
    "lieu": "Montréal, QC",
    "sal": "0–0 YEAR",
-   "echeance": "2027-01-12T00:00",
-   "titreOffre": "Gestionnaire de projets (construction et / ou rénovation de bâtiments (poste temporaire environ 1 an)",
-   "apercu": "Gestionnaire de projets (construction et / ou rénovation de bâtiments (poste temporaire environ 1 an) - Temps plein - Ville de Montréal",
+   "echeance": "2027-01-05T00:00",
+   "titreOffre": "Agent(e) technique en environnement",
+   "apercu": "Agent(e) technique en environnement - Temps plein - Ville de Montréal",
    "tele": "aucune"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Gestionnaire de projets immobiliers - Construction et rénovation de bâtiments municipaux (poste temporaire) Ville de Montréal",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496147/ville-de-montreal/professionnels/montreal/gestionnaire-de-projets-immobiliers-construction-et-renovation-de-batiments-municipaux-poste-temporaire-.html",
-   "vuLe": "2026-12-16",
-   "pre": 7,
+   "titre": "Conseiller(ère) en planification - sécurité urbaine et prévention de la violence",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496274/ville-de-montreal/professionnels/montreal/conseiller-ere-en-planification-securite-urbaine-et-prevention-de-la-violence.html",
+   "vuLe": "2026-12-17",
+   "pre": 5,
    "emp": "Ville de Montréal",
    "lieu": "Montréal, QC",
    "sal": "0–0 YEAR",
-   "echeance": "2027-01-12T00:00",
-   "titreOffre": "Gestionnaire de projets immobiliers - Construction et rénovation de bâtiments municipaux (poste temporaire)",
-   "apercu": "Gestionnaire de projets immobiliers - Construction et rénovation de bâtiments municipaux (poste temporaire) - Temps plein - Ville de Montréal",
+   "echeance": "2027-01-17T00:00",
+   "titreOffre": "Conseiller(ère) en planification - sécurité urbaine et prévention de la violence",
+   "apercu": "Conseiller(ère) en planification - sécurité urbaine et prévention de la violence - Temps plein - Ville de Montréal",
    "tele": "aucune"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Commissaire adjoint(e) - Développement économique Ville de Montréal",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496157/ville-de-montreal/professionnels/montreal/commissaire-adjoint-e-developpement-economique.html",
-   "vuLe": "2026-12-16",
-   "pre": 7,
+   "titre": "Chef(fe) de division - Transition écologique",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496292/ville-de-montreal/postes-cadres/montreal/chef-fe-de-division-transition-ecologique.html",
+   "vuLe": "2026-12-17",
+   "pre": 5,
    "emp": "Ville de Montréal",
    "lieu": "Montréal, QC",
    "sal": "0–0 YEAR",
-   "echeance": "2026-12-18T00:00",
-   "titreOffre": "Commissaire adjoint(e) - Développement économique",
-   "apercu": "Commissaire adjoint(e) - Développement économique - Temps plein - Ville de Montréal",
+   "echeance": "2027-01-09T00:00",
+   "titreOffre": "Chef(fe) de division - Transition écologique",
+   "apercu": "Chef(fe) de division - Transition écologique - Temps plein - Ville de Montréal",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Adjoint(e) exécutif(ve) aux élu(e)s (Lachine)",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496295/ville-de-montreal/postes-cadres/montreal/adjoint-e-executif-ve-aux-elu-e-s-lachine-.html",
+   "vuLe": "2026-12-17",
+   "pre": 5,
+   "emp": "Ville de Montréal",
+   "lieu": "Montréal, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2026-12-20T00:00",
+   "titreOffre": "Adjoint(e) exécutif(ve) aux élu(e)s (Lachine)",
+   "apercu": "Adjoint(e) exécutif(ve) aux élu(e)s (Lachine) - Temps plein - Ville de Montréal",
    "tele": "aucune"
   },
   {
@@ -413,34 +444,6 @@
    "tele": "aucune"
   },
   {
-   "source": "RIMQ emplois municipal",
-   "titre": "Directeur Directrice du sport et plein air",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496110/ville-de-saint-eustache/postes-cadres/laurentides/directeur-directrice-du-sport-et-plein-air.html",
-   "vuLe": "2026-12-16",
-   "pre": 5,
-   "emp": "Ville de Saint-Eustache",
-   "lieu": "Saint-Eustache, QC",
-   "sal": "0–0 YEAR",
-   "echeance": "2027-01-10T00:00",
-   "titreOffre": "Directeur Directrice du sport et plein air",
-   "apercu": "Concours #2026-138 Directeur(trice) du sport et plein air, statut permanent Horaire : 35 à 40 heures/semaine Date limite de réception des candidatures : 10 janvier 2027 Seuls les candidats sélectionnés seront contactés DESCRIPTION SOMMAIRE Sous l'autorité du supérieur immédiat, le titulaire administre les activités du Service du sport et du plein a",
-   "tele": "aucune"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Inspecteur (trice) en environnement et adjoint (e) en bâtiment Municipalité de Bolton-Est",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496128/municipalite-de-bolton-est/postes-techniques/estrie/inspecteur-trice-en-environnement-et-adjoint-e-en-batiment.html",
-   "vuLe": "2026-12-16",
-   "pre": 5,
-   "emp": "Municipalité de Bolton-Est",
-   "lieu": "Bolton-Est, QC",
-   "sal": "0–0 YEAR",
-   "echeance": "2027-01-22T00:00",
-   "titreOffre": "Inspecteur (trice) en environnement et adjoint (e) en bâtiment",
-   "apercu": "Procéder à l’analyse et à l’émission des permis et certificats conformément aux règlements en environnement; Assister l’inspecteur en urbanisme pour l’analyse de dossiers Effectuer des inspections sur le terrain pour assurer la conformité des travaux autorisés; Coordonner le projet de mesurage des fosses septiques; Coordonner certains projets en en",
-   "tele": "aucune"
-  },
-  {
    "source": "Eluta développement économique Laurentides",
    "titre": "Agente, agent de gestion financière",
    "url": "https://www.eluta.ca/search?q=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC",
@@ -483,6 +486,20 @@
    "tele": "aucune"
   },
   {
+   "source": "RIMQ emplois municipal",
+   "titre": "Chargé(e) d'expertise et de pratique principal(e) - Environnement",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496299/ville-de-montreal/professionnels/montreal/charge-e-d-expertise-et-de-pratique-principal-e-environnement.html",
+   "vuLe": "2026-12-17",
+   "pre": 4,
+   "emp": "Ville de Montréal",
+   "lieu": "Montréal, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-01-04T00:00",
+   "titreOffre": "Chargé(e) d'expertise et de pratique principal(e) - Environnement",
+   "apercu": "Chargé(e) d'expertise et de pratique principal(e) - Environnement - Temps plein - Ville de Montréal",
+   "tele": "aucune"
+  },
+  {
    "source": "Guichet-Emplois coût de revient Laurentides",
    "titre": "CareerBeacon cost financial analyst December 08, 2026 Olli Brands Inc. Location Toronto (ON) Salary $75,250.00 to $86,500.00 annually CareerBeacon Job number: 2db4b946-b86d-4a1c-95f6-721855b4aaa8",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881378?source=searchresults",
@@ -495,6 +512,151 @@
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50928525?source=searchresults",
    "vuLe": "2026-12-16",
    "pre": 4
+  },
+  {
+   "source": "Saint-Colomban",
+   "titre": "camp de jour, saisonnier Chef.fe animanteurs.trices camp de jour (LOI-2026-48)",
+   "url": "https://st-colomban.qc.ca/carrieres/cheffe-animanteurstrices",
+   "vuLe": "2026-12-17",
+   "pre": 3,
+   "apercu": "Consultez tous les détails concernant l’offre dʼemploi « Chef.fe animanteurs.trices camp de jour (LOI-2026-48) » à la Ville de Saint-Colomban.",
+   "tele": "aucune"
+  },
+  {
+   "source": "Saint-Colomban",
+   "titre": "camp de jour, saisonnier Chef.fe accompagnateurs.trices camp de jour (LOI-2026-49)",
+   "url": "https://st-colomban.qc.ca/carrieres/cheffe-accompagnateurstrices-camp-de-jour-loi-2026-49",
+   "vuLe": "2026-12-17",
+   "pre": 3,
+   "apercu": "Consultez tous les détails concernant l’offre dʼemploi « Chef.fe accompagnateurs.trices camp de jour (LOI-2026-49) » à la Ville de Saint-Colomban.",
+   "tele": "aucune"
+  },
+  {
+   "source": "Saint-Colomban",
+   "titre": "camp de jour, saisonnier Assistant.e au coordonnateur du camp de jour (LOI-2026-47)",
+   "url": "https://st-colomban.qc.ca/carrieres/assistante-au-coordonnateur-du-camp-de-jour-loi-2026-47",
+   "vuLe": "2026-12-17",
+   "pre": 3,
+   "apercu": "Consultez tous les détails concernant l’offre dʼemploi « Assistant.e au coordonnateur du camp de jour (LOI-2026-47) » à la Ville de Saint-Colomban.",
+   "tele": "aucune"
+  },
+  {
+   "source": "BMO",
+   "titre": "DeNovo Financial Center Manager I",
+   "url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260033259EXTERNALENUS/DeNovo-Financial-Center-Manager-I",
+   "vuLe": "2026-12-17",
+   "pre": 3,
+   "apercu": "Apply for DeNovo Financial Center Manager I job with Bank of Montreal in Jurupa Valley, CA 92509, United States of America. Retail Banking Sales & Service at Bank of Montreal",
+   "tele": "aucune"
+  },
+  {
+   "source": "BMO",
+   "titre": "Manager, Client Insights & Executive Reporting",
+   "url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260033165EXTERNALENUS/Manager-Client-Insights-Executive-Reporting",
+   "vuLe": "2026-12-17",
+   "pre": 3,
+   "apercu": "Apply for Manager, Client Insights & Executive Reporting job with Bank of Montreal in Chicago, IL 60603, United States of America. Data Analytics & Reporting at Bank of Montreal",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Agent.e relation citoyenne multiservice",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496357/ville-de-pincourt/postes-techniques/monteregie/agent-e-relation-citoyenne-multiservice.html",
+   "vuLe": "2026-12-17",
+   "pre": 3
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Cheffe ou chef de division - génie",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496384/ville-de-shawinigan/postes-cadres/mauricie/cheffe-ou-chef-de-division-genie.html",
+   "vuLe": "2026-12-17",
+   "pre": 3
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Directeur/Directrice du service des finances et de l’administration",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496393/municipalite-de-saint-lambert-de-lauzon/postes-cadres/chaudiere-appalaches/directeur-directrice-du-service-des-finances-et-de-l-administration.html",
+   "vuLe": "2026-12-17",
+   "pre": 3
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Agent.e relation citoyenne multiservice Ville de Pincourt",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496357/ville-de-pincourt/postes-techniques/monteregie/agent-e-relation-citoyenne-multiservice.html",
+   "vuLe": "2026-12-17",
+   "pre": 3,
+   "emp": "Ville de Pincourt",
+   "lieu": "Pincourt, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-01-08T00:00",
+   "titreOffre": "Agent.e relation citoyenne multiservice",
+   "apercu": "Nature du poste Relevant de la Direction des communications et des relations avec les citoyens, la personne titulaire agit comme un pivot humain entre l’administration municipale et la population. Elle joue un rôle essentiel d’accueil, d’écoute, d’accompagnement, tant au comptoir qu’à distance, dans une perspective de services interconnectés. Le ma",
+   "tele": "incertain"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Cheffe ou chef de division - génie Ville de Shawinigan",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496384/ville-de-shawinigan/postes-cadres/mauricie/cheffe-ou-chef-de-division-genie.html",
+   "vuLe": "2026-12-17",
+   "pre": 3,
+   "emp": "Ville de Shawinigan",
+   "lieu": "Shawinigan, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-01-11T16:30",
+   "titreOffre": "Cheffe ou chef de division - génie",
+   "apercu": "Cheffe ou chef de division - génie - Porte permanent, temps plein, cadre - Ville de Shawinigan",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Directeur/Directrice du service des finances et de l’administration Municipalité de Saint-Lambert-de-Lauzon",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496393/municipalite-de-saint-lambert-de-lauzon/postes-cadres/chaudiere-appalaches/directeur-directrice-du-service-des-finances-et-de-l-administration.html",
+   "vuLe": "2026-12-17",
+   "pre": 3,
+   "emp": "Municipalité de Saint-Lambert-de-Lauzon",
+   "lieu": "Saint-Lambert-de-Lauzon, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-01-08T00:00",
+   "titreOffre": "Directeur/Directrice du service des finances et de l’administration",
+   "apercu": "Directeur/Directrice du service des finances et de l’administration - Temps plein, permanent - Municipalité de Saint-Lambert-de-Lauzon",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Directeur(trice)",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/495406/ville-de-saguenay/postes-cadres/saguenay-lac-saint-jean/directeur-trice-.html",
+   "vuLe": "2026-12-17",
+   "pre": 3,
+   "emp": "Ville de Saguenay",
+   "lieu": "Chicoutimi, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-01-11T00:00",
+   "titreOffre": "Directeur(trice)",
+   "apercu": "Directeur(trice) - Temps plein - Ville de Saguenay",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Directeur(trice) général(e) - greffier(ère)-trésorier(ère)",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/495800/municipalite-de-sainte-martine/postes-cadres/monteregie/directeur-trice-general-e-greffier-ere-tresorier-ere-.html",
+   "vuLe": "2026-12-17",
+   "pre": 3,
+   "emp": "Municipalité de Sainte-Martine",
+   "lieu": "Sainte-Martine, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-01-10T00:00",
+   "titreOffre": "Directeur(trice) général(e) - greffier(ère)-trésorier(ère)",
+   "apercu": "Directeur(trice) général(e) - greffier(ère)-trésorier(ère) - permanent temps plein - Municipalité de Sainte-Martine",
+   "tele": "aucune"
+  },
+  {
+   "source": "Eluta commissaire Québec",
+   "titre": "Conseillère ou conseiller juridique",
+   "url": "https://www.eluta.ca/search?q=commissaire&l=Qu%C3%A9bec",
+   "vuLe": "2026-12-17",
+   "pre": 3,
+   "apercu": "3 commissaire jobs in Québec, QC on Eluta.ca - Search high quality jobs, direct from employer websites.",
+   "tele": "hybride"
   },
   {
    "source": "Guichet-Emplois conseiller principal Laurentides",
@@ -1296,47 +1458,10 @@
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Conseiller(ière) en développement des collectivités",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496180/mrc-de-memphremagog/professionnels/estrie/conseiller-iere-en-developpement-des-collectivites.html",
-   "vuLe": "2026-12-16",
-   "pre": 3
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Conseiller ou conseillère en développement et robustesse territoriale",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496188/mrc-du-fjord-du-saguenay/professionnels/saguenay-lac-saint-jean/conseiller-ou-conseillere-en-developpement-et-robustesse-territoriale.html",
-   "vuLe": "2026-12-16",
-   "pre": 3
-  },
-  {
-   "source": "RIMQ emplois municipal",
    "titre": "Adjointe administrative à la Direction générale adjointe",
    "url": "https://rimq.qc.ca/offre/emplois/municipal/496194/ville-de-granby/postes-de-soutien/monteregie/adjointe-administrative-a-la-direction-generale-adjointe.html",
    "vuLe": "2026-12-16",
    "pre": 3
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "VILLE DE SAINT-PHILIPPENomination de Monsieur Thierry Larrivée à titre de directeur général",
-   "url": "https://rimq.qc.ca/article/municipal/categorie/nominations/67/1234248/nomination-de-monsieur-thierry-larrivee-a-titre-de-directeur-general.html",
-   "vuLe": "2026-12-16",
-   "pre": 3,
-   "apercu": "La Ville de Saint-Philippe annonce la nomination de Monsieur Thierry Larrivée à titre de directeur général. Entérinée lors de la séance du conseil municipal du 8 décembre dernier, cette no. . .",
-   "tele": "aucune"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Conseiller.ère principal.e en gestion contractuelle et affaires juridiques municipales MRC d'Abitibi-Ouest",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496141/mrc-d-abitibi-ouest/professionnels/abitibi-temiscamingue/conseiller-ere-principal-e-en-gestion-contractuelle-et-affaires-juridiques-municipales.html",
-   "vuLe": "2026-12-16",
-   "pre": 3,
-   "emp": "MRC d'Abitibi-Ouest",
-   "lieu": "La Sarre, QC",
-   "sal": "0–0 YEAR",
-   "echeance": "2027-01-22T00:00",
-   "titreOffre": "Conseiller.ère principal.e en gestion contractuelle et affaires juridiques municipales",
-   "apercu": "Conseiller.ère principal.e en gestion contractuelle et affaires juridiques municipales - Régulier, temps plein - MRC d'Abitibi-Ouest",
-   "tele": "aucune"
   },
   {
    "source": "RIMQ emplois municipal",
@@ -1485,12 +1610,84 @@
    "tele": "aucune"
   },
   {
-   "source": "Guichet-Emplois chargé de projet Laurentides",
-   "titre": "New JobsMedia.ca project manager, construction December 13, 2026 Construction Simco Location Saint-Jean-sur-Richelieu (QC) Salary $60,000.00 to $75,000.00 annually JobsMedia.ca Job number: 195905B1797156002",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917715?source=searchresults",
-   "vuLe": "2026-12-13",
-   "pre": 3,
-   "apercu": "Look at this job opportunity for a project manager, construction at Construction Simco At Saint-Jean-sur-Richelieu, null or search through thousands of other job postings on Job Bank, Canada’s one-stop job board.",
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "Technicien(ne) en bâtiment | Poste vacant | Services techniques",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/technicienne-en-batiment-poste-vacant-services-techniques/",
+   "vuLe": "2026-12-17",
+   "pre": 2,
+   "emp": {
+    "@type": "Organization",
+    "name": ""
+   },
+   "echeance": "2027-01-03T23:59:59-05:00",
+   "titreOffre": "Technicien(ne) en bâtiment | Poste vacant | Services techniques",
+   "apercu": "<h2>Mandat</h2> <div class=\"default-text\"> <span></p> <p style=\"margin-bottom:12pt;line-height:normal\"><strong><span style=\"font-family:&apos;Neue Haas Grotesk Display Pro&apos;, sans-serif\">AVIS AUX CANDIDATS</span></strong></p> <p style=\"margin-bottom:12pt;line-height:normal\"><strong><span style=\"font-family:&apos;Neue Haas Grotesk Display Pro&ap",
+   "tele": "aucune"
+  },
+  {
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "Technicien(ne) en bâtiment | Poste vacant | Services techniques",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/technicienne-en-batiment-poste-vacant-services-techniques-2/",
+   "vuLe": "2026-12-17",
+   "pre": 2,
+   "emp": {
+    "@type": "Organization",
+    "name": ""
+   },
+   "echeance": "2027-01-03T23:59:59-05:00",
+   "titreOffre": "Technicien(ne) en bâtiment | Poste vacant | Services techniques",
+   "apercu": "<h2>Mandat</h2> <div class=\"default-text\"> <span></p> <p style=\"margin-bottom:12pt;line-height:normal\"><strong><span style=\"font-family:&apos;Neue Haas Grotesk Display Pro&apos;, sans-serif\">AVIS AUX CANDIDATS</span></strong></p> <p style=\"margin-bottom:12pt;line-height:normal\"><strong><span style=\"font-family:&apos;Neue Haas Grotesk Display Pro&ap",
+   "tele": "aucune"
+  },
+  {
+   "source": "Station Mont Tremblant",
+   "titre": "SEE STATION MONT TREMBLANT JOB OFFERS",
+   "url": "https://www.tremblant.ca/about-us/jobs/station-mont-tremblant",
+   "vuLe": "2026-12-17",
+   "pre": 2,
+   "tele": "aucune",
+   "apercu": " "
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Chargé(e) de projet Bâtiments",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496310/ville-de-drummondville/professionnels/centre-du-quebec/charge-e-de-projet-batiments.html",
+   "vuLe": "2026-12-17",
+   "pre": 2
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Responsable des communications",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496395/municipalite-de-saint-lambert-de-lauzon/professionnels/chaudiere-appalaches/responsable-des-communications.html",
+   "vuLe": "2026-12-17",
+   "pre": 2
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Chargé(e) de projet Bâtiments Ville de Drummondville",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496310/ville-de-drummondville/professionnels/centre-du-quebec/charge-e-de-projet-batiments.html",
+   "vuLe": "2026-12-17",
+   "pre": 2,
+   "emp": "Ville de Drummondville",
+   "lieu": "Drummondville, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-01-29T16:30",
+   "titreOffre": "Chargé(e) de projet Bâtiments",
+   "apercu": "Chargé(e) de projet Bâtiments - Permanent, temps plein - Ville de Drummondville",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Responsable des communications Municipalité de Saint-Lambert-de-Lauzon",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496395/municipalite-de-saint-lambert-de-lauzon/professionnels/chaudiere-appalaches/responsable-des-communications.html",
+   "vuLe": "2026-12-17",
+   "pre": 2,
+   "emp": "Municipalité de Saint-Lambert-de-Lauzon",
+   "lieu": "Saint-Lambert-de-Lauzon, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-01-08T00:00",
+   "titreOffre": "Responsable des communications",
+   "apercu": "Responsable des communications - Temps plein, permanent - Municipalité de Saint-Lambert-de-Lauzon",
    "tele": "aucune"
   },
   {
@@ -1610,21 +1807,6 @@
    "tele": "aucune"
   },
   {
-   "source": "Santé Québec Laurentides carrières",
-   "titre": "Technicien(ne) en éducation spécialisée | Poste | Clientèle adulte DI-TSA-TGC",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/technicienne-en-education-specialisee-poste-clientele-adulte-di-tsa-tgc/",
-   "vuLe": "2026-12-15",
-   "pre": 2,
-   "emp": {
-    "@type": "Organization",
-    "name": ""
-   },
-   "echeance": "2027-03-31T23:59:59-04:00",
-   "titreOffre": "Technicien(ne) en éducation spécialisée | Poste | Clientèle adulte DI-TSA-TGC",
-   "apercu": "<h2>Mandat</h2> <div class=\"default-text\"> <span></p> <p style=\"margin:0cm 0cm 12pt\"><strong><span style=\"font-size:9pt;font-family:Arial, sans-serif\">! Attention |</span></strong><span style=\"font-size:9pt;font-family:Arial, sans-serif\"> Veuillez d&rsquo;abord vous assurer d&rsquo;avoir créé votre profil sur la plateforme. Une fois cette étape com",
-   "tele": "aucune"
-  },
-  {
    "source": "PME MTL carrières",
    "titre": "Chargé(e) de projet - développement (remplacement de 1 an)",
    "url": "https://pmemtl.com/carrieres/charg%C3%A9-e-de-projet-d%C3%A9veloppement",
@@ -1634,11 +1816,45 @@
    "tele": "aucune"
   },
   {
-   "source": "Eluta développement économique Laurentides",
-   "titre": "Technicienne ou technicien aux programmes de subvention – Montréal",
-   "url": "https://www.eluta.ca/search?q=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC",
-   "vuLe": "2026-12-15",
-   "pre": 2
+   "source": "Sainte-Sophie emplois",
+   "titre": "Poste temporaire, durée intéterminée Inspecteur(trice) en bâtiment En savoir plus",
+   "url": "https://www.stesophie.ca/emplois/inspecteur-en-batiment",
+   "vuLe": "2026-12-17",
+   "pre": 0,
+   "apercu": "Consultez tous les détails concernant l’offre dʼemploi « Inspecteur(trice) en bâtiment » à la Municipalité de Sainte-Sophie.",
+   "tele": "aucune",
+   "sal": "Salaire : à partir de 30,23$",
+   "echeance": "date limite pour postuler est à titre indicatif seulement puisque nous "
+  },
+  {
+   "source": "BMO",
+   "titre": "Retail Relationship Banker",
+   "url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260033384EXTERNALENUS/Retail-Relationship-Banker",
+   "vuLe": "2026-12-17",
+   "pre": 0,
+   "apercu": "Apply for Retail Relationship Banker job with Bank of Montreal in West Bend, WI 53095, United States of America. Retail Banking Sales & Service at Bank of Montreal",
+   "tele": "aucune"
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Inspecteur ou inspectrice en bâtiment",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496340/ville-de-sainte-catherine/postes-techniques/monteregie/inspecteur-ou-inspectrice-en-batiment.html",
+   "vuLe": "2026-12-17",
+   "pre": 0
+  },
+  {
+   "source": "RIMQ emplois municipal",
+   "titre": "Inspecteur ou inspectrice en bâtiment Ville de Sainte-Catherine",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496340/ville-de-sainte-catherine/postes-techniques/monteregie/inspecteur-ou-inspectrice-en-batiment.html",
+   "vuLe": "2026-12-17",
+   "pre": 0,
+   "emp": "Ville de Sainte-Catherine",
+   "lieu": "Sainte-Catherine, QC",
+   "sal": "0–0 YEAR",
+   "echeance": "2027-01-17T23:30",
+   "titreOffre": "Inspecteur ou inspectrice en bâtiment",
+   "apercu": "Inspecteur ou inspectrice en bâtiment - Permanent temps plein - Ville de Sainte-Catherine",
+   "tele": "aucune"
   },
   {
    "source": "Guichet-Emplois coût de revient Montréal-Laval",
@@ -2233,69 +2449,6 @@
    "apercu": " 15 décembre 2026 Chargé·e de concertation Vous souhaitez contribuer concrètement à l’amélioration des conditions de vie de la population du quartier Centre-Sud ? Vous aimez créer des liens, mobiliser des personnes aux horizons variés et faire avance"
   },
   {
-   "source": "RIMQ emplois municipal",
-   "titre": "Responsables de site – Camps de jour",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496144/ville-de-vaudreuil-dorion/postes-de-soutien/monteregie/responsables-de-site-camps-de-jour.html",
-   "vuLe": "2026-12-16",
-   "pre": 0
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Responsables des accompagnateur(-trice)s – Camps de jour",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496145/ville-de-vaudreuil-dorion/postes-de-soutien/monteregie/responsables-des-accompagnateur-trice-s-camps-de-jour.html",
-   "vuLe": "2026-12-16",
-   "pre": 0
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Spécialiste en expérience citoyen - Mandat à durée indéterminée",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496172/ville-de-drummondville/postes-de-soutien/centre-du-quebec/specialiste-en-experience-citoyen-mandat-a-duree-indeterminee.html",
-   "vuLe": "2026-12-16",
-   "pre": 0
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Responsables de site – Camps de jour Ville de Vaudreuil-Dorion",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496144/ville-de-vaudreuil-dorion/postes-de-soutien/monteregie/responsables-de-site-camps-de-jour.html",
-   "vuLe": "2026-12-16",
-   "pre": 0,
-   "emp": "Ville de Vaudreuil-Dorion",
-   "lieu": "Vaudreuil-Dorion, QC",
-   "sal": "0–0 YEAR",
-   "echeance": "2027-01-10T16:30",
-   "titreOffre": "Responsables de site – Camps de jour",
-   "apercu": "Responsables de site – Camps de jour - Temporaire, temps plein - Ville de Vaudreuil-Dorion",
-   "tele": "aucune"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Responsables des accompagnateur(-trice)s – Camps de jour Ville de Vaudreuil-Dorion",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496145/ville-de-vaudreuil-dorion/postes-de-soutien/monteregie/responsables-des-accompagnateur-trice-s-camps-de-jour.html",
-   "vuLe": "2026-12-16",
-   "pre": 0,
-   "emp": "Ville de Vaudreuil-Dorion",
-   "lieu": "Vaudreuil-Dorion, QC",
-   "sal": "0–0 YEAR",
-   "echeance": "2027-01-10T16:30",
-   "titreOffre": "Responsables des accompagnateur(-trice)s – Camps de jour",
-   "apercu": "Responsables des accompagnateur(-trice)s – Camps de jour - Temporaire, temps plein - Ville de Vaudreuil-Dorion",
-   "tele": "aucune"
-  },
-  {
-   "source": "RIMQ emplois municipal",
-   "titre": "Spécialiste en expérience citoyen - Mandat à durée indéterminée Ville de Drummondville",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496172/ville-de-drummondville/postes-de-soutien/centre-du-quebec/specialiste-en-experience-citoyen-mandat-a-duree-indeterminee.html",
-   "vuLe": "2026-12-16",
-   "pre": 0,
-   "emp": "Ville de Drummondville",
-   "lieu": "Drummondville, QC",
-   "sal": "0–0 YEAR",
-   "echeance": "2027-01-05T16:30",
-   "titreOffre": "Spécialiste en expérience citoyen - Mandat à durée indéterminée",
-   "apercu": "Spécialiste en expérience citoyen - Mandat à durée indéterminée - Temps plein, surnuméraire - Ville de Drummondville",
-   "tele": "aucune"
-  },
-  {
    "source": "Guichet-Emplois conseiller Laurentides",
    "titre": "New SaskJobs social worker December 16, 2026 Saskatchewan Health Authority Location Saskatoon (SK) Salary Pay Band Social Worker - BSW $35.13 to $42.96 (5 step range) SaskJobs Job number: 1567494",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936589?source=searchresults",
@@ -2650,450 +2803,159 @@
    "tele": "aucune",
    "sal": "SALAIRE De 27,78 $ à 37,08 $",
    "echeance": "jusqu’au 5 mars 2027 / Temps complet LIEU DE TRAVAIL La Pocatière SA"
-  },
-  {
-   "source": "Cégep de Saint-Jérôme",
-   "titre": "Évaluateur-estimateur en bâtiment AEC",
-   "url": "https://fcsei.cstj.qc.ca/programmes/evaluateur-estimateur-en-batiment/",
-   "vuLe": "2026-12-13",
-   "pre": 0,
-   "apercu": "Entre autres, vous apprendrez à lire plans et devis, à faire l’étude d’un projet de construction et à déterminer la valeur d’une propriété.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Cégep de Saint-Jérôme",
-   "titre": "Gestion et intervention en loisir Technique",
-   "url": "https://www.cstj.qc.ca/programmes/gestion-intervention-loisir/",
-   "vuLe": "2026-12-13",
-   "pre": 0,
-   "apercu": "Sors des sentiers battus et choisis d’étudier dans le programme de Gestion et intervention en loisir au Cégep de Saint-Jérôme !",
-   "tele": "aucune",
-   "sal": "salaire intéressant Le salaire moyen au Québec est de 28 $"
-  },
-  {
-   "source": "Cégep de Saint-Jérôme",
-   "titre": "Gestion commerciale et stratégies entrepreneuriales AEC",
-   "url": "https://fcsei.cstj.qc.ca/programmes/gestion-de-commerces/",
-   "vuLe": "2026-12-13",
-   "pre": 0,
-   "apercu": "Apprenez à démarrer votre propre commerce, à gérer efficacement une entreprise ou à prendre la tête d’une équipe.",
-   "tele": "incertain"
-  },
-  {
-   "source": "Cégep de Saint-Jérôme",
-   "titre": "Gestion d’un établissement de restauration Technique",
-   "url": "https://www.cstj.qc.ca/programmes/gestion-dun-etablissement-de-restauration/",
-   "vuLe": "2026-12-13",
-   "pre": 0,
-   "apercu": "Gestion d'un établissement de restauration : notions en gestion, en mise en marché, en cuisine, en service, en sommellerie et en mixologie.",
-   "tele": "aucune"
-  },
-  {
-   "source": "Cégep de Saint-Jérôme",
-   "titre": "Administration et gestion Technique",
-   "url": "https://www.cstj.qc.ca/programmes/administration-et-gestion/",
-   "vuLe": "2026-12-13",
-   "pre": 0,
-   "apercu": "Découvre tous les avantages d'étudier en Techniques d'administration et de gestion au Cégep de Saint-Jérôme!",
-   "tele": "aucune"
   }
  ],
  "disparus": [
   {
-   "source": "Guichet-Emplois développement économique Montréal",
-   "titre": "Talent.com marketing analyst December 07, 2026 FYidoctors Location Delta (BC) Salary $97,400.00 to $121,800.00 annually Talent.com Job number: 649500712322862157",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50882044?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New Talent.com position classifier December 14, 2026 County of Brant Location Brant (ON) Salary $26.75 hourly Talent.com Job number: 650405006318507025",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50928131?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New CareerBeacon sales associate - retail December 14, 2026 Roots Location Whistler (BC) Salary $22.00 to $24.00 hourly CareerBeacon Job number: 4155041",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50927189?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New CivicJobs.ca fitness instructor December 14, 2026 District of Saanich Location Saanich (BC) Salary $29.03 hourly CivicJobs.ca Job number: 117867",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50926625?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com marketing coordinator December 14, 2026 QMC Metering Solutions Location North York (ON) Salary $55,000.00 to $70,000.00 annually indeed.com Job number: 10354156097",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50926634?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New JobsMedia.ca transportation engineer December 14, 2026 Ville de Québec Location Québec (QC) Salary $69,277.00 to $119,965.00 annually JobsMedia.ca Job number: 331368",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925885?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com account executive December 14, 2026 Freightcom Location Vancouver (BC) Salary $40,000.00 to $60,000.00 annually indeed.com Job number: 10354117060",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925918?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com account executive December 14, 2026 Freightcom Location Burnaby (BC) Salary $40,000.00 to $60,000.00 annually indeed.com Job number: 10354117286",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925940?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com customer service representative - call centre December 14, 2026 MC Dispatch Location Edmonton (AB) Salary $18.00 to $22.00 hourly indeed.com Job number: 10354143647",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925893?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New Hybrid indeed.com digital marketing specialist December 14, 2026 VRPL Location Oshawa (ON) Salary $50,000.00 to $75,000.00 annually indeed.com Job number: 10354119694",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925941?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com sales associate December 14, 2026 Red Apple Stores, ULC Location Invermere (BC) Salary $18.75 hourly indeed.com Job number: 10354122709",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925952?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New SaskJobs clerk, deli counter December 14, 2026 The Pioneer Co-Operative Association Limited Location Swift Current (SK) Salary $16.32/hr - $21.07/hr SaskJobs Job number: 1567079",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925903?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com sales associate December 14, 2026 Acadia Atlantic ULC Location Dartmouth (NS) Salary $20.00 to $24.00 hourly indeed.com Job number: 10354103985",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925276?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com digital marketing coordinator December 14, 2026 GUARANTEED PARTS Location Lachine (QC) Salary $50,000.00 to $55,000.00 annually indeed.com Job number: 10353932589",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925334?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com financial analyst December 14, 2026 Scafom Canada Location Etobicoke (ON) Salary $75,000.00 to $92,500.00 annually indeed.com Job number: 10354069859",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925269?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller Laurentides",
-   "titre": "New indeed.com customer service representative - call centre December 14, 2026 A1 Air Conditioning & Heating Location Oakville (ON) Salary $40,000.00 to $45,000.00 annually indeed.com Job number: 10354096419",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925354?source=searchresults"
-  },
-  {
    "source": "Eluta développement économique Laurentides",
-   "titre": "Directeur.rice développement des affaires – Bâtiment industriel",
+   "titre": "Chef(fe) de division recherche marketing, intelligence de marché et performance",
    "url": "https://www.eluta.ca/search?q=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC"
   },
   {
-   "source": "Eluta commissaire Québec",
-   "titre": "Conseillère ou conseiller en communication numérique (emploi occasionnel – 1 an)",
-   "url": "https://www.eluta.ca/search?q=commissaire&l=Qu%C3%A9bec"
-  },
-  {
-   "source": "Guichet-Emplois développement économique Laurentides",
-   "titre": "Talent.com marketing analyst December 07, 2026 FYidoctors Location Delta (BC) Salary $97,400.00 to $121,800.00 annually Talent.com Job number: 649500712322862157",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50882044?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois chargé de projet Laurentides",
-   "titre": "Jobillico organization and productivity project officer November 16, 2026 Centre de services scolaire des Premières-Seigneuries Location Québec (QC) Salary $27.30 to $35.31 hourly Jobillico Job number: 17702775",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50738760?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois chargé de projet Laurentides",
-   "titre": "New Talent.com environmental project manager December 08, 2026 Canacre Location Calgary (AB) Salary $75,000.00 to $105,000.00 annually Talent.com Job number: 649538702730073787",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881401?source=searchresults"
+   "source": "Eluta développement économique Laurentides",
+   "titre": "Technicienne ou technicien aux programmes de subvention – Montréal",
+   "url": "https://www.eluta.ca/search?q=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Directeur (trice) de l'urbanisme",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/494534/ville-de-sainte-anne-de-bellevue/postes-cadres/montreal/directeur-trice-de-l-urbanisme.html"
+   "titre": "Directeur ou Directrice du Service de la gestion du territoire",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/494793/ville-de-victoriaville/postes-cadres/centre-du-quebec/directeur-ou-directrice-du-service-de-la-gestion-du-territoire.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Coordonnateur.trice entretien des immeubles Ville de Saint-Hyacinthe",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496070/ville-de-saint-hyacinthe/postes-cadres/monteregie/coordonnateur-trice-entretien-des-immeubles.html"
+   "titre": "Responsable de la gestion des actifs – Service des infrastructures, des eaux et de la mobilité durable",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/494542/ville-de-granby/postes-cadres/monteregie/responsable-de-la-gestion-des-actifs-service-des-infrastructures-des-eaux-et-de-la-mobilite-durable.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Spécialiste service de garde | Camp de jour 2027 Ville de Sainte-Marie",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496060/ville-de-sainte-marie/postes-de-soutien/chaudiere-appalaches/specialiste-service-de-garde-camp-de-jour-2027.html"
+   "titre": "Spécialiste en expérience citoyen - Mandat à durée indéterminée Ville de Drummondville",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496172/ville-de-drummondville/postes-de-soutien/centre-du-quebec/specialiste-en-experience-citoyen-mandat-a-duree-indeterminee.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Coordonnateur·trice | Camp de jour 2027 Ville de Sainte-Marie",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496055/ville-de-sainte-marie/postes-de-soutien/chaudiere-appalaches/coordonnateur-trice-camp-de-jour-2027.html"
+   "titre": "Commissaire adjoint(e) - Développement économique Ville de Montréal",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496157/ville-de-montreal/professionnels/montreal/commissaire-adjoint-e-developpement-economique.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Chef·fe·s de programme | 4-10 ans | 11-13 ans | Intégration | Camp de jour 2027 Ville de Sainte-Marie",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496054/ville-de-sainte-marie/postes-de-soutien/chaudiere-appalaches/chef-fe-s-de-programme-4-10-ans-11-13-ans-integration-camp-de-jour-2027.html"
+   "titre": "Gestionnaire de projets immobiliers - Construction et rénovation de bâtiments municipaux (poste temporaire) Ville de Montréal",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496147/ville-de-montreal/professionnels/montreal/gestionnaire-de-projets-immobiliers-construction-et-renovation-de-batiments-municipaux-poste-temporaire-.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Adjoint exécutif ou adjointe exécutive Ville de Lévis",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496044/ville-de-levis/postes-cadres/chaudiere-appalaches/adjoint-executif-ou-adjointe-executive.html"
+   "titre": "Responsables des accompagnateur(-trice)s – Camps de jour Ville de Vaudreuil-Dorion",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496145/ville-de-vaudreuil-dorion/postes-de-soutien/monteregie/responsables-des-accompagnateur-trice-s-camps-de-jour.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Conseillère juridique et assistante-greffière ou conseiller juridique et assistant-greffier Ville de Lévis",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496036/ville-de-levis/professionnels/chaudiere-appalaches/conseillere-juridique-et-assistante-greffiere-ou-conseiller-juridique-et-assistant-greffier.html"
+   "titre": "Responsables de site – Camps de jour Ville de Vaudreuil-Dorion",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496144/ville-de-vaudreuil-dorion/postes-de-soutien/monteregie/responsables-de-site-camps-de-jour.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Analyste-programmeuse ou analyste-programmeur Ville de Shawinigan",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496032/ville-de-shawinigan/professionnels/mauricie/analyste-programmeuse-ou-analyste-programmeur.html"
+   "titre": "Gestionnaire de projets (construction et / ou rénovation de bâtiments (poste temporaire environ 1 an) Ville de Montréal",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496143/ville-de-montreal/professionnels/montreal/gestionnaire-de-projets-construction-et-ou-renovation-de-batiments-poste-temporaire-environ-1-an-.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Chef(fe) de division aquatique et événements spéciaux Ville de Saint-Lambert",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496031/ville-de-saint-lambert/postes-cadres/monteregie/chef-fe-de-division-aquatique-et-evenements-speciaux.html"
+   "titre": "Conseiller.ère principal.e en gestion contractuelle et affaires juridiques municipales MRC d'Abitibi-Ouest",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496141/mrc-d-abitibi-ouest/professionnels/abitibi-temiscamingue/conseiller-ere-principal-e-en-gestion-contractuelle-et-affaires-juridiques-municipales.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Coordonnateur.trice entretien des immeubles",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496070/ville-de-saint-hyacinthe/postes-cadres/monteregie/coordonnateur-trice-entretien-des-immeubles.html"
+   "titre": "Inspecteur (trice) en environnement et adjoint (e) en bâtiment Municipalité de Bolton-Est",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496128/municipalite-de-bolton-est/postes-techniques/estrie/inspecteur-trice-en-environnement-et-adjoint-e-en-batiment.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Adjoint exécutif ou adjointe exécutive",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496044/ville-de-levis/postes-cadres/chaudiere-appalaches/adjoint-executif-ou-adjointe-executive.html"
+   "titre": "VILLE DE SAINT-PHILIPPENomination de Monsieur Thierry Larrivée à titre de directeur général",
+   "url": "https://rimq.qc.ca/article/municipal/categorie/nominations/67/1234248/nomination-de-monsieur-thierry-larrivee-a-titre-de-directeur-general.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Chef(fe) de division aquatique et événements spéciaux",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496031/ville-de-saint-lambert/postes-cadres/monteregie/chef-fe-de-division-aquatique-et-evenements-speciaux.html"
+   "titre": "Directeur Directrice du sport et plein air",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496110/ville-de-saint-eustache/postes-cadres/laurentides/directeur-directrice-du-sport-et-plein-air.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Spécialiste service de garde | Camp de jour 2027",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496060/ville-de-sainte-marie/postes-de-soutien/chaudiere-appalaches/specialiste-service-de-garde-camp-de-jour-2027.html"
+   "titre": "Spécialiste en expérience citoyen - Mandat à durée indéterminée",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496172/ville-de-drummondville/postes-de-soutien/centre-du-quebec/specialiste-en-experience-citoyen-mandat-a-duree-indeterminee.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Coordonnateur·trice | Camp de jour 2027",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496055/ville-de-sainte-marie/postes-de-soutien/chaudiere-appalaches/coordonnateur-trice-camp-de-jour-2027.html"
+   "titre": "Responsables des accompagnateur(-trice)s – Camps de jour",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496145/ville-de-vaudreuil-dorion/postes-de-soutien/monteregie/responsables-des-accompagnateur-trice-s-camps-de-jour.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Chef·fe·s de programme | 4-10 ans | 11-13 ans | Intégration | Camp de jour 2027",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496054/ville-de-sainte-marie/postes-de-soutien/chaudiere-appalaches/chef-fe-s-de-programme-4-10-ans-11-13-ans-integration-camp-de-jour-2027.html"
+   "titre": "Responsables de site – Camps de jour",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496144/ville-de-vaudreuil-dorion/postes-de-soutien/monteregie/responsables-de-site-camps-de-jour.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Analyste-programmeuse ou analyste-programmeur",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/496032/ville-de-shawinigan/professionnels/mauricie/analyste-programmeuse-ou-analyste-programmeur.html"
+   "titre": "Conseiller ou conseillère en développement et robustesse territoriale",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496188/mrc-du-fjord-du-saguenay/professionnels/saguenay-lac-saint-jean/conseiller-ou-conseillere-en-developpement-et-robustesse-territoriale.html"
   },
   {
    "source": "RIMQ emplois municipal",
-   "titre": "Inspecteur.trice en urbanisme",
-   "url": "https://rimq.qc.ca/offre/emplois/municipal/495970/municipalite-de-sainte-anne-des-lacs/professionnels/laurentides/inspecteur-trice-en-urbanisme.html"
+   "titre": "Conseiller(ière) en développement des collectivités",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496180/mrc-de-memphremagog/professionnels/estrie/conseiller-iere-en-developpement-des-collectivites.html"
   },
   {
-   "source": "APDEQ",
-   "titre": "Analyste de crédit (contrat de 8 à 12 mois)",
-   "url": "https://apdeq.qc.ca/offre-demploi/analyste-de-credit-contrat-de-8-a-12-mois/"
-  },
-  {
-   "source": "BMO",
-   "titre": "Retail Relationship Banker",
-   "url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260033082EXTERNALENUS/Retail-Relationship-Banker"
-  },
-  {
-   "source": "BMO",
-   "titre": "AI & Agent Enablement Analyst",
-   "url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260021899EXTERNALENUS/AI-Agent-Enablement-Analyst"
-  },
-  {
-   "source": "BMO",
-   "titre": "De Novo Retail Relationship Banker",
-   "url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260033217EXTERNALENUS/De-Novo-Retail-Relationship-Banker"
-  },
-  {
-   "source": "Ville de Lachute",
-   "titre": "Soumettre ma candidature",
-   "url": "http://www.jobillico.com/fr/offre-d-emploi/ville-de-lachute-qkjicj/contrema-tre-service-des-travaux-publics/17598594"
-  },
-  {
-   "source": "Saint-Colomban",
-   "titre": "permanent, temps plein Technicien.ne en nouvelles technologies (LOI-2026-39)",
-   "url": "https://st-colomban.qc.ca/carrieres/technicienne-en-nouvelles-technologies"
-  },
-  {
-   "source": "Station Mont Tremblant",
-   "titre": "SEE STATION MONT TREMBLANT JOB OFFERS",
-   "url": "https://www.tremblant.ca/about-us/jobs/station-mont-tremblant"
+   "source": "RIMQ emplois municipal",
+   "titre": "Commissaire adjoint(e) - Développement économique",
+   "url": "https://rimq.qc.ca/offre/emplois/municipal/496157/ville-de-montreal/professionnels/montreal/commissaire-adjoint-e-developpement-economique.html"
   },
   {
    "source": "Santé Québec Laurentides carrières",
-   "titre": "Assistant(e) chef technicien(ne) en diététique | Service des activités d’alimentation",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/assistante-chef-technicienne-en-dietetique-service-des-activites-dalimentation-4/"
+   "titre": "Technicien(ne) en éducation spécialisée | Poste | Clientèle adulte DI-TSA-TGC",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/technicienne-en-education-specialisee-poste-clientele-adulte-di-tsa-tgc/"
   },
   {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Talent.com position classifier December 14, 2026 County of Brant Location Brant (ON) Salary $26.75 hourly Talent.com Job number: 650405006318507025",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50928131?source=searchresults"
+   "source": "Santé Québec Laurentides carrières",
+   "titre": "Conseiller(-ère) en recrutement",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/poste/conseiller-ere-en-recrutement-2/"
   },
   {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New indeed.com account executive December 14, 2026 Freightcom Location Vancouver (BC) Salary $40,000.00 to $60,000.00 annually indeed.com Job number: 10354117060",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925918?source=searchresults"
+   "source": "Eluta conseiller Laurentides",
+   "titre": "Conseiller ou conseillère, ou conseiller principal ou conseillère principale",
+   "url": "https://www.eluta.ca/search?q=conseiller&l=Laurentides%2C+QC"
   },
   {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New indeed.com account executive December 14, 2026 Freightcom Location Burnaby (BC) Salary $40,000.00 to $60,000.00 annually indeed.com Job number: 10354117286",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925940?source=searchresults"
+   "source": "Eluta conseiller Laurentides",
+   "titre": "Adjoint(e) au conseiller, service de conseils en placement",
+   "url": "https://www.eluta.ca/search?q=conseiller&l=Laurentides%2C+QC"
   },
   {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New CivicJobs.ca strategic sourcing analyst December 14, 2026 Saanich Police Department Location Saanich (BC) Salary $115,207.87 annually CivicJobs.ca Job number: 117865",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925882?source=searchresults"
+   "source": "Eluta conseiller Laurentides",
+   "titre": "Conseiller(ère) en sécurité financière - Centre de conseils",
+   "url": "https://www.eluta.ca/search?q=conseiller&l=Laurentides%2C+QC"
   },
   {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Jobillico administrative coordinator December 14, 2026 Fromagerie La Station de Compton Location Compton (QC) Salary $20.79 to $27.36 hourly Jobillico Job number: 17615535",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925266?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New indeed.com financial analyst December 14, 2026 Scafom Canada Location Etobicoke (ON) Salary $75,000.00 to $92,500.00 annually indeed.com Job number: 10354069859",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925269?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New SaskJobs business development officer December 14, 2026 GTR IMMIGRATION INC. Location Regina (SK) Salary 45,000 and more based on experience - Negotiable SaskJobs Job number: 1567052",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925281?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New indeed.com office manager December 14, 2026 Architectural Millwork Niagara Location Niagara Falls (ON) Salary $21.91 to $37.50 hourly indeed.com Job number: 10354057834",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50924511?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New indeed.com purchaser December 14, 2026 MSU Mississauga Ltd. Location Mississauga (ON) Salary $70,000.00 to $80,000.00 annually indeed.com Job number: 10354043118",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50924525?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New Jobillico junior financial analyst December 14, 2026 Gestion immobilière Laucandrique Location Brossard (QC) Salary $50,000.00 to $60,000.00 annually Jobillico Job number: 17775744",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50923812?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New indeed.com senior accountant December 14, 2026 Ronco Safety Location Concord (ON) Salary $80,000.00 to $85,000.00 annually indeed.com Job number: 10353975446",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50923827?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New indeed.com office coordinator December 14, 2026 The Reading Foundation Location Calgary (AB) Salary $25.00 hourly indeed.com Job number: 10353966775",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50923799?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois analyste Laurentides",
-   "titre": "New indeed.com accountant December 14, 2026 Dairy Max Location Mississauga (ON) Salary $18.50 hourly indeed.com Job number: 10353967192",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50923862?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois économie circulaire Québec",
-   "titre": "Jobillico public affairs officer November 16, 2026 ÉTS - École de technologie supérieure Location Montréal (QC) Salary $41.78 to $60.10 hourly Jobillico Job number: 17704011",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50742744?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New Talent.com position classifier December 14, 2026 County of Brant Location Brant (ON) Salary $26.75 hourly Talent.com Job number: 650405006318507025",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50928131?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New CareerBeacon sales associate - retail December 14, 2026 Roots Location Whistler (BC) Salary $22.00 to $24.00 hourly CareerBeacon Job number: 4155041",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50927189?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New CivicJobs.ca fitness instructor December 14, 2026 District of Saanich Location Saanich (BC) Salary $29.03 hourly CivicJobs.ca Job number: 117867",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50926625?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com marketing coordinator December 14, 2026 QMC Metering Solutions Location North York (ON) Salary $55,000.00 to $70,000.00 annually indeed.com Job number: 10354156097",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50926634?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New JobsMedia.ca transportation engineer December 14, 2026 Ville de Québec Location Québec (QC) Salary $69,277.00 to $119,965.00 annually JobsMedia.ca Job number: 331368",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925885?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com account executive December 14, 2026 Freightcom Location Vancouver (BC) Salary $40,000.00 to $60,000.00 annually indeed.com Job number: 10354117060",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925918?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com account executive December 14, 2026 Freightcom Location Burnaby (BC) Salary $40,000.00 to $60,000.00 annually indeed.com Job number: 10354117286",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925940?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com customer service representative - call centre December 14, 2026 MC Dispatch Location Edmonton (AB) Salary $18.00 to $22.00 hourly indeed.com Job number: 10354143647",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925893?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New Hybrid indeed.com digital marketing specialist December 14, 2026 VRPL Location Oshawa (ON) Salary $50,000.00 to $75,000.00 annually indeed.com Job number: 10354119694",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925941?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com sales associate December 14, 2026 Red Apple Stores, ULC Location Invermere (BC) Salary $18.75 hourly indeed.com Job number: 10354122709",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925952?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New SaskJobs clerk, deli counter December 14, 2026 The Pioneer Co-Operative Association Limited Location Swift Current (SK) Salary $16.32/hr - $21.07/hr SaskJobs Job number: 1567079",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925903?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com sales associate December 14, 2026 Acadia Atlantic ULC Location Dartmouth (NS) Salary $20.00 to $24.00 hourly indeed.com Job number: 10354103985",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925276?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com digital marketing coordinator December 14, 2026 GUARANTEED PARTS Location Lachine (QC) Salary $50,000.00 to $55,000.00 annually indeed.com Job number: 10353932589",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925334?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com financial analyst December 14, 2026 Scafom Canada Location Etobicoke (ON) Salary $75,000.00 to $92,500.00 annually indeed.com Job number: 10354069859",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925269?source=searchresults"
-  },
-  {
-   "source": "Guichet-Emplois conseiller principal Laurentides",
-   "titre": "New indeed.com customer service representative - call centre December 14, 2026 A1 Air Conditioning & Heating Location Oakville (ON) Salary $40,000.00 to $45,000.00 annually indeed.com Job number: 10354096419",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925354?source=searchresults"
+   "source": "Eluta conseiller Laurentides",
+   "titre": "Premier(ère) conseiller(ère), Services Conseils en comptabilité, Marchés Financiers (Bilingue FR/ANGL)",
+   "url": "https://www.eluta.ca/search?q=conseiller&l=Laurentides%2C+QC"
   },
   {
    "source": "Eluta analyste Laurentides",
-   "titre": "Analyste Finance Trésorerie / Financial Treasury Analyst",
+   "titre": "Analyste Qualité / Quality Analyst",
    "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC"
   },
   {
    "source": "Eluta analyste Laurentides",
-   "titre": "Analyste commerciale // Business Analyst",
+   "titre": "Analyste fonctionnel ERP \\/ ERP Functional Analyst",
    "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC"
   },
   {
-   "source": "Guichet-Emplois coût de revient Montréal-Laval",
-   "titre": "New CareerBeacon cost financial analyst December 08, 2026 Olli Brands Inc. Location Toronto (ON) Salary $75,250.00 to $86,500.00 annually CareerBeacon Job number: 2db4b946-b86d-4a1c-95f6-721855b4aaa8",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881378?source=searchresults"
+   "source": "Eluta analyste Laurentides",
+   "titre": "Analyste en application des paiements/Cash Application Analyst",
+   "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC"
   },
   {
-   "source": "Guichet-Emplois coût de revient Laurentides",
-   "titre": "New CareerBeacon cost financial analyst December 08, 2026 Olli Brands Inc. Location Toronto (ON) Salary $75,250.00 to $86,500.00 annually CareerBeacon Job number: 2db4b946-b86d-4a1c-95f6-721855b4aaa8",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881378?source=searchresults"
+   "source": "Eluta coût de revient Québec",
+   "titre": "Directeur général (Construction modulaire)",
+   "url": "https://www.eluta.ca/search?q=co%C3%BBt+de+revient&l=Qu%C3%A9bec"
   }
  ],
- "ecartesCeJour": 398
+ "ecartesCeJour": 222
 }
