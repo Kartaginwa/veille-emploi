@@ -1,58 +1,45 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "statuts": {
-  "echec": 39,
-  "ok": 59,
+  "ok": 72,
   "aucun poste": 42,
-  "vide": 11
+  "echec": 25,
+  "vide": 12
  },
  "sources": {
   "Guichet-Emplois conseiller Laurentides": {
    "type": "S",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=conseiller&locationstring=Laurentides%2C+QC&sort=D",
-   "note": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "method": "",
-   "liensLus": 0,
-   "status": "echec",
-   "erreur": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "reprise": true
-  },
-  "Guichet-Emplois développement économique Laurentides": {
-   "type": "S",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=d%C3%A9veloppement+%C3%A9conomique&locationstring=Laurentides%2C+QC&sort=D",
-   "note": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "method": "",
-   "liensLus": 0,
-   "status": "echec",
-   "erreur": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "reprise": true
-  },
-  "Guichet-Emplois développement économique Montréal": {
-   "type": "S",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=d%C3%A9veloppement+%C3%A9conomique&locationstring=Montr%C3%A9al%2C+QC&sort=D",
-   "note": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "method": "",
-   "liensLus": 0,
-   "status": "echec",
-   "erreur": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "reprise": true
+   "method": "fetch",
+   "liensLus": 147,
+   "retenus": 18,
+   "nouveaux": 18,
+   "status": "ok"
   },
   "Guichet-Emplois commissaire Laurentides": {
    "type": "S",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=commissaire&locationstring=Laurentides%2C+QC&sort=D",
-   "note": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "method": "",
-   "liensLus": 0,
-   "status": "echec",
-   "erreur": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "reprise": true
+   "method": "fetch",
+   "liensLus": 66,
+   "retenus": 2,
+   "nouveaux": 0,
+   "status": "ok"
+  },
+  "Guichet-Emplois chargé de projet Laurentides": {
+   "type": "S",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=charg%C3%A9+de+projet&locationstring=Laurentides%2C+QC&sort=D",
+   "method": "fetch",
+   "liensLus": 147,
+   "retenus": 8,
+   "nouveaux": 3,
+   "status": "ok"
   },
   "Eluta développement économique Laurentides": {
    "type": "S",
    "url": "https://www.eluta.ca/search?q=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC",
    "method": "fetch",
-   "liensLus": 75,
-   "retenus": 6,
+   "liensLus": 76,
+   "retenus": 7,
    "nouveaux": 1,
    "status": "ok"
   },
@@ -62,17 +49,26 @@
    "method": "fetch",
    "liensLus": 43,
    "retenus": 2,
-   "nouveaux": 1,
+   "nouveaux": 0,
    "status": "ok"
   },
-  "Jobillico commissaire": {
+  "Guichet-Emplois développement économique Montréal": {
    "type": "S",
-   "url": "https://www.jobillico.com/recherche-emploi?skwd=commissaire&scty=Qu%C3%A9bec",
-   "method": "navigateur",
-   "liensLus": 2,
-   "retenus": 0,
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=d%C3%A9veloppement+%C3%A9conomique&locationstring=Montr%C3%A9al%2C+QC&sort=D",
+   "method": "fetch",
+   "liensLus": 147,
+   "retenus": 10,
+   "nouveaux": 7,
+   "status": "ok"
+  },
+  "Guichet-Emplois développement économique Laurentides": {
+   "type": "S",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=d%C3%A9veloppement+%C3%A9conomique&locationstring=Laurentides%2C+QC&sort=D",
+   "method": "fetch",
+   "liensLus": 147,
+   "retenus": 10,
    "nouveaux": 0,
-   "status": "aucun poste"
+   "status": "ok"
   },
   "Jobillico développement économique Laurentides": {
    "type": "S",
@@ -83,20 +79,20 @@
    "nouveaux": 0,
    "status": "aucun poste"
   },
-  "Talent.com développement économique Laurentides": {
+  "Jobillico commissaire": {
    "type": "S",
-   "url": "https://ca.talent.com/jobs?k=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC",
+   "url": "https://www.jobillico.com/recherche-emploi?skwd=commissaire&scty=Qu%C3%A9bec",
    "method": "navigateur",
-   "liensLus": 41,
+   "liensLus": 2,
    "retenus": 0,
    "nouveaux": 0,
    "status": "aucun poste"
   },
-  "Talent.com commissaire Montréal": {
+  "Talent.com développement économique Laurentides": {
    "type": "S",
-   "url": "https://ca.talent.com/jobs?k=commissaire+d%C3%A9veloppement+%C3%A9conomique&l=Montr%C3%A9al%2C+QC",
+   "url": "https://ca.talent.com/jobs?k=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC",
    "method": "navigateur",
-   "liensLus": 60,
+   "liensLus": 43,
    "retenus": 0,
    "nouveaux": 0,
    "status": "aucun poste"
@@ -128,6 +124,15 @@
    "nouveaux": 0,
    "status": "ok"
   },
+  "Talent.com commissaire Montréal": {
+   "type": "S",
+   "url": "https://ca.talent.com/jobs?k=commissaire+d%C3%A9veloppement+%C3%A9conomique&l=Montr%C3%A9al%2C+QC",
+   "method": "navigateur",
+   "liensLus": 62,
+   "retenus": 0,
+   "nouveaux": 0,
+   "status": "aucun poste"
+  },
   "SimplyHired développement économique": {
    "type": "S",
    "url": "https://www.simplyhired.ca/search?q=d%C3%A9veloppement+%C3%A9conomique&l=Laurentides%2C+QC",
@@ -141,19 +146,10 @@
    "type": "P",
    "url": "https://www.rimq.qc.ca/emplois/municipal",
    "method": "fetch",
-   "liensLus": 266,
-   "retenus": 29,
+   "liensLus": 264,
+   "retenus": 31,
    "nouveaux": 13,
    "status": "ok"
-  },
-  "Québec municipal emplois": {
-   "type": "P",
-   "url": "https://www.quebecmunicipal.qc.ca/emplois/",
-   "method": "navigateur",
-   "liensLus": 37,
-   "retenus": 0,
-   "nouveaux": 0,
-   "status": "aucun poste"
   },
   "APDEQ": {
    "type": "D",
@@ -168,6 +164,24 @@
    "retenus": 7,
    "nouveaux": 0,
    "status": "ok"
+  },
+  "macommunaute.ca emplois": {
+   "type": "P",
+   "url": "https://macommunaute.ca/emplois",
+   "method": "navigateur",
+   "liensLus": 2,
+   "retenus": 0,
+   "nouveaux": 0,
+   "status": "aucun poste"
+  },
+  "Québec municipal emplois": {
+   "type": "P",
+   "url": "https://www.quebecmunicipal.qc.ca/emplois/",
+   "method": "navigateur",
+   "liensLus": 37,
+   "retenus": 0,
+   "nouveaux": 0,
+   "status": "aucun poste"
   },
   "Chantier de l'économie sociale": {
    "type": "D",
@@ -188,30 +202,6 @@
    "retenus": 5,
    "nouveaux": 0,
    "status": "ok"
-  },
-  "macommunaute.ca emplois": {
-   "type": "P",
-   "url": "https://macommunaute.ca/emplois",
-   "method": "navigateur",
-   "liensLus": 2,
-   "retenus": 0,
-   "nouveaux": 0,
-   "status": "aucun poste"
-  },
-  "Emploi Cégep": {
-   "type": "D",
-   "url": "https://www.emploicegep.qc.ca",
-   "decouverts": [
-    "https://www.lecegep.ca/fr/emploiscegeps",
-    "https://www.cegepat.qc.ca/emplois-avantageux-cegep/",
-    "https://www.cegeplapocatiere.qc.ca/carrieres/"
-   ],
-   "note": "fetch: peu de liens (0) | navigateur: aucun lien",
-   "method": "fetch",
-   "liensLus": 252,
-   "retenus": 0,
-   "nouveaux": 0,
-   "status": "aucun poste"
   },
   "Mon emploi en tourisme": {
    "type": "D",
@@ -252,6 +242,21 @@
    "nouveaux": 0,
    "status": "ok"
   },
+  "Emploi Cégep": {
+   "type": "D",
+   "url": "https://www.emploicegep.qc.ca",
+   "decouverts": [
+    "https://www.lecegep.ca/fr/emploiscegeps",
+    "https://www.cegepat.qc.ca/emplois-avantageux-cegep/",
+    "https://www.cegeplapocatiere.qc.ca/carrieres/"
+   ],
+   "note": "fetch: peu de liens (0) | navigateur: aucun lien",
+   "method": "fetch",
+   "liensLus": 252,
+   "retenus": 0,
+   "nouveaux": 0,
+   "status": "aucun poste"
+  },
   "Ville de Montréal - portail Oracle (iRecruitment)": {
    "type": "O",
    "url": "https://simenligne.ville.montreal.qc.ca/OA_HTML/IrcVisitor.jsp",
@@ -271,16 +276,6 @@
    "nouveaux": 0,
    "status": "ok"
   },
-  "Espace pour la vie carrières": {
-   "type": "P",
-   "url": "https://espacepourlavie.ca/carrieres-et-stages",
-   "note": "fetch: HTTP 403 | navigateur: aucun lien",
-   "method": "",
-   "liensLus": 0,
-   "status": "echec",
-   "erreur": "fetch: HTTP 403 | navigateur: aucun lien",
-   "reprise": true
-  },
   "Groupe AGECO carrières": {
    "type": "P",
    "url": "https://ageco.ca/carrieres/",
@@ -299,6 +294,16 @@
    "nouveaux": 0,
    "status": "ok"
   },
+  "Espace pour la vie carrières": {
+   "type": "P",
+   "url": "https://espacepourlavie.ca/carrieres-et-stages",
+   "note": "fetch: HTTP 403 | navigateur: aucun lien",
+   "method": "",
+   "liensLus": 0,
+   "status": "echec",
+   "erreur": "fetch: HTTP 403 | navigateur: aucun lien",
+   "reprise": true
+  },
   "La cantine pour tous": {
    "type": "D",
    "url": "https://lacantinepourtous.org",
@@ -310,6 +315,14 @@
    "retenus": 0,
    "nouveaux": 0,
    "status": "aucun poste"
+  },
+  "TIESS": {
+   "type": "D",
+   "url": "https://tiess.ca",
+   "decouverts": [],
+   "status": "vide",
+   "note": "aucune page carrières/emploi trouvée sur la page d'accueil (navigateur)",
+   "reprise": true
   },
   "Montréal International": {
    "type": "D",
@@ -324,14 +337,6 @@
    "retenus": 0,
    "nouveaux": 0,
    "status": "aucun poste"
-  },
-  "TIESS": {
-   "type": "D",
-   "url": "https://tiess.ca",
-   "decouverts": [],
-   "status": "vide",
-   "note": "aucune page carrières/emploi trouvée sur la page d'accueil (navigateur)",
-   "reprise": true
   },
   "Collectif Récolte (offres sur Grenier)": {
    "type": "P",
@@ -362,14 +367,6 @@
    "erreur": "fetch: peu de liens (0) | navigateur: aucun lien",
    "reprise": true
   },
-  "Conseil de la transformation alimentaire du Québec": {
-   "type": "D",
-   "url": "https://conseiltaq.com",
-   "decouverts": [],
-   "status": "vide",
-   "note": "aucune page carrières/emploi trouvée sur la page d'accueil (fetch)",
-   "reprise": true
-  },
   "FCEI": {
    "type": "D",
    "url": "https://www.cfib-fcei.ca",
@@ -383,12 +380,22 @@
    "nouveaux": 0,
    "status": "aucun poste"
   },
-  "Économie sociale Laurentides": {
+  "Conseil de la transformation alimentaire du Québec": {
    "type": "D",
-   "url": "https://www.economiesocialelaurentides.ca",
-   "status": "echec",
-   "erreur": "fetch: peu de liens (0) | navigateur: aucun lien",
+   "url": "https://conseiltaq.com",
+   "decouverts": [],
+   "status": "vide",
+   "note": "aucune page carrières/emploi trouvée sur la page d'accueil (fetch)",
    "reprise": true
+  },
+  "UPA (Workday)": {
+   "type": "W",
+   "url": "upa;wd10;Externe",
+   "method": "api Workday",
+   "liensLus": 14,
+   "retenus": 12,
+   "nouveaux": 2,
+   "status": "ok"
   },
   "UPA travailler à l'UPA": {
    "type": "P",
@@ -399,14 +406,12 @@
    "nouveaux": 0,
    "status": "aucun poste"
   },
-  "UPA (Workday)": {
-   "type": "W",
-   "url": "upa;wd10;Externe",
-   "method": "api Workday",
-   "liensLus": 11,
-   "retenus": 10,
-   "nouveaux": 0,
-   "status": "ok"
+  "Économie sociale Laurentides": {
+   "type": "D",
+   "url": "https://www.economiesocialelaurentides.ca",
+   "status": "echec",
+   "erreur": "fetch: peu de liens (0) | navigateur: aucun lien",
+   "reprise": true
   },
   "Desjardins carrières": {
    "type": "D",
@@ -422,34 +427,6 @@
    "nouveaux": 0,
    "status": "ok"
   },
-  "Guichet-Emplois agroalimentaire Québec": {
-   "type": "S",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=agroalimentaire&locationstring=Qu%C3%A9bec&sort=D",
-   "note": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "method": "",
-   "liensLus": 0,
-   "status": "echec",
-   "erreur": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "reprise": true
-  },
-  "Guichet-Emplois chargé de projet Laurentides": {
-   "type": "S",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=charg%C3%A9+de+projet&locationstring=Laurentides%2C+QC&sort=D",
-   "note": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "method": "",
-   "liensLus": 0,
-   "status": "echec",
-   "erreur": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "reprise": true
-  },
-  "APMQ (Mangez Québec)": {
-   "type": "D",
-   "url": "https://www.mangezquebec.com",
-   "decouverts": [],
-   "status": "vide",
-   "note": "aucune page carrières/emploi trouvée sur la page d'accueil (fetch)",
-   "reprise": true
-  },
   "BDC": {
    "type": "D",
    "url": "https://www.bdc.ca",
@@ -462,6 +439,14 @@
    "nouveaux": 0,
    "status": "ok"
   },
+  "APMQ (Mangez Québec)": {
+   "type": "D",
+   "url": "https://www.mangezquebec.com",
+   "decouverts": [],
+   "status": "vide",
+   "note": "aucune page carrières/emploi trouvée sur la page d'accueil (fetch)",
+   "reprise": true
+  },
   "FAC carrières": {
    "type": "P",
    "url": "https://www.fcc-fac.ca/fr/a-propos/carrieres.html",
@@ -470,15 +455,6 @@
    "retenus": 0,
    "nouveaux": 0,
    "status": "aucun poste"
-  },
-  "Fonds de solidarité FTQ carrières": {
-   "type": "P",
-   "url": "https://www.fondsftq.com/fr-ca/carrieres",
-   "method": "fetch",
-   "liensLus": 526,
-   "retenus": 2,
-   "nouveaux": 0,
-   "status": "ok"
   },
   "Banque Nationale": {
    "type": "D",
@@ -494,6 +470,29 @@
    "nouveaux": 0,
    "status": "ok"
   },
+  "BMO": {
+   "type": "D",
+   "url": "https://jobs.bmo.com",
+   "decouverts": [
+    "https://jobs.bmo.com/us/en/home",
+    "https://jobs.bmo.com/us/en/search-results",
+    "https://jobs.bmo.com/us/en/campus"
+   ],
+   "method": "fetch+navigateur",
+   "liensLus": 104,
+   "retenus": 12,
+   "nouveaux": 5,
+   "status": "ok"
+  },
+  "Fonds de solidarité FTQ carrières": {
+   "type": "P",
+   "url": "https://www.fondsftq.com/fr-ca/carrieres",
+   "method": "fetch",
+   "liensLus": 526,
+   "retenus": 2,
+   "nouveaux": 0,
+   "status": "ok"
+  },
   "APCHQ": {
    "type": "D",
    "url": "https://www.apchq.com",
@@ -505,41 +504,6 @@
    "retenus": 0,
    "nouveaux": 0,
    "status": "aucun poste"
-  },
-  "Fondaction carrières": {
-   "type": "P",
-   "url": "https://www.fondaction.com/a-propos/carrieres/",
-   "method": "navigateur",
-   "liensLus": 94,
-   "retenus": 0,
-   "nouveaux": 0,
-   "status": "aucun poste"
-  },
-  "CDPQ": {
-   "type": "D",
-   "url": "https://www.cdpq.com",
-   "decouverts": [
-    "https://www.lacaisse.com/fr/carrieres"
-   ],
-   "method": "fetch",
-   "liensLus": 152,
-   "retenus": 0,
-   "nouveaux": 0,
-   "status": "aucun poste"
-  },
-  "BMO": {
-   "type": "D",
-   "url": "https://jobs.bmo.com",
-   "decouverts": [
-    "https://jobs.bmo.com/us/en/home",
-    "https://jobs.bmo.com/us/en/search-results",
-    "https://jobs.bmo.com/us/en/campus"
-   ],
-   "method": "fetch+navigateur",
-   "liensLus": 104,
-   "retenus": 13,
-   "nouveaux": 3,
-   "status": "ok"
   },
   "Sollio Groupe Coopératif": {
    "type": "D",
@@ -553,6 +517,27 @@
    "retenus": 6,
    "nouveaux": 0,
    "status": "ok"
+  },
+  "CDPQ": {
+   "type": "D",
+   "url": "https://www.cdpq.com",
+   "decouverts": [
+    "https://www.lacaisse.com/fr/carrieres"
+   ],
+   "method": "fetch",
+   "liensLus": 152,
+   "retenus": 0,
+   "nouveaux": 0,
+   "status": "aucun poste"
+  },
+  "Fondaction carrières": {
+   "type": "P",
+   "url": "https://www.fondaction.com/a-propos/carrieres/",
+   "method": "navigateur",
+   "liensLus": 94,
+   "retenus": 0,
+   "nouveaux": 0,
+   "status": "aucun poste"
   },
   "CCQ": {
    "type": "D",
@@ -586,14 +571,14 @@
    "nouveaux": 0,
    "status": "aucun poste"
   },
-  "Vivre en Ville travailler avec nous": {
-   "type": "P",
-   "url": "https://vivreenville.org/a-propos/travailler-avec-nous",
+  "Guichet-Emplois agroalimentaire Québec": {
+   "type": "S",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=agroalimentaire&locationstring=Qu%C3%A9bec&sort=D",
    "method": "navigateur",
-   "liensLus": 84,
-   "retenus": 0,
-   "nouveaux": 0,
-   "status": "aucun poste"
+   "liensLus": 666,
+   "retenus": 89,
+   "nouveaux": 89,
+   "status": "ok"
   },
   "Coop Carbone": {
    "type": "D",
@@ -606,7 +591,7 @@
    "type": "P",
    "url": "https://cdrq.coop/la-cdrq/carrieres/",
    "method": "fetch",
-   "liensLus": 47,
+   "liensLus": 45,
    "retenus": 1,
    "nouveaux": 0,
    "status": "ok"
@@ -624,6 +609,15 @@
    "url": "https://lanaudiere-economique.org/a-propos/emplois/",
    "method": "fetch",
    "liensLus": 118,
+   "retenus": 0,
+   "nouveaux": 0,
+   "status": "aucun poste"
+  },
+  "Vivre en Ville travailler avec nous": {
+   "type": "P",
+   "url": "https://vivreenville.org/a-propos/travailler-avec-nous",
+   "method": "navigateur",
+   "liensLus": 84,
    "retenus": 0,
    "nouveaux": 0,
    "status": "aucun poste"
@@ -675,15 +669,6 @@
    "nouveaux": 0,
    "status": "aucun poste"
   },
-  "Ville de Laval emplois": {
-   "type": "P",
-   "url": "https://www.laval.ca/emplois/",
-   "method": "navigateur",
-   "liensLus": 2,
-   "retenus": 0,
-   "nouveaux": 0,
-   "status": "aucun poste"
-  },
   "MRC Antoine-Labelle": {
    "type": "D",
    "url": "https://www.mrc-antoine-labelle.qc.ca",
@@ -703,6 +688,27 @@
    "erreur": "fetch: peu de liens (0) | navigateur: aucun lien",
    "reprise": true
   },
+  "Ville de Laval emplois": {
+   "type": "P",
+   "url": "https://www.laval.ca/emplois/",
+   "method": "navigateur",
+   "liensLus": 2,
+   "retenus": 0,
+   "nouveaux": 0,
+   "status": "aucun poste"
+  },
+  "MRC de la Rivière-du-Nord": {
+   "type": "D",
+   "url": "https://mrcrdn.qc.ca",
+   "decouverts": [
+    "https://www.mrcrdn.qc.ca/emplois"
+   ],
+   "method": "fetch",
+   "liensLus": 58,
+   "retenus": 4,
+   "nouveaux": 0,
+   "status": "ok"
+  },
   "MRC de Deux-Montagnes": {
    "type": "D",
    "url": "https://www.mrc2m.qc.ca",
@@ -715,15 +721,15 @@
    "nouveaux": 0,
    "status": "ok"
   },
-  "MRC de la Rivière-du-Nord": {
+  "MRC des Pays-d'en-Haut": {
    "type": "D",
-   "url": "https://mrcrdn.qc.ca",
+   "url": "https://www.mrcpdh.org",
    "decouverts": [
-    "https://www.mrcrdn.qc.ca/emplois"
+    "https://lespaysdenhaut.com/la-mrc/emplois/"
    ],
    "method": "fetch",
-   "liensLus": 58,
-   "retenus": 4,
+   "liensLus": 210,
+   "retenus": 2,
    "nouveaux": 0,
    "status": "ok"
   },
@@ -740,15 +746,19 @@
    "nouveaux": 0,
    "status": "ok"
   },
-  "MRC des Pays-d'en-Haut": {
+  "MRC de Thérèse-De Blainville": {
    "type": "D",
-   "url": "https://www.mrcpdh.org",
-   "decouverts": [
-    "https://lespaysdenhaut.com/la-mrc/emplois/"
-   ],
+   "url": "https://mrc-tdb.org",
+   "status": "echec",
+   "erreur": "fetch: peu de liens (0) | navigateur: aucun lien",
+   "reprise": true
+  },
+  "Ville de Saint-Eustache emplois": {
+   "type": "P",
+   "url": "https://www.saint-eustache.ca/ville/administration/emplois",
    "method": "fetch",
-   "liensLus": 210,
-   "retenus": 2,
+   "liensLus": 307,
+   "retenus": 1,
    "nouveaux": 0,
    "status": "ok"
   },
@@ -764,15 +774,6 @@
    "nouveaux": 0,
    "status": "ok"
   },
-  "Ville de Saint-Eustache emplois": {
-   "type": "P",
-   "url": "https://www.saint-eustache.ca/ville/administration/emplois",
-   "method": "fetch",
-   "liensLus": 307,
-   "retenus": 1,
-   "nouveaux": 0,
-   "status": "ok"
-  },
   "Ville de Sainte-Thérèse": {
    "type": "D",
    "url": "https://www.sainte-therese.ca",
@@ -782,6 +783,15 @@
    ],
    "method": "fetch",
    "liensLus": 435,
+   "retenus": 1,
+   "nouveaux": 0,
+   "status": "ok"
+  },
+  "Ville de Bois-des-Filion carrières": {
+   "type": "P",
+   "url": "https://villebdf.ca/carriere",
+   "method": "fetch",
+   "liensLus": 223,
    "retenus": 1,
    "nouveaux": 0,
    "status": "ok"
@@ -800,20 +810,11 @@
    "erreur": "fetch: peu de liens (0) | navigateur: aucun lien ; fetch: peu de liens (0) | navigateur: aucun lien",
    "reprise": true
   },
-  "Ville de Bois-des-Filion carrières": {
-   "type": "P",
-   "url": "https://villebdf.ca/carriere",
-   "method": "fetch",
-   "liensLus": 223,
-   "retenus": 1,
-   "nouveaux": 0,
-   "status": "ok"
-  },
   "Ville de Blainville travailler": {
    "type": "P",
    "url": "https://blainville.ca/ville/administration-municipale/travailler-a-blainville",
    "method": "fetch",
-   "liensLus": 209,
+   "liensLus": 210,
    "retenus": 3,
    "nouveaux": 0,
    "status": "ok"
@@ -821,9 +822,26 @@
   "Ville de Boisbriand": {
    "type": "D",
    "url": "https://www.ville.boisbriand.qc.ca",
-   "status": "echec",
-   "erreur": "fetch: HTTP 403 | navigateur: aucun lien",
-   "reprise": true
+   "decouverts": [
+    "https://emploi.boisbriand.ca/"
+   ],
+   "method": "fetch",
+   "liensLus": 30,
+   "retenus": 7,
+   "nouveaux": 0,
+   "status": "ok"
+  },
+  "Ville de Sainte-Adèle": {
+   "type": "D",
+   "url": "https://www.ville.sainte-adele.qc.ca",
+   "decouverts": [
+    "https://vdsa.ca/emplois"
+   ],
+   "method": "fetch",
+   "liensLus": 205,
+   "retenus": 3,
+   "nouveaux": 0,
+   "status": "ok"
   },
   "CQCM": {
    "type": "D",
@@ -839,18 +857,6 @@
    "nouveaux": 0,
    "status": "aucun poste"
   },
-  "Ville de Sainte-Adèle": {
-   "type": "D",
-   "url": "https://www.ville.sainte-adele.qc.ca",
-   "decouverts": [
-    "https://vdsa.ca/emplois"
-   ],
-   "method": "fetch",
-   "liensLus": 207,
-   "retenus": 3,
-   "nouveaux": 0,
-   "status": "ok"
-  },
   "Ville de Lachute": {
    "type": "D",
    "url": "https://www.ville.lachute.qc.ca",
@@ -865,32 +871,8 @@
     "https://vsadm.ca/notre-ville/carrieres/"
    ],
    "method": "fetch",
-   "liensLus": 83,
+   "liensLus": 84,
    "retenus": 1,
-   "nouveaux": 0,
-   "status": "ok"
-  },
-  "Ville de Saint-Sauveur": {
-   "type": "D",
-   "url": "https://www.ville.saint-sauveur.qc.ca",
-   "decouverts": [
-    "https://jobs.glowinthecloud.com/ville-de-saint-sauveur"
-   ],
-   "method": "fetch",
-   "liensLus": 12,
-   "retenus": 0,
-   "nouveaux": 0,
-   "status": "aucun poste"
-  },
-  "Ville de Prévost": {
-   "type": "D",
-   "url": "https://www.ville.prevost.qc.ca",
-   "decouverts": [
-    "https://www.ville.prevost.qc.ca/emplois"
-   ],
-   "method": "fetch",
-   "liensLus": 213,
-   "retenus": 3,
    "nouveaux": 0,
    "status": "ok"
   },
@@ -906,13 +888,68 @@
    "nouveaux": 0,
    "status": "aucun poste"
   },
+  "Ville de Saint-Sauveur": {
+   "type": "D",
+   "url": "https://www.ville.saint-sauveur.qc.ca",
+   "decouverts": [
+    "https://jobs.glowinthecloud.com/ville-de-saint-sauveur"
+   ],
+   "method": "fetch",
+   "liensLus": 12,
+   "retenus": 0,
+   "nouveaux": 0,
+   "status": "aucun poste"
+  },
+  "Sainte-Anne-des-Lacs": {
+   "type": "D",
+   "url": "https://www.sadl.qc.ca",
+   "decouverts": [
+    "https://www.sadl.qc.ca/fr/ma-municipalite/administration/emplois/",
+    "https://www.sadl.qc.ca/fr/nouvelles-details/2026/12/18/et-si-votre-prochain-emploi-etait-a-la-municipalite-oe/"
+   ],
+   "method": "fetch",
+   "liensLus": 377,
+   "retenus": 3,
+   "nouveaux": 0,
+   "status": "ok"
+  },
+  "Saint-Adolphe-d'Howard offres d'emploi": {
+   "type": "P",
+   "url": "https://stadolphedhoward.qc.ca/offres-d-emploi",
+   "method": "fetch",
+   "liensLus": 137,
+   "retenus": 1,
+   "nouveaux": 0,
+   "status": "ok"
+  },
   "Sainte-Sophie emplois": {
    "type": "P",
    "url": "https://www.stesophie.ca/emplois",
    "method": "fetch",
    "liensLus": 171,
    "retenus": 5,
-   "nouveaux": 1,
+   "nouveaux": 0,
+   "status": "ok"
+  },
+  "Ville de Prévost": {
+   "type": "D",
+   "url": "https://www.ville.prevost.qc.ca",
+   "decouverts": [
+    "https://www.ville.prevost.qc.ca/emplois"
+   ],
+   "method": "fetch",
+   "liensLus": 213,
+   "retenus": 3,
+   "nouveaux": 0,
+   "status": "ok"
+  },
+  "Sainte-Marguerite-du-Lac-Masson emplois": {
+   "type": "P",
+   "url": "https://lacmasson.com/ma-ville/emplois",
+   "method": "fetch",
+   "liensLus": 173,
+   "retenus": 1,
+   "nouveaux": 0,
    "status": "ok"
   },
   "Municipalité de Morin-Heights": {
@@ -922,24 +959,11 @@
    "erreur": "fetch: peu de liens (0) | navigateur: aucun lien",
    "reprise": true
   },
-  "Sainte-Anne-des-Lacs": {
-   "type": "D",
-   "url": "https://www.sadl.qc.ca",
-   "decouverts": [
-    "https://www.sadl.qc.ca/fr/ma-municipalite/administration/emplois/",
-    "https://www.sadl.qc.ca/fr/nouvelles-details/2026/12/11/la-municipalite-recrute/"
-   ],
-   "method": "fetch",
-   "liensLus": 377,
-   "retenus": 4,
-   "nouveaux": 0,
-   "status": "ok"
-  },
-  "Sainte-Marguerite-du-Lac-Masson emplois": {
+  "Municipalité de Val-Morin emploi": {
    "type": "P",
-   "url": "https://lacmasson.com/ma-ville/emplois",
+   "url": "https://www.val-morin.ca/emploi",
    "method": "fetch",
-   "liensLus": 174,
+   "liensLus": 85,
    "retenus": 1,
    "nouveaux": 0,
    "status": "ok"
@@ -963,15 +987,6 @@
    "erreur": "fetch: peu de liens (0) | navigateur: aucun lien",
    "reprise": true
   },
-  "Municipalité de Val-Morin emploi": {
-   "type": "P",
-   "url": "https://www.val-morin.ca/emploi",
-   "method": "fetch",
-   "liensLus": 86,
-   "retenus": 1,
-   "nouveaux": 0,
-   "status": "ok"
-  },
   "Saint-Colomban": {
    "type": "D",
    "url": "https://www.st-colomban.qc.ca",
@@ -979,22 +994,8 @@
     "https://st-colomban.qc.ca/carrieres"
    ],
    "method": "fetch",
-   "liensLus": 150,
+   "liensLus": 148,
    "retenus": 5,
-   "nouveaux": 3,
-   "status": "ok"
-  },
-  "Municipalité d'Oka": {
-   "type": "D",
-   "url": "https://www.municipalite.oka.qc.ca",
-   "decouverts": [
-    "https://municipalite.oka.qc.ca/emplois/",
-    "https://municipalite.oka.qc.ca/",
-    "https://municipalite.oka.qc.ca/mairie/carriere/"
-   ],
-   "method": "fetch",
-   "liensLus": 768,
-   "retenus": 6,
    "nouveaux": 0,
    "status": "ok"
   },
@@ -1005,7 +1006,7 @@
     "https://municipalite.labelle.qc.ca/emplois"
    ],
    "method": "fetch",
-   "liensLus": 161,
+   "liensLus": 162,
    "retenus": 4,
    "nouveaux": 0,
    "status": "ok"
@@ -1024,22 +1025,19 @@
    "nouveaux": 0,
    "status": "ok"
   },
-  "MRC de Thérèse-De Blainville": {
+  "Municipalité d'Oka": {
    "type": "D",
-   "url": "https://mrc-tdb.org",
-   "status": "echec",
-   "erreur": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "reprise": true
-  },
-  "SADC Antoine-Labelle emplois": {
-   "type": "P",
-   "url": "https://www.sadcal.com/emplois/",
+   "url": "https://www.municipalite.oka.qc.ca",
+   "decouverts": [
+    "https://municipalite.oka.qc.ca/emplois/",
+    "https://municipalite.oka.qc.ca/",
+    "https://municipalite.oka.qc.ca/mairie/carriere/"
+   ],
    "method": "fetch",
-   "liensLus": 28,
-   "retenus": 5,
+   "liensLus": 767,
+   "retenus": 6,
    "nouveaux": 0,
-   "status": "ok",
-   "reprise": true
+   "status": "ok"
   },
   "CAE Rive-Nord (SADC-CAE)": {
    "type": "D",
@@ -1053,6 +1051,24 @@
    "nouveaux": 0,
    "status": "ok"
   },
+  "SADC des Laurentides": {
+   "type": "D",
+   "url": "http://sadclaurentides.org",
+   "decouverts": [],
+   "status": "vide",
+   "note": "aucune page carrières/emploi trouvée sur la page d'accueil (fetch)",
+   "reprise": true
+  },
+  "SADC Antoine-Labelle emplois": {
+   "type": "P",
+   "url": "https://www.sadcal.com/emplois/",
+   "note": "fetch: peu de liens (0) | navigateur: aucun lien",
+   "method": "",
+   "liensLus": 0,
+   "status": "echec",
+   "erreur": "fetch: peu de liens (0) | navigateur: aucun lien",
+   "reprise": true
+  },
   "Tourisme Laurentides": {
    "type": "P",
    "url": "https://www.laurentides.com/a-propos/",
@@ -1062,31 +1078,17 @@
    "nouveaux": 0,
    "status": "aucun poste"
   },
-  "Tourisme Mont-Tremblant (emplois)": {
-   "type": "P",
-   "url": "https://www.mont-tremblant.ca/fr/emplois",
-   "method": "navigateur",
-   "liensLus": 55,
+  "Station Mont Tremblant": {
+   "type": "D",
+   "url": "https://www.tremblant.ca",
+   "decouverts": [
+    "https://www.tremblant.ca/about-us/jobs"
+   ],
+   "method": "fetch",
+   "liensLus": 198,
    "retenus": 1,
    "nouveaux": 0,
    "status": "ok"
-  },
-  "Saint-Adolphe-d'Howard offres d'emploi": {
-   "type": "P",
-   "url": "https://stadolphedhoward.qc.ca/offres-d-emploi",
-   "note": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "method": "",
-   "liensLus": 0,
-   "status": "echec",
-   "erreur": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "reprise": true
-  },
-  "Ville de Rosemère": {
-   "type": "D",
-   "url": "https://www.ville.rosemere.qc.ca",
-   "status": "echec",
-   "erreur": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "reprise": true
   },
   "Parc régional Val-David–Val-Morin emplois": {
    "type": "P",
@@ -1098,6 +1100,24 @@
    "erreur": "fetch: peu de liens (0) | navigateur: aucun lien",
    "reprise": true
   },
+  "Tourisme Mont-Tremblant (emplois)": {
+   "type": "P",
+   "url": "https://www.mont-tremblant.ca/fr/emplois",
+   "method": "navigateur",
+   "liensLus": 55,
+   "retenus": 1,
+   "nouveaux": 0,
+   "status": "ok"
+  },
+  "Santé Québec Laurentides carrières": {
+   "type": "P",
+   "url": "https://laurentides.carrieresante.gouv.qc.ca/",
+   "method": "fetch",
+   "liensLus": 150,
+   "retenus": 2,
+   "nouveaux": 2,
+   "status": "ok"
+  },
   "Sépaq carrières": {
    "type": "P",
    "url": "https://www.sepaq.com/carriere",
@@ -1108,37 +1128,12 @@
    "erreur": "fetch: HTTP 403 | navigateur: aucun lien",
    "reprise": true
   },
-  "Santé Québec Laurentides carrières": {
-   "type": "P",
-   "url": "https://laurentides.carrieresante.gouv.qc.ca/",
-   "method": "fetch",
-   "liensLus": 150,
-   "retenus": 5,
-   "nouveaux": 2,
-   "status": "ok"
-  },
-  "SADC des Laurentides": {
-   "type": "D",
-   "url": "http://sadclaurentides.org",
-   "status": "echec",
-   "erreur": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "reprise": true
-  },
   "CSS de la Seigneurie-des-Mille-Îles": {
    "type": "D",
    "url": "https://www.cssmi.qc.ca",
    "status": "echec",
    "erreur": "fetch: peu de liens (0) | navigateur: aucun lien",
    "reprise": true
-  },
-  "CSS des Laurentides (Workland)": {
-   "type": "P",
-   "url": "https://atlas.workland.com/careers/csslaurentides?open=jobs",
-   "method": "navigateur",
-   "liensLus": 7,
-   "retenus": 0,
-   "nouveaux": 0,
-   "status": "aucun poste"
   },
   "Cégep de Saint-Jérôme": {
    "type": "D",
@@ -1167,6 +1162,24 @@
    "nouveaux": 0,
    "status": "ok"
   },
+  "CSS des Laurentides (Workland)": {
+   "type": "P",
+   "url": "https://atlas.workland.com/careers/csslaurentides?open=jobs",
+   "method": "navigateur",
+   "liensLus": 7,
+   "retenus": 0,
+   "nouveaux": 0,
+   "status": "aucun poste"
+  },
+  "CIMEQ": {
+   "type": "P",
+   "url": "https://cimeq.qc.ca/soumettre-une-candidature/",
+   "method": "fetch",
+   "liensLus": 36,
+   "retenus": 2,
+   "nouveaux": 0,
+   "status": "ok"
+  },
   "CSS de la Rivière-du-Nord": {
    "type": "D",
    "url": "https://www.csrdn.qc.ca",
@@ -1181,15 +1194,6 @@
    "nouveaux": 0,
    "status": "ok"
   },
-  "CIMEQ": {
-   "type": "P",
-   "url": "https://cimeq.qc.ca/soumettre-une-candidature/",
-   "method": "fetch",
-   "liensLus": 36,
-   "retenus": 2,
-   "nouveaux": 0,
-   "status": "ok"
-  },
   "Organigram": {
    "type": "D",
    "url": "https://www.organigram.ca",
@@ -1200,18 +1204,6 @@
    "liensLus": 65,
    "retenus": 1,
    "nouveaux": 0,
-   "status": "ok"
-  },
-  "Station Mont Tremblant": {
-   "type": "D",
-   "url": "https://www.tremblant.ca",
-   "decouverts": [
-    "https://www.tremblant.ca/about-us/jobs"
-   ],
-   "method": "navigateur",
-   "liensLus": 200,
-   "retenus": 1,
-   "nouveaux": 1,
    "status": "ok"
   },
   "CDCQ emplois": {
@@ -1231,14 +1223,6 @@
    "erreur": "fetch: peu de liens (0) | navigateur: aucun lien",
    "reprise": true
   },
-  "SQDC carrières": {
-   "type": "D",
-   "url": "https://www.sqdc.ca",
-   "decouverts": [],
-   "status": "vide",
-   "note": "aucune page carrières/emploi trouvée sur la page d'accueil (navigateur)",
-   "reprise": true
-  },
   "CCI Argenteuil emplois": {
    "type": "P",
    "url": "https://cciargenteuil.ca/emploi/",
@@ -1248,6 +1232,16 @@
    "nouveaux": 0,
    "status": "aucun poste"
   },
+  "CCI Thérèse-De Blainville carrières": {
+   "type": "P",
+   "url": "https://www.ccitb.ca/la-ccitb/carrieres/",
+   "note": "fetch: peu de liens (0) | navigateur: aucun lien",
+   "method": "",
+   "liensLus": 0,
+   "status": "echec",
+   "erreur": "fetch: peu de liens (0) | navigateur: aucun lien",
+   "reprise": true
+  },
   "Hydrotek": {
    "type": "D",
    "url": "https://www.hydrotek.ca",
@@ -1256,12 +1250,24 @@
    "note": "aucune page carrières/emploi trouvée sur la page d'accueil (navigateur)",
    "reprise": true
   },
-  "CCI Thérèse-De Blainville carrières": {
-   "type": "P",
-   "url": "https://www.ccitb.ca/la-ccitb/carrieres/",
-   "note": "fetch: peu de liens (0) | navigateur: aucun lien",
-   "method": "",
-   "liensLus": 0,
+  "SQDC carrières": {
+   "type": "D",
+   "url": "https://www.sqdc.ca",
+   "decouverts": [],
+   "status": "vide",
+   "note": "aucune page carrières/emploi trouvée sur la page d'accueil (navigateur)",
+   "reprise": true
+  },
+  "CCI Thérèse-De Blainville (Chambre de commerce)": {
+   "type": "D",
+   "url": "https://www.ccitb.ca",
+   "status": "echec",
+   "erreur": "fetch: peu de liens (0) | navigateur: aucun lien",
+   "reprise": true
+  },
+  "Chambre de commerce du Grand Mont-Tremblant": {
+   "type": "D",
+   "url": "https://ccgmt.ca",
    "status": "echec",
    "erreur": "fetch: peu de liens (0) | navigateur: aucun lien",
    "reprise": true
@@ -1274,41 +1280,12 @@
    "note": "aucune page carrières/emploi trouvée sur la page d'accueil (fetch)",
    "reprise": true
   },
-  "CCI Thérèse-De Blainville (Chambre de commerce)": {
-   "type": "D",
-   "url": "https://www.ccitb.ca",
-   "status": "echec",
-   "erreur": "fetch: peu de liens (0) | navigateur: aucun lien",
-   "reprise": true
-  },
   "CCI2M Deux-Montagnes (Chambre de commerce)": {
    "type": "D",
    "url": "https://www.chambrecommerce.com",
    "decouverts": [],
    "status": "vide",
    "note": "aucune page carrières/emploi trouvée sur la page d'accueil (fetch)",
-   "reprise": true
-  },
-  "Chambre de commerce du Grand Mont-Tremblant": {
-   "type": "D",
-   "url": "https://ccgmt.ca",
-   "status": "echec",
-   "erreur": "fetch: peu de liens (0) | navigateur: aucun lien",
-   "reprise": true
-  },
-  "Chambre de commerce de la Vallée de Saint-Sauveur": {
-   "type": "D",
-   "url": "https://valleesaintsauveur.com/chambre-de-commerce/",
-   "decouverts": [],
-   "status": "vide",
-   "note": "aucune page carrières/emploi trouvée sur la page d'accueil (navigateur)",
-   "reprise": true
-  },
-  "Chambre de commerce du cœur des Laurentides (Sainte-Agathe)": {
-   "type": "D",
-   "url": "https://sainte-agathe.org",
-   "status": "echec",
-   "erreur": "fetch: peu de liens (0) | navigateur: aucun lien",
    "reprise": true
   },
   "CCI Rivière-du-Nord (Saint-Jérôme)": {
@@ -1319,20 +1296,27 @@
    "note": "aucune page carrières/emploi trouvée sur la page d'accueil (fetch)",
    "reprise": true
   },
-  "Talent.com économie circulaire Québec": {
-   "type": "S",
-   "url": "https://ca.talent.com/jobs?k=%C3%A9conomie+circulaire&l=Qu%C3%A9bec",
-   "method": "navigateur",
-   "liensLus": 47,
-   "retenus": 0,
-   "nouveaux": 0,
-   "status": "aucun poste"
+  "Chambre de commerce du cœur des Laurentides (Sainte-Agathe)": {
+   "type": "D",
+   "url": "https://sainte-agathe.org",
+   "status": "echec",
+   "erreur": "fetch: peu de liens (0) | navigateur: aucun lien",
+   "reprise": true
   },
   "Jobillico économie circulaire": {
    "type": "S",
    "url": "https://www.jobillico.com/recherche-emploi?skwd=%C3%A9conomie+circulaire&scty=Qu%C3%A9bec",
    "method": "navigateur",
    "liensLus": 2,
+   "retenus": 0,
+   "nouveaux": 0,
+   "status": "aucun poste"
+  },
+  "Talent.com économie circulaire Québec": {
+   "type": "S",
+   "url": "https://ca.talent.com/jobs?k=%C3%A9conomie+circulaire&l=Qu%C3%A9bec",
+   "method": "navigateur",
+   "liensLus": 47,
    "retenus": 0,
    "nouveaux": 0,
    "status": "aucun poste"
@@ -1350,11 +1334,28 @@
    "nouveaux": 0,
    "status": "ok"
   },
+  "Guichet-Emplois économie circulaire Québec": {
+   "type": "S",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=%C3%A9conomie+circulaire&locationstring=Qu%C3%A9bec&sort=D",
+   "method": "fetch",
+   "liensLus": 551,
+   "retenus": 88,
+   "nouveaux": 0,
+   "status": "ok"
+  },
   "Synergie Québec (symbiose industrielle)": {
    "type": "D",
    "url": "https://synergiequebec.ca",
    "status": "echec",
    "erreur": "fetch: peu de liens (0) | navigateur: aucun lien",
+   "reprise": true
+  },
+  "Chambre de commerce de la Vallée de Saint-Sauveur": {
+   "type": "D",
+   "url": "https://valleesaintsauveur.com/chambre-de-commerce/",
+   "decouverts": [],
+   "status": "vide",
+   "note": "aucune page carrières/emploi trouvée sur la page d'accueil (navigateur)",
    "reprise": true
   },
   "CMM carrières": {
@@ -1372,15 +1373,15 @@
    "method": "fetch",
    "liensLus": 78,
    "retenus": 8,
-   "nouveaux": 1,
+   "nouveaux": 0,
    "status": "ok"
   },
   "Eluta analyste Laurentides": {
    "type": "S",
    "url": "https://www.eluta.ca/search?q=analyste&l=Laurentides%2C+QC",
    "method": "fetch",
-   "liensLus": 79,
-   "retenus": 9,
+   "liensLus": 77,
+   "retenus": 11,
    "nouveaux": 1,
    "status": "ok"
   },
@@ -1392,6 +1393,13 @@
    "retenus": 0,
    "nouveaux": 0,
    "status": "aucun poste"
+  },
+  "Ville de Rosemère": {
+   "type": "D",
+   "url": "https://www.ville.rosemere.qc.ca",
+   "status": "echec",
+   "erreur": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
+   "reprise": true
   },
   "Jobillico analyste Laurentides": {
    "type": "S",
@@ -1406,49 +1414,37 @@
    "type": "S",
    "url": "https://ca.talent.com/jobs?k=conseiller&l=Laurentides%2C+QC",
    "method": "navigateur",
-   "liensLus": 43,
+   "liensLus": 45,
    "retenus": 0,
    "nouveaux": 0,
    "status": "aucun poste"
+  },
+  "Guichet-Emplois conseiller principal Laurentides": {
+   "type": "S",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=conseiller+principal&locationstring=Laurentides%2C+QC&sort=D",
+   "method": "fetch",
+   "liensLus": 148,
+   "retenus": 17,
+   "nouveaux": 1,
+   "status": "ok"
   },
   "Talent.com analyste Laurentides": {
    "type": "S",
    "url": "https://ca.talent.com/jobs?k=analyste&l=Laurentides%2C+QC",
    "method": "navigateur",
-   "liensLus": 41,
+   "liensLus": 43,
    "retenus": 0,
    "nouveaux": 0,
    "status": "aucun poste"
   },
-  "Guichet-Emplois économie circulaire Québec": {
+  "Guichet-Emplois coût de revient Laurentides": {
    "type": "S",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=%C3%A9conomie+circulaire&locationstring=Qu%C3%A9bec&sort=D",
-   "note": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "method": "",
-   "liensLus": 0,
-   "status": "echec",
-   "erreur": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "reprise": true
-  },
-  "Guichet-Emplois analyste Laurentides": {
-   "type": "S",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=analyste&locationstring=Laurentides%2C+QC&sort=D",
-   "note": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "method": "",
-   "liensLus": 0,
-   "status": "echec",
-   "erreur": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "reprise": true
-  },
-  "Guichet-Emplois conseiller principal Laurentides": {
-   "type": "S",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=conseiller+principal&locationstring=Laurentides%2C+QC&sort=D",
-   "note": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "method": "",
-   "liensLus": 0,
-   "status": "echec",
-   "erreur": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "reprise": true
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=co%C3%BBt+de+revient&locationstring=Laurentides%2C+QC&sort=D",
+   "method": "fetch",
+   "liensLus": 70,
+   "retenus": 4,
+   "nouveaux": 0,
+   "status": "ok"
   },
   "Eluta coût de revient Québec": {
    "type": "S",
@@ -1459,18 +1455,18 @@
    "nouveaux": 0,
    "status": "ok"
   },
+  "Guichet-Emplois coût de revient Montréal-Laval": {
+   "type": "S",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=co%C3%BBt+de+revient&locationstring=Montr%C3%A9al%2C+QC&sort=D",
+   "method": "fetch",
+   "liensLus": 70,
+   "retenus": 4,
+   "nouveaux": 0,
+   "status": "ok"
+  },
   "Jobillico coût de revient": {
    "type": "S",
    "url": "https://www.jobillico.com/recherche-emploi?skwd=co%C3%BBt+de+revient&scty=Qu%C3%A9bec",
-   "method": "navigateur",
-   "liensLus": 2,
-   "retenus": 0,
-   "nouveaux": 0,
-   "status": "aucun poste"
-  },
-  "Jobillico prix de revient Laurentides": {
-   "type": "S",
-   "url": "https://www.jobillico.com/recherche-emploi?skwd=prix+de+revient&scty=Laurentides",
    "method": "navigateur",
    "liensLus": 2,
    "retenus": 0,
@@ -1486,35 +1482,32 @@
    "nouveaux": 0,
    "status": "ok"
   },
-  "Guichet-Emplois coût de revient Laurentides": {
+  "Jobillico prix de revient Laurentides": {
    "type": "S",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=co%C3%BBt+de+revient&locationstring=Laurentides%2C+QC&sort=D",
-   "note": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "method": "",
-   "liensLus": 0,
-   "status": "echec",
-   "erreur": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "reprise": true
+   "url": "https://www.jobillico.com/recherche-emploi?skwd=prix+de+revient&scty=Laurentides",
+   "method": "navigateur",
+   "liensLus": 2,
+   "retenus": 0,
+   "nouveaux": 0,
+   "status": "aucun poste"
   },
-  "Guichet-Emplois coût de revient Montréal-Laval": {
+  "Guichet-Emplois analyste Laurentides": {
    "type": "S",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=co%C3%BBt+de+revient&locationstring=Montr%C3%A9al%2C+QC&sort=D",
-   "note": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "method": "",
-   "liensLus": 0,
-   "status": "echec",
-   "erreur": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "reprise": true
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=analyste&locationstring=Laurentides%2C+QC&sort=D",
+   "method": "fetch",
+   "liensLus": 147,
+   "retenus": 16,
+   "nouveaux": 13,
+   "status": "ok"
   },
   "Guichet-Emplois prix de revient Québec": {
    "type": "S",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=prix+de+revient&locationstring=Qu%C3%A9bec&sort=D",
-   "note": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "method": "",
-   "liensLus": 0,
-   "status": "echec",
-   "erreur": "fetch: fetch failed | navigateur: page.goto: Timeout 45000ms exceeded.",
-   "reprise": true
+   "method": "fetch",
+   "liensLus": 552,
+   "retenus": 88,
+   "nouveaux": 0,
+   "status": "ok"
   }
  }
 }
